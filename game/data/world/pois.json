@@ -1,0 +1,10462 @@
+{
+ "pois": [
+  {
+   "id": "ent_vis_couverture_couvreur_zingueur_tra_13ee",
+   "name": "Ent Vis Couverture Couvreur,zingueur Traitement,démousage Toiture,habillage Rive Alu, Sous Face Pvc,gouttière Alu,zinc",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2952.87,
+    444.97,
+    2050.97
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "pettini_carole_d1fe",
+   "name": "Pettini Carole",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2963.92,
+    456.88,
+    3845.46
+   ],
+   "building": 454,
+   "source": "Overture"
+  },
+  {
+   "id": "gilles_martin_kinesitherapeute_b4bb",
+   "name": "Gilles Martin Kinésithérapeute",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2963.92,
+    456.88,
+    3845.46
+   ],
+   "building": 454,
+   "source": "Overture"
+  },
+  {
+   "id": "ecole_publique_saint_maurice_sur_dargoir_907f",
+   "name": "Ecole Publique Saint Maurice Sur Dargoire",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    -2931.55,
+    464.25,
+    3993.47
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "start_conseil_conseils_et_formations_en__668e",
+   "name": "Start + Conseil - Conseils Et Formations En Création Entreprise",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2970.05,
+    464.11,
+    3931.07
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "entreprise_electricite_besson_e8b7",
+   "name": "Entreprise Électricité Besson",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2998.14,
+    464.7,
+    3929.3
+   ],
+   "building": 438,
+   "source": "Overture"
+  },
+  {
+   "id": "eco_froid_climatisation_systemes_602b",
+   "name": "Eco Froid Climatisation Systemes",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2756.66,
+    449.95,
+    3867.95
+   ],
+   "building": 499,
+   "source": "Overture"
+  },
+  {
+   "id": "roseraie_ducher_6ad4",
+   "name": "Roseraie Ducher",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2796.41,
+    446.04,
+    3634.68
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "salle_des_sports_a3c8",
+   "name": "Salle des Sports",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -2358.29,
+    427.08,
+    3692.79
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "salle_pluriactivites_26ef",
+   "name": "Salle Pluriactivités",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2365.71,
+    424.74,
+    3730.04
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "essm_volley_ball_0153",
+   "name": "Essm Volley-ball",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -2365.71,
+    424.74,
+    3730.04
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "mg_nettoyage_8ed4",
+   "name": "Mg Nettoyage",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2502.3,
+    433.7,
+    3718.53
+   ],
+   "building": 672,
+   "source": "Overture"
+  },
+  {
+   "id": "ferme_de_la_quintilliere_d529",
+   "name": "Ferme De La Quintillière",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2657.07,
+    414.41,
+    3215.48
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "trf_besson_e6d9",
+   "name": "Trf Besson",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -2845.2,
+    395.91,
+    2588.91
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "lac_de_la_madone_cb50",
+   "name": "Lac de la Madone",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1915.5,
+    380.09,
+    1255.39
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ecurie_du_pre_baron_7861",
+   "name": "Ecurie Du Pré Baron",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1615.8,
+    411.49,
+    660.62
+   ],
+   "building": 3364,
+   "source": "Overture"
+  },
+  {
+   "id": "nathalie_borg_energeticienne_2a07",
+   "name": "Nathalie Borg Énergéticienne",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -1844.64,
+    390.48,
+    2942.86
+   ],
+   "building": 767,
+   "source": "Overture"
+  },
+  {
+   "id": "ferme_des_clarines_bc0c",
+   "name": "Ferme Des Clarines",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -1868.65,
+    389.46,
+    2912.07
+   ],
+   "building": 2463,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -1867.61,
+     392.25,
+     2912.07
+    ],
+    "yaw": -1.571
+   }
+  },
+  {
+   "id": "naturopathie_aliwenature_8789",
+   "name": "Naturopathie | Aliwenature",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -1243.82,
+    383.64,
+    2999.36
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "la_ferme_du_petit_verpillon_ec44",
+   "name": "La Ferme Du Petit Verpillon",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1228.01,
+    354.97,
+    2291.07
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "flach_garden_0cb5",
+   "name": "Flach Garden",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1329.12,
+    398.58,
+    396.05
+   ],
+   "building": 3293,
+   "source": "Overture"
+  },
+  {
+   "id": "la_forestiere_du_rizoud_3f3c",
+   "name": "La Forestière Du Rizoud",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1146.39,
+    391.02,
+    424.9
+   ],
+   "building": 3217,
+   "source": "Overture"
+  },
+  {
+   "id": "bajard_joel_b0ad",
+   "name": "Bajard Joël",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -628.39,
+    377.3,
+    1502.93
+   ],
+   "building": 2589,
+   "source": "Overture"
+  },
+  {
+   "id": "petitjean_joel_364a",
+   "name": "Petitjean Joel",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -356.76,
+    365.59,
+    808.01
+   ],
+   "building": 2747,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -356.22,
+     368.44,
+     808.9
+    ],
+    "yaw": -2.363
+   }
+  },
+  {
+   "id": "rd_facades_087d",
+   "name": "Rd Façades",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -397.06,
+    370.05,
+    852.82
+   ],
+   "building": 2697,
+   "source": "Overture"
+  },
+  {
+   "id": "thiebault_carole_8ead",
+   "name": "Thiebault Carole",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -271.49,
+    358.12,
+    716.38
+   ],
+   "building": 2942,
+   "source": "Overture"
+  },
+  {
+   "id": "taxi_mornant_recchia_xavier_58e7",
+   "name": "Taxi Mornant Recchia Xavier",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -286.37,
+    357.27,
+    675.85
+   ],
+   "building": 2926,
+   "source": "Overture"
+  },
+  {
+   "id": "enedis_01b3",
+   "name": "Enedis",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -194.74,
+    348.3,
+    618.15
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "gouttenoire_alain_87a3",
+   "name": "Gouttenoire Alain",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -232.58,
+    342.85,
+    522.22
+   ],
+   "building": 3061,
+   "source": "Overture"
+  },
+  {
+   "id": "le_relais_de_bellevue_mornant_706c",
+   "name": "Le Relais de Bellevue Mornant",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -83.79,
+    336.13,
+    526.97
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "relais_de_bellevue_bd19",
+   "name": "Relais de bellevue",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -83.79,
+    336.13,
+    526.97
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "piscine_de_mornant_073c",
+   "name": "Piscine de Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -107.54,
+    340.06,
+    264.56
+   ],
+   "building": 3196,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_charlet_pierre_4729",
+   "name": "Dr Charlet Pierre",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "sekkai_ilyes_f618",
+   "name": "Sekkai Ilyes",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "f_noel_vezzio_et_marie_donati_pedicures__0f9b",
+   "name": "F. Noel-vezzio Et Marie Donati Pédicures - Podologues",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "gibert_guylaine_fd48",
+   "name": "Gibert Guylaine",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_medical_du_docteur_bongiovanni_m_16ac",
+   "name": "Cabinet Médical Du Docteur Bongiovanni / Médecin De La Douleur/ Evaluation Et Traitement De La Douleur",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_d_infirmieres_des_monts_du_lyonn_6435",
+   "name": "Cabinet D'infirmières Des Monts Du Lyonnais",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "perrin_jeremie_40bb",
+   "name": "Perrin Jérémie",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_arthur_costantini_1424",
+   "name": "Dr. Arthur Costantini",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "guilloton_a52d",
+   "name": "Guilloton",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "robert_loick_pierre_6be7",
+   "name": "Robert Loick-pierre",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_alberta_lorenzi_pernot_neurologue_b730",
+   "name": "Dr Alberta Lorenzi Pernot - Neurologue",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -86.22,
+    338.01,
+    293.76
+   ],
+   "building": 3199,
+   "source": "Overture"
+  },
+  {
+   "id": "thiollier_gabriel_f485",
+   "name": "Thiollier Gabriel",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -84.56,
+    335.44,
+    339.46
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "camping_de_la_trillonniere_a223",
+   "name": "Camping de la Trillonnière",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    -48.01,
+    333.85,
+    419.59
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "battlekart_lyon_mornant_085d",
+   "name": "BattleKart Lyon Mornant",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -45.9,
+    335.81,
+    326.61
+   ],
+   "building": 3151,
+   "source": "Overture"
+  },
+  {
+   "id": "decocharme_710e",
+   "name": "Decocharme",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -50.85,
+    334.83,
+    566.71
+   ],
+   "building": 3077,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -51.67,
+     337.7,
+     566.07
+    ],
+    "yaw": 1.218
+   }
+  },
+  {
+   "id": "pizza_traiteur_la_stazione_mornant_5398",
+   "name": "Pizza & Traiteur - La Stazione Mornant",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -55.19,
+    336.72,
+    596.54
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "carrosserie_bonin_54bb",
+   "name": "Carrosserie Bonin",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    -60.01,
+    340.29,
+    646.34
+   ],
+   "building": 2881,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -60.39,
+     343.23,
+     647.33
+    ],
+    "yaw": 2.211
+   }
+  },
+  {
+   "id": "orthopedagogue_nadege_cochetel_d614",
+   "name": "Orthopédagogue - Nadège Cochetel",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    -52.7,
+    348.07,
+    753.84
+   ],
+   "building": 2818,
+   "source": "Overture"
+  },
+  {
+   "id": "relais_de_bellevue_da65",
+   "name": "Relais de bellevue",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -296.71,
+    334.76,
+    2302.31
+   ],
+   "building": 2358,
+   "source": "Overture"
+  },
+  {
+   "id": "garage_thivent_f0cc",
+   "name": "Garage Thivent",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    -296.71,
+    334.76,
+    2302.31
+   ],
+   "building": 2358,
+   "source": "Overture"
+  },
+  {
+   "id": "gabert_david_c2d0",
+   "name": "Gabert David",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -613.01,
+    349.88,
+    2652.5
+   ],
+   "building": 2375,
+   "source": "Overture"
+  },
+  {
+   "id": "safran_lyonnais_la_ferme_des_violettes_eb28",
+   "name": "Safran lyonnais La Ferme des Violettes",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -576.85,
+    351.6,
+    2752.72
+   ],
+   "building": 2388,
+   "source": "Overture"
+  },
+  {
+   "id": "station_gulf_bdbb",
+   "name": "Station Gulf",
+   "category": "station",
+   "label": "Station-service",
+   "pos": [
+    -347.12,
+    360.53,
+    3245.94
+   ],
+   "building": 842,
+   "source": "Overture"
+  },
+  {
+   "id": "esso_7030",
+   "name": "Esso",
+   "category": "station",
+   "label": "Station-service",
+   "pos": [
+    -333.7,
+    360.29,
+    3238.09
+   ],
+   "building": 841,
+   "source": "Overture"
+  },
+  {
+   "id": "corpet_couvreur_8482",
+   "name": "Corpet Couvreur",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -362.66,
+    361.07,
+    3398.51
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "les_petits_renardeaux_5e23",
+   "name": "Les Petits Renardeaux",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -400.1,
+    361.13,
+    3322.6
+   ],
+   "building": 858,
+   "source": "Overture"
+  },
+  {
+   "id": "le_relais_de_bellevue_4c31",
+   "name": "Le Relais de Bellevue",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -404.44,
+    361.09,
+    3311.21
+   ],
+   "building": 851,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -405.21,
+     363.89,
+     3310.5
+    ],
+    "yaw": 0.778
+   }
+  },
+  {
+   "id": "marie_bernard_garnier_c9df",
+   "name": "Marie-bernard Garnier",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    4.03,
+    344.72,
+    3753.57
+   ],
+   "building": 911,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     3.15,
+     347.55,
+     3754.26
+    ],
+    "yaw": 1.17
+   }
+  },
+  {
+   "id": "garage_de_bellevue_b0b3",
+   "name": "GARAGE DE BELLEVUE",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    33.04,
+    346.04,
+    817.8
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "madevcom_844a",
+   "name": "Madevcom",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    46.44,
+    338.07,
+    370.02
+   ],
+   "building": 3131,
+   "source": "Overture"
+  },
+  {
+   "id": "a2f_catering_f6ca",
+   "name": "A2f Catering",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    141.97,
+    344.98,
+    439.57
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "boask_2653",
+   "name": "Boask",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    207.55,
+    348.79,
+    506.03
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "monts_du_lyonnais_tourisme_97a1",
+   "name": "Monts du Lyonnais Tourisme",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    211.81,
+    358.06,
+    321.55
+   ],
+   "building": 7172,
+   "source": "Overture"
+  },
+  {
+   "id": "copamo_b171",
+   "name": "Copamo",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    263.51,
+    360.73,
+    275.47
+   ],
+   "building": 7133,
+   "source": "Overture"
+  },
+  {
+   "id": "espace_culturel_jean_carmet_mornant_5f83",
+   "name": "Espace Culturel Jean Carmet - MORNANT",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    263.51,
+    360.73,
+    275.47
+   ],
+   "building": 7133,
+   "source": "Overture"
+  },
+  {
+   "id": "elisastyle_conseil_en_image_et_relooking_73cd",
+   "name": "Elisastyle: Conseil En Image Et Relooking",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    334.23,
+    360.24,
+    349.75
+   ],
+   "building": 7206,
+   "source": "Overture"
+  },
+  {
+   "id": "bien_etre_creations_minerales_b674",
+   "name": "Bien Être & Créations Minérales",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    373.26,
+    361.92,
+    447.39
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "esl_maconnerie_sylvain_brunet_5df9",
+   "name": "Esl Maçonnerie Sylvain Brunet",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    329.52,
+    356.07,
+    581.49
+   ],
+   "building": 7566,
+   "source": "Overture"
+  },
+  {
+   "id": "emmanuelle_cheylus_037a",
+   "name": "Emmanuelle Cheylus",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    333.3,
+    343.38,
+    664.5
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "rose_may_tracoulat_terre_de_transformati_372b",
+   "name": "Rose-may Tracoulat - Terre De Transformation",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    333.3,
+    343.38,
+    664.5
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "autocars_maisonneuve_d2b6",
+   "name": "Autocars Maisonneuve",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    290.01,
+    342.71,
+    675.31
+   ],
+   "building": 7601,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     289.7,
+     344.87,
+     676.3
+    ],
+    "yaw": 2.997
+   }
+  },
+  {
+   "id": "bleu_saphir_creations_c231",
+   "name": "Bleu Saphir Créations",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    420.26,
+    348.33,
+    1242.01
+   ],
+   "building": 8005,
+   "source": "Overture"
+  },
+  {
+   "id": "solaire_sans_frontieres_671a",
+   "name": "Solaire.Sans.Frontières",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    503.57,
+    351.15,
+    743.27
+   ],
+   "building": 7662,
+   "source": "Overture"
+  },
+  {
+   "id": "gimir_d6f4",
+   "name": "Gimir",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    520.76,
+    365.78,
+    556.56
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "charme_et_dependances_immobilier_bf1a",
+   "name": "Charme Et Dépendances Immobilier",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    566.98,
+    366.71,
+    616.27
+   ],
+   "building": 7537,
+   "source": "Overture"
+  },
+  {
+   "id": "symphony_d_un_jour_7747",
+   "name": "Symphony D'un Jour",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    618.68,
+    326.75,
+    1107.89
+   ],
+   "building": 7874,
+   "source": "Overture"
+  },
+  {
+   "id": "letape_mornantaise_e9f8",
+   "name": "L’etape Mornantaise",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    618.68,
+    326.75,
+    1107.89
+   ],
+   "building": 7874,
+   "source": "Overture"
+  },
+  {
+   "id": "amicale_boule_de_taluyers_75da",
+   "name": "Amicale Boule De Taluyers",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    686.93,
+    325.69,
+    1116.77
+   ],
+   "building": 7885,
+   "source": "Overture"
+  },
+  {
+   "id": "magali_genna_ateliers_de_cuisine_0720",
+   "name": "Magali Genna - Ateliers De Cuisine",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    635.25,
+    327.48,
+    1465.07
+   ],
+   "building": 8111,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     634.65,
+     330.29,
+     1465.91
+    ],
+    "yaw": 2.529
+   }
+  },
+  {
+   "id": "la_cour_rose_1577",
+   "name": "La Cour Rose",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    532.72,
+    342.63,
+    1389.0
+   ],
+   "building": 7967,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     531.73,
+     345.49,
+     1388.42
+    ],
+    "yaw": -0.259
+   }
+  },
+  {
+   "id": "infirmiere_liberale_chanavat_amandine_08be",
+   "name": "Infirmière Libérale - Chanavat Amandine",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    546.66,
+    340.95,
+    1404.69
+   ],
+   "building": 8090,
+   "source": "Overture"
+  },
+  {
+   "id": "tennis_club_de_mornant_53ab",
+   "name": "Tennis Club De Mornant",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    482.31,
+    344.68,
+    1447.45
+   ],
+   "building": 8077,
+   "source": "Overture"
+  },
+  {
+   "id": "risi_gerard_6012",
+   "name": "Risi Gerard",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    810.31,
+    350.52,
+    769.79
+   ],
+   "building": 7764,
+   "source": "Overture"
+  },
+  {
+   "id": "taxi_mornant_risi_mickael_2850",
+   "name": "Taxi Mornant Risi Mickael",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1095.42,
+    336.05,
+    725.4
+   ],
+   "building": 7784,
+   "source": "Overture"
+  },
+  {
+   "id": "ecuries_mateis_pole_bien_etre_equin_ad7c",
+   "name": "Écuries Matéis - Pôle Bien-Être Équin",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1476.29,
+    342.3,
+    326.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "uniferme_6475",
+   "name": "Uniferme",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1441.55,
+    298.64,
+    1646.61
+   ],
+   "building": 2247,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1441.39,
+     301.42,
+     1645.58
+    ],
+    "yaw": 0.207
+   }
+  },
+  {
+   "id": "hervier_mathieu_therapeute_en_ayurveda_f2e5",
+   "name": "Hervier Mathieu - Thérapeute En Ayurveda",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1270.38,
+    329.87,
+    3688.62
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "depp_s_8c13",
+   "name": "Depp's",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1370.93,
+    325.99,
+    3712.96
+   ],
+   "building": 989,
+   "source": "Overture"
+  },
+  {
+   "id": "cowork_rh_07fa",
+   "name": "Cowork Rh",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1541.22,
+    325.8,
+    3616.75
+   ],
+   "building": 1550,
+   "source": "Overture"
+  },
+  {
+   "id": "antiquites_marc_menzoyan_f214",
+   "name": "Antiquités Marc Menzoyan",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1529.17,
+    324.75,
+    3970.17
+   ],
+   "building": 1047,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1528.14,
+     327.42,
+     3970.39
+    ],
+    "yaw": 1.458
+   }
+  },
+  {
+   "id": "mon_livre_photo_tissu_ca13",
+   "name": "Mon Livre Photo Tissu",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1706.51,
+    323.58,
+    3881.85
+   ],
+   "building": 1081,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1705.54,
+     326.38,
+     3882.33
+    ],
+    "yaw": 1.193
+   }
+  },
+  {
+   "id": "christelle_langlet_3658",
+   "name": "Christelle Langlet",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1738.14,
+    323.19,
+    3811.34
+   ],
+   "building": 1487,
+   "source": "Overture"
+  },
+  {
+   "id": "claire_bazin_osteopathe_d_o_2d84",
+   "name": "Claire Bazin Ostéopathe (d.o.)",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1738.14,
+    323.19,
+    3811.34
+   ],
+   "building": 1487,
+   "source": "Overture"
+  },
+  {
+   "id": "philippe_watteau_jerome_didier_6d87",
+   "name": "Philippe Watteau & Jérôme Didier",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    1604.28,
+    327.79,
+    3823.31
+   ],
+   "building": 1510,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1605.02,
+     330.6,
+     3824.4
+    ],
+    "yaw": -0.107
+   }
+  },
+  {
+   "id": "ets_monchal_1233",
+   "name": "Ets Monchal",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1819.98,
+    321.48,
+    3709.43
+   ],
+   "building": 1433,
+   "source": "Overture"
+  },
+  {
+   "id": "lavieenvan_amenagement_de_van_et_fourgon_eec6",
+   "name": "Lavieenvan - Aménagement De Van Et Fourgon",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    1759.59,
+    325.98,
+    3562.69
+   ],
+   "building": 1617,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1759.19,
+     328.85,
+     3561.72
+    ],
+    "yaw": 0.585
+   }
+  },
+  {
+   "id": "lion_energies_f7cd",
+   "name": "Lion Energies",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    1773.42,
+    329.05,
+    3464.11
+   ],
+   "building": 1655,
+   "source": "Overture"
+  },
+  {
+   "id": "gite_la_chaplanie_fa08",
+   "name": "Gite La Chaplanie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1903.16,
+    329.15,
+    3412.02
+   ],
+   "building": 1802,
+   "source": "Overture"
+  },
+  {
+   "id": "etl_topographie_laser_be00",
+   "name": "Etl Topographie Laser",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1870.94,
+    321.83,
+    3685.4
+   ],
+   "building": 1425,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1869.95,
+     324.63,
+     3685.71
+    ],
+    "yaw": 1.827
+   }
+  },
+  {
+   "id": "cur_andeol_maison_de_village_avec_toit_t_63c0",
+   "name": "\"cœur Andéol\" Maison De Village Avec Toit Terrasse À Louer",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1857.01,
+    321.64,
+    3702.37
+   ],
+   "building": 1432,
+   "source": "Overture"
+  },
+  {
+   "id": "corps_a_coeur_550e",
+   "name": "Corps A Coeur",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1902.75,
+    321.66,
+    3669.09
+   ],
+   "building": 1277,
+   "source": "Overture"
+  },
+  {
+   "id": "terracotta_restaurant_8dfb",
+   "name": "Terracotta Restaurant",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1901.62,
+     323.95,
+     3741.04
+    ],
+    "yaw": -2.758
+   }
+  },
+  {
+   "id": "sdnet_78a6",
+   "name": "SDnet",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "gite_les_arches_3cbc",
+   "name": "Gîte Les Arches",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    1880.1,
+    320.49,
+    3785.94
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "boulangerie_patisserie_breugnot_5665",
+   "name": "Boulangerie Pâtisserie Breugnot",
+   "category": "boulangerie",
+   "label": "Boulangerie",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1850.47,
+     323.59,
+     3781.11
+    ],
+    "yaw": 1.968
+   }
+  },
+  {
+   "id": "aurelys_coiffure_d48c",
+   "name": "Aurélys Coiffure",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1849.23,
+     323.59,
+     3778.16
+    ],
+    "yaw": 1.968
+   }
+  },
+  {
+   "id": "l_oreal_professionnel_fr_bbf4",
+   "name": "L'Oréal Professionnel (FR)",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "mairie_deleguee_de_st_andeol_le_chateau__b911",
+   "name": "Mairie déléguée de St Andéol le Château - Commune de Beauvallon",
+   "category": "mairie",
+   "label": "Mairie",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1847.99,
+     323.59,
+     3775.21
+    ],
+    "yaw": 1.968
+   }
+  },
+  {
+   "id": "chorale_chant_deole_81ff",
+   "name": "Chorale Chant D’éole",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "france_equilibrage_d6a0",
+   "name": "France Equilibrage",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "arielle_maury_buignet_d7d8",
+   "name": "Arielle Maury Buignet",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "kls_france_3ce7",
+   "name": "Kls France",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "les_arches_f4dd",
+   "name": "Les Arches",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "aer_0d16",
+   "name": "Aer",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "duplay_fabienne_a9e1",
+   "name": "Duplay Fabienne",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "docteur_vanessa_potacsek_c29d",
+   "name": "Docteur Vanessa Potacsek",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "azulejos_fe1b",
+   "name": "Azulejos®",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "as_andeolaise_50a8",
+   "name": "As Andeolaise",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1850.25,
+    320.78,
+    3778.5
+   ],
+   "building": 1370,
+   "source": "Overture"
+  },
+  {
+   "id": "ma_douc_heure_1090",
+   "name": "Ma Douc'heure",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    1817.93,
+    320.93,
+    3811.65
+   ],
+   "building": 1362,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1818.9,
+     323.73,
+     3810.71
+    ],
+    "yaw": 2.716
+   }
+  },
+  {
+   "id": "marilyne_vera_sonotherapie_1ad1",
+   "name": "Marilyne Vera Sonothérapie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1817.93,
+    320.93,
+    3811.65
+   ],
+   "building": 1362,
+   "source": "Overture"
+  },
+  {
+   "id": "fabrice_collus_387c",
+   "name": "Fabrice Collus",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1810.72,
+    321.37,
+    3777.38
+   ],
+   "building": 1373,
+   "source": "Overture"
+  },
+  {
+   "id": "makkeo_bijoux_512b",
+   "name": "Makkeo Bijoux",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1810.72,
+    321.37,
+    3777.38
+   ],
+   "building": 1373,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1810.29,
+     324.21,
+     3776.43
+    ],
+    "yaw": 0.449
+   }
+  },
+  {
+   "id": "mission_truffe_44f3",
+   "name": "Mission Truffe",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1810.72,
+    321.37,
+    3777.38
+   ],
+   "building": 1373,
+   "source": "Overture"
+  },
+  {
+   "id": "place_nicolas_paradis_cd6d",
+   "name": "Place Nicolas Paradis",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1782.08,
+    322.21,
+    3756.09
+   ],
+   "building": 1463,
+   "source": "Overture"
+  },
+  {
+   "id": "elevage_d_andeol_b11b",
+   "name": "Elevage D'andéol",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2238.87,
+    316.7,
+    3454.31
+   ],
+   "building": 1883,
+   "source": "Overture"
+  },
+  {
+   "id": "charles_combustibles_4710",
+   "name": "Charles Combustibles",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2077.55,
+    317.89,
+    3641.32
+   ],
+   "building": 1308,
+   "source": "Overture"
+  },
+  {
+   "id": "restaurant_traiteur_jean_paul_boudon_d9dc",
+   "name": "Restaurant Traiteur Jean Paul Boudon",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    1992.79,
+    318.86,
+    3688.0
+   ],
+   "building": 1328,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1992.35,
+     321.69,
+     3687.05
+    ],
+    "yaw": 0.21
+   }
+  },
+  {
+   "id": "axa_9dd6",
+   "name": "AXA",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1978.25,
+    319.59,
+    3697.78
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "francois_besson_1279",
+   "name": "François Besson",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1953.42,
+    320.23,
+    3722.9
+   ],
+   "building": 1392,
+   "source": "Overture"
+  },
+  {
+   "id": "dre_sautereau_marie_2fd2",
+   "name": "Dre Sautereau Marie",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "la_bulle_essentielle_5ad7",
+   "name": "La Bulle Essentielle",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1898.65,
+     323.95,
+     3742.23
+    ],
+    "yaw": -2.758
+   }
+  },
+  {
+   "id": "gaelle_richard_praticienne_naturopathe_t_5d44",
+   "name": "Gaëlle Richard Praticienne Naturopathe & Trm Total Reset Method",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_de_cardiologie_des_drs_cart_rega_4898",
+   "name": "Cabinet De Cardiologie Des Drs Cart-regal Virginie Et Virieux Bertrand",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "pelletier_adelaide_e367",
+   "name": "Pelletier Adélaïde",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "so_cocooning_6098",
+   "name": "So' Cocooning",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "martin_rachel_6d88",
+   "name": "Martin Rachel",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_paul_toutenu_cc46",
+   "name": "Dr Paul Toutenu",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "maison_de_sante_pluridisciplinaire_saint_1324",
+   "name": "Maison De Santé Pluridisciplinaire Saint-andéol Le Château",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "julie_cortial_beauvallon_db90",
+   "name": "Julie Cortial - Beauvallon",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1899.75,
+    321.15,
+    3740.67
+   ],
+   "building": 1390,
+   "source": "Overture"
+  },
+  {
+   "id": "chateau_de_riverie_ac1a",
+   "name": "Chateau De Riverie",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    1941.89,
+    320.82,
+    3690.87
+   ],
+   "building": 1411,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1942.7,
+     323.59,
+     3690.17
+    ],
+    "yaw": -1.466
+   }
+  },
+  {
+   "id": "elevage_d_andeol_6abe",
+   "name": "Elevage d'Andéol",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2191.48,
+    326.46,
+    3063.57
+   ],
+   "building": 2034,
+   "source": "Overture"
+  },
+  {
+   "id": "plateau_sportif_a5f4",
+   "name": "Plateau Sportif",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1687.41,
+    339.0,
+    2919.09
+   ],
+   "building": 2151,
+   "source": "Overture"
+  },
+  {
+   "id": "mateis_o_bien_etre_22d2",
+   "name": "Matéis O Bien-être",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    1738.81,
+    317.84,
+    550.31
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "panse_betes_animalerie_de_proximite_morn_3197",
+   "name": "Panse Betes - Animalerie De Proximité Mornant",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1811.75,
+    309.04,
+    1090.02
+   ],
+   "building": 8195,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1811.01,
+     311.85,
+     1089.29
+    ],
+    "yaw": 0.78
+   }
+  },
+  {
+   "id": "ctpm_controle_technique_du_pays_mornanta_3927",
+   "name": "CTPM Controle Technique Du Pays Mornantais",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    1878.12,
+    308.88,
+    1046.73
+   ],
+   "building": 8181,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1878.87,
+     311.68,
+     1047.45
+    ],
+    "yaw": -2.372
+   }
+  },
+  {
+   "id": "la_ferme_du_mornantais_a68f",
+   "name": "La Ferme Du Mornantais",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2153.81,
+    301.02,
+    1158.73
+   ],
+   "building": 8208,
+   "source": "Overture"
+  },
+  {
+   "id": "le_chenil_de_la_cote_6f00",
+   "name": "Le Chenil de la Côte",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2182.0,
+    299.81,
+    1198.92
+   ],
+   "building": 8245,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2181.91,
+     302.61,
+     1199.96
+    ],
+    "yaw": 2.941
+   }
+  },
+  {
+   "id": "la_ferme_d_edith_015e",
+   "name": "La ferme d'édith",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2262.06,
+    294.46,
+    652.58
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "parc_aventure_4aba",
+   "name": "Parc Aventure",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2313.25,
+    294.32,
+    707.62
+   ],
+   "building": 6827,
+   "source": "Overture"
+  },
+  {
+   "id": "cendrine_funel_zootherapie_une_main_tend_176a",
+   "name": "Cendrine FUNEL | Zoothérapie | Une main tendue",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    2313.25,
+    294.32,
+    707.62
+   ],
+   "building": 6827,
+   "source": "Overture"
+  },
+  {
+   "id": "pension_de_la_cote_4738",
+   "name": "Pension de la Côte",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2313.25,
+    294.32,
+    707.62
+   ],
+   "building": 6827,
+   "source": "Overture"
+  },
+  {
+   "id": "murat_materiel_e217",
+   "name": "Murat Matériel",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2262.9,
+    304.69,
+    298.8
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "entrepot_grange_6354",
+   "name": "Entrepot Grange",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2346.71,
+    305.14,
+    345.85
+   ],
+   "building": 6787,
+   "source": "Overture"
+  },
+  {
+   "id": "itaxia_cab2",
+   "name": "Itaxia",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2346.71,
+    305.14,
+    345.85
+   ],
+   "building": 6787,
+   "source": "Overture"
+  },
+  {
+   "id": "menuiserie_marjollet_d34f",
+   "name": "Menuiserie Marjollet",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2433.77,
+    308.96,
+    383.78
+   ],
+   "building": 6804,
+   "source": "Overture"
+  },
+  {
+   "id": "guize_motoculture_58e5",
+   "name": "Guize Motoculture",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2426.98,
+    305.37,
+    456.5
+   ],
+   "building": 6795,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2426.73,
+     308.23,
+     455.46
+    ],
+    "yaw": 0.883
+   }
+  },
+  {
+   "id": "station_esso_bc17",
+   "name": "Station ESSO",
+   "category": "station",
+   "label": "Station-service",
+   "pos": [
+    2551.04,
+    311.06,
+    341.77
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "dacia_automobiles_en_pays_mormantais_4783",
+   "name": "Dacia Automobiles En Pays Mormantais",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2524.97,
+    313.59,
+    293.41
+   ],
+   "building": 6772,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2525.71,
+     316.37,
+     294.14
+    ],
+    "yaw": -2.341
+   }
+  },
+  {
+   "id": "gecape_sud_couverture_bfd3",
+   "name": "Gecape Sud Couverture",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2517.22,
+    315.26,
+    255.82
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "mouss_auto_mornant_7ff8",
+   "name": "Mouss'auto Mornant",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2558.85,
+    316.15,
+    213.56
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "seccom_c227",
+   "name": "Seccom",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2566.29,
+    316.64,
+    196.04
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "fca_esthetique_automobile_centre_de_prot_0fda",
+   "name": "FCA Esthétique Automobile - Centre de protection automobile, detailing",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2586.97,
+    315.49,
+    218.18
+   ],
+   "building": 6766,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2586.22,
+     318.29,
+     218.9
+    ],
+    "yaw": 2.352
+   }
+  },
+  {
+   "id": "o_carre_spa_598b",
+   "name": "Ô Carré Spa",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2606.05,
+    315.04,
+    216.8
+   ],
+   "building": 6765,
+   "source": "Overture"
+  },
+  {
+   "id": "piscines_desjoyaux_jpm_4622",
+   "name": "Piscines Desjoyaux JPM",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2606.05,
+    315.04,
+    216.8
+   ],
+   "building": 6765,
+   "source": "Overture"
+  },
+  {
+   "id": "petit_forestier_meubles_beauvallon_98d0",
+   "name": "Petit Forestier Meubles Beauvallon",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2987.58,
+    319.51,
+    415.04
+   ],
+   "building": 8345,
+   "source": "Overture"
+  },
+  {
+   "id": "dog_paradise_lyon_081a",
+   "name": "Dog Paradise Lyon",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2834.57,
+    287.52,
+    1240.21
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cordeo_solution_a87c",
+   "name": "Cordeo Solution",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2666.41,
+    315.07,
+    3012.83
+   ],
+   "building": 2112,
+   "source": "Overture"
+  },
+  {
+   "id": "associated_fight_fitness_club_9caa",
+   "name": "Associated Fight Fitness Club",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2609.29,
+    313.12,
+    3265.11
+   ],
+   "building": 1971,
+   "source": "Overture"
+  },
+  {
+   "id": "sarl_mat_paysage_c8de",
+   "name": "Sarl Mat Paysage",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2407.02,
+    306.11,
+    3870.11
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "hm_pa_company_fabricant_de_boisson_3c46",
+   "name": "Hm-pa Company Fabricant De Boisson",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2429.7,
+    304.91,
+    3836.06
+   ],
+   "building": 1162,
+   "source": "Overture"
+  },
+  {
+   "id": "retro_classic_bike_20fd",
+   "name": "Retro & Classic Bike",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2382.71,
+    306.57,
+    3746.24
+   ],
+   "building": 1180,
+   "source": "Overture"
+  },
+  {
+   "id": "alexandre_martin_80dd",
+   "name": "Alexandre Martin",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3491.8,
+    298.83,
+    3999.02
+   ],
+   "building": 8512,
+   "source": "Overture"
+  },
+  {
+   "id": "chapelle_saint_martin_de_cornas_aed1",
+   "name": "Chapelle Saint-Martin de Cornas",
+   "category": "eglise",
+   "label": "Église",
+   "pos": [
+    3472.31,
+    321.29,
+    3535.29
+   ],
+   "building": 8502,
+   "source": "Overture"
+  },
+  {
+   "id": "stand_de_la_roche_tir_fc45",
+   "name": "Stand de La Roche (Tir)",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    3280.75,
+    305.97,
+    2475.56
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "espace_franck_rossi_3ba0",
+   "name": "Espace Franck Rossi",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2525.91,
+    501.74,
+    -491.83
+   ],
+   "building": 3591,
+   "source": "Overture"
+  },
+  {
+   "id": "kasa_dream_645f",
+   "name": "Kasa Dream",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2458.97,
+    493.48,
+    -297.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "distributeur_aloe_vera_lyon_c9_creme_sti_331b",
+   "name": "Distributeur Aloe Vera Lyon C9 - Crème - Stick - Savon - Gelée - Gel - Pulpe - Compléments Alimentaires",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2458.97,
+    493.48,
+    -297.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "le_claude_chef_4e1e",
+   "name": "Le Claude Chef",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2458.97,
+    493.48,
+    -297.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "nutripuncteur_coach_vitalite_8f84",
+   "name": "Nutripuncteur- Coach Vitalité",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2458.97,
+    493.48,
+    -297.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "faure_escoffier_florence_14ef",
+   "name": "Faure Escoffier Florence",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2482.98,
+    498.83,
+    -325.99
+   ],
+   "building": 3564,
+   "source": "Overture"
+  },
+  {
+   "id": "sofia_belkziz_psychologue_05c4",
+   "name": "Sofia Belkziz Psychologue",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2482.98,
+    498.83,
+    -325.99
+   ],
+   "building": 3564,
+   "source": "Overture"
+  },
+  {
+   "id": "candice_reynaud_neuropsychologue_ee2f",
+   "name": "Candice Reynaud - Neuropsychologue",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2482.98,
+    498.83,
+    -325.99
+   ],
+   "building": 3564,
+   "source": "Overture"
+  },
+  {
+   "id": "wan_meenen_fabien_c1a8",
+   "name": "Wan Meenen Fabien",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2482.98,
+    498.83,
+    -325.99
+   ],
+   "building": 3564,
+   "source": "Overture"
+  },
+  {
+   "id": "sophie_de_chassey_eeec",
+   "name": "Sophie De Chassey",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2482.98,
+    498.83,
+    -325.99
+   ],
+   "building": 3564,
+   "source": "Overture"
+  },
+  {
+   "id": "yoga_me_243e",
+   "name": "Yoga-me",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -2482.98,
+    498.83,
+    -325.99
+   ],
+   "building": 3564,
+   "source": "Overture"
+  },
+  {
+   "id": "l_abri_des_savoirs_b893",
+   "name": "L'abri Des Savoirs",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    -2486.17,
+    498.93,
+    -333.48
+   ],
+   "building": 3565,
+   "source": "Overture"
+  },
+  {
+   "id": "regis_beraud_finance_sas_914b",
+   "name": "Regis Beraud Finance SAS",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2573.4,
+    504.42,
+    -151.43
+   ],
+   "building": 322,
+   "source": "Overture"
+  },
+  {
+   "id": "verguin_pierre_8ad4",
+   "name": "Verguin Pierre",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2573.12,
+    495.08,
+    -38.04
+   ],
+   "building": 355,
+   "source": "Overture"
+  },
+  {
+   "id": "font_gerard_immobilier_430d",
+   "name": "Font Gérard Immobilier",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2792.97,
+    545.56,
+    -101.88
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "seon_maconnerie_8707",
+   "name": "Seon Maçonnerie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1151.76,
+    393.51,
+    177.71
+   ],
+   "building": 4853,
+   "source": "Overture"
+  },
+  {
+   "id": "l_atelier_fleuriste_f97f",
+   "name": "L'atelier Fleuriste",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -1037.68,
+    397.87,
+    94.24
+   ],
+   "building": 4837,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -1036.82,
+     400.65,
+     93.64
+    ],
+    "yaw": -1.345
+   }
+  },
+  {
+   "id": "petit_atelier_lyonnais_835d",
+   "name": "Petit Atelier Lyonnais",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -2017.59,
+    448.42,
+    -543.96
+   ],
+   "building": 3649,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -2017.17,
+     451.16,
+     -544.91
+    ],
+    "yaw": -0.345
+   }
+  },
+  {
+   "id": "la_taniere_a06f",
+   "name": "La Tanière",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    -2296.74,
+    474.66,
+    -433.86
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ruchers_des_coteaux_ae7d",
+   "name": "Ruchers Des Coteaux",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2087.88,
+    453.16,
+    -536.15
+   ],
+   "building": 3646,
+   "source": "Overture"
+  },
+  {
+   "id": "le_relais_de_bellevue_de80",
+   "name": "Le Relais De Bellevue",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -2344.68,
+    477.44,
+    -645.74
+   ],
+   "building": 3678,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -2346.39,
+     480.38,
+     -644.51
+    ],
+    "yaw": 1.124
+   }
+  },
+  {
+   "id": "saccucci_pneus_8c8d",
+   "name": "Saccucci Pneus",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    -2344.68,
+    477.44,
+    -645.74
+   ],
+   "building": 3678,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -2345.01,
+     480.38,
+     -647.4
+    ],
+    "yaw": 1.124
+   }
+  },
+  {
+   "id": "kinetic_systems_a93d",
+   "name": "Kinétic Systems",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2344.68,
+    477.44,
+    -645.74
+   ],
+   "building": 3678,
+   "source": "Overture"
+  },
+  {
+   "id": "la_ferme_du_bon_temps_7340",
+   "name": "La Ferme Du Bon Temps",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2344.68,
+    477.44,
+    -645.74
+   ],
+   "building": 3678,
+   "source": "Overture"
+  },
+  {
+   "id": "europoly_4543",
+   "name": "Europoly",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    -2344.68,
+    477.44,
+    -645.74
+   ],
+   "building": 3678,
+   "source": "Overture"
+  },
+  {
+   "id": "canton_de_mornant_f993",
+   "name": "Canton de Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1980.04,
+    427.18,
+    -968.16
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cecile_daguze_shiatsu_d912",
+   "name": "Cécile Daguzé Shiatsu",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -1143.39,
+    391.09,
+    -934.97
+   ],
+   "building": 3842,
+   "source": "Overture"
+  },
+  {
+   "id": "jolibat_palabost_4724",
+   "name": "Jolibat & Palabost",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -878.36,
+    403.21,
+    -1021.8
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "wms_menuiserie_serrurie_b572",
+   "name": "Wms Menuiserie Serrurie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1540.1,
+    397.23,
+    -1132.15
+   ],
+   "building": 8589,
+   "source": "Overture"
+  },
+  {
+   "id": "le_clos_du_perret_d0d5",
+   "name": "Le Clos Du Perret",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    -1484.61,
+    390.71,
+    -1147.73
+   ],
+   "building": 8598,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -1484.82,
+     393.52,
+     -1148.77
+    ],
+    "yaw": -0.333
+   }
+  },
+  {
+   "id": "bien_dans_leurs_pattes_educateur_comport_c8b6",
+   "name": "Bien Dans Leurs Pattes - Éducateur Comportementaliste",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2538.22,
+    472.37,
+    -1548.17
+   ],
+   "building": 8757,
+   "source": "Overture"
+  },
+  {
+   "id": "mairie_b179",
+   "name": "Mairie",
+   "category": "mairie",
+   "label": "Mairie",
+   "pos": [
+    -2571.96,
+    472.59,
+    -1553.59
+   ],
+   "building": 108,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -2571.55,
+     475.41,
+     -1554.61
+    ],
+    "yaw": 0.501
+   }
+  },
+  {
+   "id": "maite_popinet_coaching_pnl_hypnose_gest__0819",
+   "name": "Maite Popinet - Coaching, Pnl, Hypnose, Gest®-emdr, Yoga, Hygiène De Vie / Monts Du Lyonnais Chaussan Et Visio",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -2590.63,
+    472.31,
+    -1544.85
+   ],
+   "building": 130,
+   "source": "Overture"
+  },
+  {
+   "id": "marine_cornet_osteopathe_d_o_chaussan_52b9",
+   "name": "Marine Cornet Ostéopathe D.o Chaussan",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -2590.63,
+    472.31,
+    -1544.85
+   ],
+   "building": 130,
+   "source": "Overture"
+  },
+  {
+   "id": "peroline_drevon_instant_t_e6f1",
+   "name": "Péroline Drevon - Instant T",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2521.09,
+    452.52,
+    -1395.89
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "secret_beaute_3f5a",
+   "name": "Secret Beauté",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    -2473.85,
+    434.46,
+    -1244.06
+   ],
+   "building": 8537,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -2474.86,
+     437.17,
+     -1243.81
+    ],
+    "yaw": 1.787
+   }
+  },
+  {
+   "id": "ecolomise_b898",
+   "name": "Écolomise",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2656.82,
+    472.01,
+    -1587.84
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "rse_solutions_ba04",
+   "name": "Rse Solutions",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2602.01,
+    475.95,
+    -1617.67
+   ],
+   "building": 98,
+   "source": "Overture"
+  },
+  {
+   "id": "r_lys_coiffure_33cc",
+   "name": "R LYS Coiffure",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2549.76,
+    475.21,
+    -1623.37
+   ],
+   "building": 8813,
+   "source": "Overture"
+  },
+  {
+   "id": "annie_mazuy_kinesiologue_certifiee_5851",
+   "name": "Annie Mazuy Kinesiologue Certifiee",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2612.51,
+    471.25,
+    -1548.64
+   ],
+   "building": 132,
+   "source": "Overture"
+  },
+  {
+   "id": "bar_de_la_poste_4d75",
+   "name": "Bar de la poste",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    -2594.71,
+    472.54,
+    -1556.33
+   ],
+   "building": 110,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -2594.05,
+     475.32,
+     -1557.14
+    ],
+    "yaw": -1.039
+   }
+  },
+  {
+   "id": "le_clos_du_perret_d0cc",
+   "name": "Le Clos Du Perret",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    -1939.7,
+    446.22,
+    -1742.04
+   ],
+   "building": 8867,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -1940.54,
+     449.04,
+     -1742.86
+    ],
+    "yaw": -0.675
+   }
+  },
+  {
+   "id": "la_ferme_mielifique_7b3e",
+   "name": "La Ferme Mielifique",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -1135.42,
+    461.38,
+    -2285.34
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "gaec_du_perret_deab",
+   "name": "Gaec Du Perret",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -2408.79,
+    471.82,
+    -2240.51
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "gaillard_et_martini_333d",
+   "name": "Gaillard Et Martini",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3089.03,
+    332.47,
+    -2377.88
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "taluyers_services_piscines_0de9",
+   "name": "Taluyers Services Piscines",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    3241.4,
+    342.61,
+    -2181.19
+   ],
+   "building": 9240,
+   "source": "Overture"
+  },
+  {
+   "id": "atoubijoux_f575",
+   "name": "Atoubijoux",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    3477.99,
+    342.44,
+    -2330.64
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "elise_brioul_photographic_3f64",
+   "name": "Elise Brioul Photographic",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3490.09,
+    343.35,
+    -2302.04
+   ],
+   "building": 11007,
+   "source": "Overture"
+  },
+  {
+   "id": "comite_des_fetes_de_taluyers_65d6",
+   "name": "Comité des fêtes de taluyers",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2976.88,
+    333.54,
+    -1759.92
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "king_pizza_2140",
+   "name": "King Pizza",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2753.31,
+    340.85,
+    -2368.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "domaine_de_prapin_99fd",
+   "name": "Domaine de Prapin",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2538.74,
+    345.75,
+    -2369.89
+   ],
+   "building": 9304,
+   "source": "Overture"
+  },
+  {
+   "id": "bccl_basket_club_des_coteaux_du_lyonnais_9858",
+   "name": "BCCL - Basket Club des Coteaux du Lyonnais",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1517.58,
+    393.98,
+    -2591.26
+   ],
+   "building": 10541,
+   "source": "Overture"
+  },
+  {
+   "id": "ancienne_gare_de_st_laurent_d_agny_bf13",
+   "name": "Ancienne Gare De St Laurent D Agny",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1479.57,
+    394.05,
+    -2657.16
+   ],
+   "building": 10391,
+   "source": "Overture"
+  },
+  {
+   "id": "earl_des_fontaines_cf81",
+   "name": "Earl Des Fontaines",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1509.16,
+    404.91,
+    -2907.57
+   ],
+   "building": 10357,
+   "source": "Overture"
+  },
+  {
+   "id": "chez_bonjour_anne_marie_00fe",
+   "name": "Chez Bonjour Anne-Marie",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    1085.53,
+    405.3,
+    -2815.74
+   ],
+   "building": 10205,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1084.59,
+     408.07,
+     -2816.18
+    ],
+    "yaw": 1.324
+   }
+  },
+  {
+   "id": "amicale_boule_de_saint_laurent_d_agny_f012",
+   "name": "Amicale Boule De Saint Laurent D'agny",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1299.27,
+    401.04,
+    -2759.38
+   ],
+   "building": 10425,
+   "source": "Overture"
+  },
+  {
+   "id": "etang_du_planil_d244",
+   "name": "Étang du Planil",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1402.37,
+    388.77,
+    -2580.06
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "julienmagicien_4a93",
+   "name": "Julienmagicien",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1057.92,
+    390.85,
+    -2594.53
+   ],
+   "building": 9980,
+   "source": "Overture"
+  },
+  {
+   "id": "espace_jeunes_intercommunal_saint_lauren_bd2b",
+   "name": "Espace Jeunes Intercommunal Saint-Laurent d'Agny",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1054.82,
+    392.62,
+    -2629.49
+   ],
+   "building": 10034,
+   "source": "Overture"
+  },
+  {
+   "id": "bleu_horizon_conseil_b519",
+   "name": "Bleu Horizon Conseil",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1097.04,
+    396.21,
+    -2671.99
+   ],
+   "building": 10447,
+   "source": "Overture"
+  },
+  {
+   "id": "microbrasserie_bar_la_chenou_b71e",
+   "name": "Microbrasserie & Bar La Chénou",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1012.36,
+    398.45,
+    -2749.3
+   ],
+   "building": 10060,
+   "source": "Overture"
+  },
+  {
+   "id": "arc_en_soins_a0c7",
+   "name": "Arc en Soins",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1012.36,
+    398.45,
+    -2749.3
+   ],
+   "building": 10060,
+   "source": "Overture"
+  },
+  {
+   "id": "emilie_charvolin_energeticienne_sonother_a1b6",
+   "name": "Emilie Charvolin - Energéticienne Sonothérapeute -",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1012.36,
+    398.45,
+    -2749.3
+   ],
+   "building": 10060,
+   "source": "Overture"
+  },
+  {
+   "id": "corinne_marco_art_therapeute_842a",
+   "name": "Corinne Marco - Art Thérapeute",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1012.36,
+    398.45,
+    -2749.3
+   ],
+   "building": 10060,
+   "source": "Overture"
+  },
+  {
+   "id": "amand_d_prothesiste_ongulaire_92a5",
+   "name": "Amand D - Prothésiste Ongulaire",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    1012.36,
+    398.45,
+    -2749.3
+   ],
+   "building": 10060,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1012.14,
+     401.13,
+     -2748.28
+    ],
+    "yaw": -3.031
+   }
+  },
+  {
+   "id": "st_laurent_d_agny_7d45",
+   "name": "St Laurent D'agny",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    955.09,
+    395.77,
+    -2760.91
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "b_e_bret_4707",
+   "name": "B.e Bret",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    943.58,
+    390.49,
+    -2615.62
+   ],
+   "building": 10029,
+   "source": "Overture"
+  },
+  {
+   "id": "massage_aux_rivieres_af27",
+   "name": "Massage Aux Rivières",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -369.02,
+    442.91,
+    -2577.22
+   ],
+   "building": 10760,
+   "source": "Overture"
+  },
+  {
+   "id": "arbo_creation_f809",
+   "name": "Arbo Creation",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -211.86,
+    457.71,
+    -2718.94
+   ],
+   "building": 10771,
+   "source": "Overture"
+  },
+  {
+   "id": "eloise_huan_4830",
+   "name": "Eloise Huan",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    240.65,
+    452.35,
+    -2870.11
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "financiere_saint_vincent_8868",
+   "name": "Financière Saint-vincent",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    78.89,
+    467.23,
+    -2858.93
+   ],
+   "building": 10693,
+   "source": "Overture"
+  },
+  {
+   "id": "outplacement_et_reclassement_90a9",
+   "name": "Outplacement Et Reclassement",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    149.79,
+    460.18,
+    -2827.08
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "emplacement_no_1_lyon_2788",
+   "name": "Emplacement No. 1 Lyon",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    512.11,
+    417.63,
+    -2954.04
+   ],
+   "building": 10152,
+   "source": "Overture"
+  },
+  {
+   "id": "casarese_df1f",
+   "name": "Casarèse",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    489.1,
+    421.04,
+    -2991.82
+   ],
+   "building": 10159,
+   "source": "Overture"
+  },
+  {
+   "id": "taxi_de_st_laurent_d_agny_4d7d",
+   "name": "Taxi De St Laurent D'agny",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    523.63,
+    415.76,
+    -2877.1
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "koya_architecture_interieure_8869",
+   "name": "Koya Architecture Interieure",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    478.94,
+    419.73,
+    -2703.04
+   ],
+   "building": 10086,
+   "source": "Overture"
+  },
+  {
+   "id": "marc_moto_3341",
+   "name": "Marc Moto",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    374.42,
+    429.13,
+    -2695.39
+   ],
+   "building": 10079,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     373.44,
+     431.97,
+     -2695.75
+    ],
+    "yaw": 1.191
+   }
+  },
+  {
+   "id": "ticeo_2195",
+   "name": "Ticeo",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    314.59,
+    431.31,
+    -2597.5
+   ],
+   "building": 10750,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     314.5,
+     434.03,
+     -2596.46
+    ],
+    "yaw": 2.696
+   }
+  },
+  {
+   "id": "mycfia_645b",
+   "name": "Mycfia",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    903.99,
+    378.53,
+    -1883.89
+   ],
+   "building": 9655,
+   "source": "Overture"
+  },
+  {
+   "id": "entreprise_dalaison_roches_naturelles_et_9d1b",
+   "name": "Entreprise Dalaison Roches Naturelles Et Décoratives",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    1400.62,
+    362.81,
+    -1868.15
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "espaces_verts_chopard_2d83",
+   "name": "Espaces Verts Chopard",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1408.48,
+    368.54,
+    -1986.76
+   ],
+   "building": 9531,
+   "source": "Overture"
+  },
+  {
+   "id": "mme_propre_ee78",
+   "name": "Mme.propre",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1289.46,
+    369.11,
+    -1970.78
+   ],
+   "building": 9522,
+   "source": "Overture"
+  },
+  {
+   "id": "le_chant_du_silence_laurence_blaise_yoga_9178",
+   "name": "Le Chant Du Silence Laurence Blaise - Yoga Et Sonothérapie",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1403.64,
+    370.65,
+    -2013.78
+   ],
+   "building": 9543,
+   "source": "Overture"
+  },
+  {
+   "id": "retour_a_soi_qi_gong_shiatsu_0152",
+   "name": "Retour À Soi - Qi Gong Shiatsu",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1403.64,
+    370.65,
+    -2013.78
+   ],
+   "building": 9543,
+   "source": "Overture"
+  },
+  {
+   "id": "gaec_la_rosee_du_matin_3356",
+   "name": "Gaec La Rosee Du Matin",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1042.62,
+    379.44,
+    -1959.91
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "sicoly_producteurs_8936",
+   "name": "Sicoly Producteurs",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    825.87,
+    384.34,
+    -1951.59
+   ],
+   "building": 9639,
+   "source": "Overture"
+  },
+  {
+   "id": "gregory_magotiaux_9622",
+   "name": "Grégory Magotiaux",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    792.34,
+    384.76,
+    -1960.01
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "l_atelier_de_l_image_frederic_denis_85f7",
+   "name": "L'atelier De L'image - Frédéric Denis",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    792.34,
+    384.76,
+    -1960.01
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "l_attrape_troupe_6ae0",
+   "name": "L'attrape Troupe",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    792.34,
+    384.76,
+    -1960.01
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "sica_sicodis_176e",
+   "name": "Sica Sicodis",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    825.87,
+    384.34,
+    -1951.59
+   ],
+   "building": 9639,
+   "source": "Overture"
+  },
+  {
+   "id": "coop_agricole_coteaux_lyonnais_7918",
+   "name": "Coop Agricole Coteaux Lyonnais",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    717.85,
+    387.57,
+    -1981.34
+   ],
+   "building": 9665,
+   "source": "Overture"
+  },
+  {
+   "id": "batieenart_8d57",
+   "name": "Batieenart",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    817.63,
+    385.11,
+    -1987.79
+   ],
+   "building": 9631,
+   "source": "Overture"
+  },
+  {
+   "id": "emcs_formation_7dd3",
+   "name": "Emcs Formation",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    813.41,
+    386.23,
+    -2081.29
+   ],
+   "building": 9605,
+   "source": "Overture"
+  },
+  {
+   "id": "marie_monnery_voyant_ressources_et_conse_95d6",
+   "name": "Marie Monnery-voyant/ressources Et Conseils",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1029.77,
+    381.01,
+    -2158.65
+   ],
+   "building": 9726,
+   "source": "Overture"
+  },
+  {
+   "id": "thiebault_carole_naturopathe_2a4a",
+   "name": "Thiebault Carole Naturopathe",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1029.77,
+    381.01,
+    -2158.65
+   ],
+   "building": 9726,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_pechenart_franck_5e07",
+   "name": "Dr Pechenart Franck",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1029.77,
+    381.01,
+    -2158.65
+   ],
+   "building": 9726,
+   "source": "Overture"
+  },
+  {
+   "id": "aurelyne_guiblain_osteopathe_d9c5",
+   "name": "Aurélyne Guiblain Ostéopathe",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1029.77,
+    381.01,
+    -2158.65
+   ],
+   "building": 9726,
+   "source": "Overture"
+  },
+  {
+   "id": "psychomotricienne_coralie_dufermont_9ff7",
+   "name": "Psychomotricienne - Coralie Dufermont",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1029.77,
+    381.01,
+    -2158.65
+   ],
+   "building": 9726,
+   "source": "Overture"
+  },
+  {
+   "id": "stephanie_bouvier_c86d",
+   "name": "Stéphanie Bouvier",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1029.77,
+    381.01,
+    -2158.65
+   ],
+   "building": 9726,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_infirmier_lyonnet_garcia_d15e",
+   "name": "Cabinet Infirmier Lyonnet Garcia",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1029.77,
+    381.01,
+    -2158.65
+   ],
+   "building": 9726,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_anne_le_brun_0bfc",
+   "name": "Dr Anne Le Brun",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    973.94,
+    382.46,
+    -2239.09
+   ],
+   "building": 9738,
+   "source": "Overture"
+  },
+  {
+   "id": "la_maison_de_la_beaute_82d2",
+   "name": "La Maison De La Beauté",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    973.94,
+    382.46,
+    -2239.09
+   ],
+   "building": 9738,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     975.56,
+     385.25,
+     -2238.15
+    ],
+    "yaw": -3.078
+   }
+  },
+  {
+   "id": "dr_floriane_perrillat_collomb_32c1",
+   "name": "Dr Floriane Perrillat-collomb",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    973.94,
+    382.46,
+    -2239.09
+   ],
+   "building": 9738,
+   "source": "Overture"
+  },
+  {
+   "id": "les_fleurs_d_irene_l_atelier_b741",
+   "name": "Les fleurs d'Irène-L'Atelier",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    973.94,
+    382.46,
+    -2239.09
+   ],
+   "building": 9738,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     972.36,
+     385.25,
+     -2237.94
+    ],
+    "yaw": -3.078
+   }
+  },
+  {
+   "id": "murat_materiel_bd80",
+   "name": "Murat Matériel",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1005.39,
+    381.04,
+    -2269.04
+   ],
+   "building": 9749,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1006.42,
+     383.73,
+     -2269.2
+    ],
+    "yaw": -1.141
+   }
+  },
+  {
+   "id": "psychomotricienne_lea_dagouret_bfd9",
+   "name": "Psychomotricienne - Léa Dagouret",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture"
+  },
+  {
+   "id": "l_atelier_de_clementine_f500",
+   "name": "L'atelier De Clémentine",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     982.61,
+     384.41,
+     -2284.18
+    ],
+    "yaw": 0.846
+   }
+  },
+  {
+   "id": "brigitte_meyling_thimonier_hypnose_a7ba",
+   "name": "Brigitte Meyling Thimonier Hypnose",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture"
+  },
+  {
+   "id": "delor_cloe_sylvie_helene_1ca3",
+   "name": "Delor Cloe Sylvie Helene",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture"
+  },
+  {
+   "id": "orthophoniste_anne_marie_koschall_0589",
+   "name": "Orthophoniste Anne-marie Koschall",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture"
+  },
+  {
+   "id": "boussand_morgane_3434",
+   "name": "Boussand Morgane",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture"
+  },
+  {
+   "id": "chez_jade_vival_dde4",
+   "name": "Chez Jade - Vival",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     984.73,
+     384.41,
+     -2286.58
+    ],
+    "yaw": 0.846
+   }
+  },
+  {
+   "id": "vival_7463",
+   "name": "Vival",
+   "category": "supermarche",
+   "label": "Supermarché",
+   "pos": [
+    984.17,
+    382.54,
+    -2321.87
+   ],
+   "building": 9797,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     983.14,
+     385.46,
+     -2321.8
+    ],
+    "yaw": 1.616
+   }
+  },
+  {
+   "id": "l_atelier_des_co_pains_4b59",
+   "name": "L'Atelier des Co'pains",
+   "category": "boulangerie",
+   "label": "Boulangerie",
+   "pos": [
+    985.79,
+    381.58,
+    -2286.9
+   ],
+   "building": 9783,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     986.85,
+     384.41,
+     -2288.97
+    ],
+    "yaw": 0.846
+   }
+  },
+  {
+   "id": "pizz_a_mama_st_laurent_567d",
+   "name": "PIZZ' A MAMA St Laurent",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    967.92,
+    383.55,
+    -2318.8
+   ],
+   "building": 9799,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     968.2,
+     386.38,
+     -2319.88
+    ],
+    "yaw": 0.841
+   }
+  },
+  {
+   "id": "ideal_motor_service_8a58",
+   "name": "Idéal Motor Service",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    853.26,
+    390.7,
+    -2475.56
+   ],
+   "building": 9878,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     852.22,
+     393.5,
+     -2475.64
+    ],
+    "yaw": 1.526
+   }
+  },
+  {
+   "id": "fanny_vincent_coiffure_privee_f325",
+   "name": "Fanny Vincent Coiffure Privée",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    797.99,
+    392.64,
+    -2494.6
+   ],
+   "building": 9869,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     797.01,
+     395.49,
+     -2494.97
+    ],
+    "yaw": 0.881
+   }
+  },
+  {
+   "id": "aerodrome_de_brindas_e705",
+   "name": "Aérodrome de Brindas",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    943.69,
+    388.17,
+    -2534.71
+   ],
+   "building": 9941,
+   "source": "Overture"
+  },
+  {
+   "id": "presta_pro_maconnerie_amenagement_interi_4d5b",
+   "name": "Presta-pro Maconnerie Amenagement Interieur Exterieur",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    983.33,
+    387.46,
+    -2532.45
+   ],
+   "building": 9944,
+   "source": "Overture"
+  },
+  {
+   "id": "isabelle_galand_massage_tuina_1c9d",
+   "name": "Isabelle Galand - Massage Tuina",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1031.83,
+    386.01,
+    -2500.06
+   ],
+   "building": 9916,
+   "source": "Overture"
+  },
+  {
+   "id": "restaurant_le_belly_s_d267",
+   "name": "Restaurant Le Belly's",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    1025.54,
+    385.2,
+    -2466.45
+   ],
+   "building": 9895,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1027.84,
+     387.96,
+     -2465.73
+    ],
+    "yaw": -3.085
+   }
+  },
+  {
+   "id": "agribio_rhone_et_loire_f68f",
+   "name": "Agribio Rhône et Loire",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1025.54,
+    385.2,
+    -2466.45
+   ],
+   "building": 9895,
+   "source": "Overture"
+  },
+  {
+   "id": "florence_cholvy_architecte_d_interieur_1419",
+   "name": "Florence Cholvy - Architecte d'intérieur",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1025.54,
+    385.2,
+    -2466.45
+   ],
+   "building": 9895,
+   "source": "Overture"
+  },
+  {
+   "id": "comptoir_canailles_1975",
+   "name": "Comptoir Canailles",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    1025.54,
+    385.2,
+    -2466.45
+   ],
+   "building": 9895,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1024.65,
+     387.96,
+     -2465.55
+    ],
+    "yaw": -3.085
+   }
+  },
+  {
+   "id": "le_saint_laurent_8d8f",
+   "name": "Le Saint Laurent",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    1004.59,
+    384.92,
+    -2437.69
+   ],
+   "building": 9823,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1005.29,
+     387.65,
+     -2436.87
+    ],
+    "yaw": -1.638
+   }
+  },
+  {
+   "id": "orpi_coteaux_immobilier_6145",
+   "name": "ORPI Coteaux Immobilier",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    967.92,
+    383.55,
+    -2318.8
+   ],
+   "building": 9799,
+   "source": "Overture"
+  },
+  {
+   "id": "la_belle_etoile_1441",
+   "name": "La Belle Etoile",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    984.02,
+    383.19,
+    -2344.38
+   ],
+   "building": 9795,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     982.98,
+     386.06,
+     -2344.42
+    ],
+    "yaw": 1.63
+   }
+  },
+  {
+   "id": "nt_menuisier_0434",
+   "name": "Nt Menuisier",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    964.45,
+    384.8,
+    -2357.29
+   ],
+   "building": 9809,
+   "source": "Overture"
+  },
+  {
+   "id": "roseanne_watts_psychologue_neuropsycholo_e4cb",
+   "name": "Roseanne Watts - Psychologue - Neuropsychologue À Domicile",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    964.45,
+    384.8,
+    -2357.29
+   ],
+   "building": 9809,
+   "source": "Overture"
+  },
+  {
+   "id": "gymnastique_volontaire_st_laurent_d_ag_166a",
+   "name": "Gymnastique Volontaire St Laurent D'ag",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    964.45,
+    384.8,
+    -2357.29
+   ],
+   "building": 9809,
+   "source": "Overture"
+  },
+  {
+   "id": "le_lien_des_saint_laurent_9548",
+   "name": "Le lien des Saint Laurent",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    984.57,
+    384.26,
+    -2385.48
+   ],
+   "building": 9807,
+   "source": "Overture"
+  },
+  {
+   "id": "mairie_de_saint_laurent_d_agny_ee44",
+   "name": "Mairie de Saint-Laurent d'Agny",
+   "category": "mairie",
+   "label": "Mairie",
+   "pos": [
+    984.57,
+    384.26,
+    -2385.48
+   ],
+   "building": 9807,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     983.53,
+     387.09,
+     -2385.51
+    ],
+    "yaw": 1.621
+   }
+  },
+  {
+   "id": "ht_beau_bo_4c99",
+   "name": "Ht Beau Bo",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1086.19,
+    386.58,
+    -2484.64
+   ],
+   "building": 9899,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1085.5,
+     389.32,
+     -2483.84
+    ],
+    "yaw": 2.001
+   }
+  },
+  {
+   "id": "eglise_romane_de_st_laurent_d_agny_293f",
+   "name": "Église Romane de St-Laurent-d'Agny",
+   "category": "eglise",
+   "label": "Église",
+   "pos": [
+    1067.28,
+    386.64,
+    -2500.03
+   ],
+   "building": 9905,
+   "source": "Overture"
+  },
+  {
+   "id": "salle_saint_laurent_8c55",
+   "name": "Salle Saint Laurent",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1086.19,
+    386.58,
+    -2484.64
+   ],
+   "building": 9899,
+   "source": "Overture"
+  },
+  {
+   "id": "struktur_3f22",
+   "name": "Struktur",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1063.45,
+    388.02,
+    -2537.82
+   ],
+   "building": 9952,
+   "source": "Overture"
+  },
+  {
+   "id": "flexmotion_3f3b",
+   "name": "Flexmotion",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1249.99,
+    387.66,
+    -2549.5
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "callybso_0c84",
+   "name": "Callybso",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1213.84,
+    376.65,
+    -2290.75
+   ],
+   "building": 9370,
+   "source": "Overture"
+  },
+  {
+   "id": "barrier_jean_claude_c6f8",
+   "name": "Barrier Jean-claude",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1208.4,
+    375.9,
+    -2206.16
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "risi_paul_6cb3",
+   "name": "Risi Paul",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1169.93,
+    376.88,
+    -2183.03
+   ],
+   "building": 9429,
+   "source": "Overture"
+  },
+  {
+   "id": "le_vieux_mouval_4c55",
+   "name": "Le Vieux Mouval",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1351.36,
+    379.65,
+    -2176.59
+   ],
+   "building": 9446,
+   "source": "Overture"
+  },
+  {
+   "id": "association_yoda_tous_vers_l_avenir_et_l_d6e5",
+   "name": "Association Yoda Tous Vers L'avenir Et L'avenir De Tous.",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    1641.2,
+    377.18,
+    -2120.9
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "espace_jeunes_intercommunal_saint_lauren_3ffa",
+   "name": "Espace Jeunes Intercommunal Saint-Laurent d'Agny",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    1452.24,
+    391.51,
+    -2548.0
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "la_ferme_du_bon_temps_18af",
+   "name": "La ferme du bon temps",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -623.66,
+    403.48,
+    -1403.38
+   ],
+   "building": 9072,
+   "source": "Overture"
+  },
+  {
+   "id": "lugdunum_tir_48a2",
+   "name": "Lugdunum Tir",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -100.74,
+    367.94,
+    -1087.88
+   ],
+   "building": 9153,
+   "source": "Overture"
+  },
+  {
+   "id": "christin_gilles_multi_services_6031",
+   "name": "Christin Gilles Multi-services",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -485.6,
+    384.64,
+    -716.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "futurovia_3625",
+   "name": "Futurovia",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -554.8,
+    386.95,
+    -728.57
+   ],
+   "building": 4034,
+   "source": "Overture"
+  },
+  {
+   "id": "sublime_emoi_dd17",
+   "name": "Sublime Émoi",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    -415.85,
+    381.21,
+    -729.47
+   ],
+   "building": 4174,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -416.92,
+     384.08,
+     -729.68
+    ],
+    "yaw": 0.534
+   }
+  },
+  {
+   "id": "spl_enfance_en_pays_mornantais_51a0",
+   "name": "SPL Enfance en Pays Mornantais",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -299.2,
+    375.35,
+    -700.73
+   ],
+   "building": 4162,
+   "source": "Overture"
+  },
+  {
+   "id": "immobringer_11f1",
+   "name": "Immobringer",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -353.15,
+    378.02,
+    -754.33
+   ],
+   "building": 4078,
+   "source": "Overture"
+  },
+  {
+   "id": "l_avant_apres_ee2d",
+   "name": "L'avant/après",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    -378.83,
+    379.53,
+    -734.87
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "centre_departemental_de_sante_et_d_educa_0a41",
+   "name": "Centre Départemental de Santé et d'Éducation Sexuelle",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -206.6,
+    369.43,
+    -780.59
+   ],
+   "building": 4129,
+   "source": "Overture"
+  },
+  {
+   "id": "copamo_communaute_de_communes_du_pays_mo_3c11",
+   "name": "Copamo - Communauté de communes du Pays Mornantais",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -182.8,
+    368.15,
+    -787.74
+   ],
+   "building": 4128,
+   "source": "Overture"
+  },
+  {
+   "id": "du_stade_paul_verguin_b2b4",
+   "name": "Du Stade Paul Verguin",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -5.62,
+    361.89,
+    -780.75
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "stade_de_mornant_1963",
+   "name": "Stade De Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    92.5,
+    358.38,
+    -751.3
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "pompiers_480c",
+   "name": "Pompiers",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    48.47,
+    358.81,
+    -871.8
+   ],
+   "building": 4124,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     47.75,
+     361.62,
+     -872.55
+    ],
+    "yaw": 1.018
+   }
+  },
+  {
+   "id": "refuge_de_haute_combe_79ae",
+   "name": "Refuge De Haute Combe",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    9.98,
+    360.72,
+    -812.96
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "le_croissant_fertile_3f8d",
+   "name": "Le Croissant Fertile",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    539.71,
+    352.88,
+    -765.18
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ecuries_des_ollagnons_36db",
+   "name": "Ecuries des Ollagnons",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    524.1,
+    352.13,
+    -544.48
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "agate_velours_bijoux_de_createur_lyon_09b0",
+   "name": "Agate & Velours - Bijoux De Créateur - Lyon",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    127.92,
+    370.74,
+    -265.51
+   ],
+   "building": 6219,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     124.93,
+     373.51,
+     -264.06
+    ],
+    "yaw": 0.77
+   }
+  },
+  {
+   "id": "association_d_aide_et_de_maintien_a_domi_eea8",
+   "name": "Association D'aide Et De Maintien À Domicile Du Pays Mornantais",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    127.92,
+    370.74,
+    -265.51
+   ],
+   "building": 6219,
+   "source": "Overture"
+  },
+  {
+   "id": "eveil_en_pays_mornantais_gilles_1a17",
+   "name": "Eveil En Pays Mornantais Gilles",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    127.92,
+    370.74,
+    -265.51
+   ],
+   "building": 6219,
+   "source": "Overture"
+  },
+  {
+   "id": "calmcouture_a0e0",
+   "name": "Càlmcouture",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    127.92,
+    370.74,
+    -265.51
+   ],
+   "building": 6219,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     127.23,
+     373.51,
+     -266.29
+    ],
+    "yaw": 0.77
+   }
+  },
+  {
+   "id": "amad_mornant_b2a5",
+   "name": "Amad mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    127.92,
+    370.74,
+    -265.51
+   ],
+   "building": 6219,
+   "source": "Overture"
+  },
+  {
+   "id": "la_fabrik_des_pepites_687f",
+   "name": "La Fabrik des Pépites",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    127.92,
+    370.74,
+    -265.51
+   ],
+   "building": 6219,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     129.52,
+     373.51,
+     -268.52
+    ],
+    "yaw": 0.77
+   }
+  },
+  {
+   "id": "dr_perrin_pierre_enguerran_75c3",
+   "name": "Dr Perrin Pierre Enguerran",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    182.55,
+    371.07,
+    -281.48
+   ],
+   "building": 6245,
+   "source": "Overture"
+  },
+  {
+   "id": "ecole_maternelle_publique_acc8",
+   "name": "Ecole Maternelle Publique",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    122.72,
+    370.15,
+    -311.63
+   ],
+   "building": 6228,
+   "source": "Overture"
+  },
+  {
+   "id": "scm_mosse_et_fournier_1429",
+   "name": "Scm Mosse Et Fournier",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    73.24,
+    370.39,
+    -321.34
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "2_p_tits_pas_pour_demain_3704",
+   "name": "2 P'tits Pas Pour Demain",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    55.02,
+    370.63,
+    -315.35
+   ],
+   "building": 4534,
+   "source": "Overture"
+  },
+  {
+   "id": "audition_conseil_b321",
+   "name": "Audition Conseil",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    70.39,
+    370.1,
+    -210.32
+   ],
+   "building": 4541,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_d_ophtalmologie_des_drs_guenoun__bd2c",
+   "name": "Cabinet D'ophtalmologie Des Drs Guenoun-leparc Et Tissot",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    48.87,
+    370.11,
+    -223.33
+   ],
+   "building": 4542,
+   "source": "Overture"
+  },
+  {
+   "id": "ludotheque_planet_jeux_d7d5",
+   "name": "Ludothèque Planèt'Jeux",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -6.94,
+    372.03,
+    -276.47
+   ],
+   "building": 4529,
+   "source": "Overture"
+  },
+  {
+   "id": "jacob_carole_b309",
+   "name": "Jacob Carole",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    7.07,
+    370.82,
+    -205.26
+   ],
+   "building": 4544,
+   "source": "Overture"
+  },
+  {
+   "id": "maison_de_retraite_de_mornant_d93c",
+   "name": "Maison de Retraite de Mornant",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    -64.93,
+    372.52,
+    -278.54
+   ],
+   "building": 4549,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -65.4,
+     375.31,
+     -279.1
+    ],
+    "yaw": -1.742
+   }
+  },
+  {
+   "id": "ehpad_public_de_mornant_8add",
+   "name": "Ehpad Public de Mornant",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    -64.93,
+    372.52,
+    -278.54
+   ],
+   "building": 4549,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -65.95,
+     375.31,
+     -275.94
+    ],
+    "yaw": -1.742
+   }
+  },
+  {
+   "id": "eurl_b_a_t_bureau_d_assistances_tech_5f4e",
+   "name": "Eurl B.a.t. Bureau D'assistances Tech",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    57.07,
+    370.63,
+    -334.66
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "centre_aquatique_intercommunal_les_bassi_2b0d",
+   "name": "Centre Aquatique intercommunal Les Bassins de l'Aqueduc",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    27.25,
+    361.52,
+    -687.12
+   ],
+   "building": 4137,
+   "source": "Overture"
+  },
+  {
+   "id": "stade_camille_abily_d18a",
+   "name": "Stade Camille Abily",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    107.05,
+    360.63,
+    -632.74
+   ],
+   "building": 6456,
+   "source": "Overture"
+  },
+  {
+   "id": "association_sportive_mornantaise_de_foot_1105",
+   "name": "Association Sportive Mornantaise De Football",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    107.05,
+    360.63,
+    -632.74
+   ],
+   "building": 6456,
+   "source": "Overture"
+  },
+  {
+   "id": "godemel_laurent_longatte_bertrand_cottin_e770",
+   "name": "Godemel Laurent - Longatte Bertrand - Cottin-duverneuil Perrine - Notaires",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    -167.22,
+    374.76,
+    -445.44
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "kosmose_massage_70c3",
+   "name": "Kosmose Massage",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -193.67,
+    374.66,
+    -508.18
+   ],
+   "building": 4376,
+   "source": "Overture"
+  },
+  {
+   "id": "camsport_f99a",
+   "name": "Cam’sport",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -395.36,
+    376.91,
+    -544.58
+   ],
+   "building": 4273,
+   "source": "Overture"
+  },
+  {
+   "id": "net_auto_mornantais_6162",
+   "name": "Net Auto Mornantais",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    -387.21,
+    376.42,
+    -574.74
+   ],
+   "building": 4247,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -387.06,
+     379.2,
+     -575.78
+    ],
+    "yaw": 0.122
+   }
+  },
+  {
+   "id": "boulodrome_0753",
+   "name": "Boulodrome",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -396.2,
+    378.39,
+    -664.84
+   ],
+   "building": 4164,
+   "source": "Overture"
+  },
+  {
+   "id": "humanist_art_alun_3e61",
+   "name": "Humanist'art - Alun",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -356.1,
+    361.18,
+    -278.16
+   ],
+   "building": 4740,
+   "source": "Overture"
+  },
+  {
+   "id": "parlezmoidimmo_d382",
+   "name": "Parlezmoidimmo",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -296.91,
+    376.3,
+    -437.46
+   ],
+   "building": 4350,
+   "source": "Overture"
+  },
+  {
+   "id": "kd_plomberie_bf37",
+   "name": "Kd Plomberie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -271.76,
+    374.88,
+    -355.55
+   ],
+   "building": 4790,
+   "source": "Overture"
+  },
+  {
+   "id": "quincaillerie_mornantaise_ed17",
+   "name": "Quincaillerie Mornantaise",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    -85.92,
+    372.9,
+    -419.49
+   ],
+   "building": 4362,
+   "source": "Overture"
+  },
+  {
+   "id": "maison_de_retraite_de_mornant_e3e0",
+   "name": "Maison de Retraite de Mornant",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    -126.11,
+    373.42,
+    -377.32
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "taxi_canta_christophe_47f0",
+   "name": "Taxi Canta Christophe",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -210.92,
+    375.33,
+    -285.93
+   ],
+   "building": 4514,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_infirmier_edith_dumont_aude_jacq_d308",
+   "name": "Cabinet Infirmier - Edith Dumont - Aude Jacquemond - Elsa Reynaud",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -179.63,
+    375.29,
+    -299.38
+   ],
+   "building": 4511,
+   "source": "Overture"
+  },
+  {
+   "id": "eric_wyon_5c38",
+   "name": "Eric Wyon",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -179.63,
+    375.29,
+    -299.38
+   ],
+   "building": 4511,
+   "source": "Overture"
+  },
+  {
+   "id": "lionel_jourdan_f676",
+   "name": "Lionel Jourdan",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -177.19,
+    374.71,
+    -284.57
+   ],
+   "building": 4512,
+   "source": "Overture"
+  },
+  {
+   "id": "imbratta_marjorie_7860",
+   "name": "Imbratta Marjorie",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -168.25,
+    374.45,
+    -270.38
+   ],
+   "building": 4513,
+   "source": "Overture"
+  },
+  {
+   "id": "elodie_cano_9210",
+   "name": "Elodie Cano",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -128.97,
+    372.15,
+    -173.93
+   ],
+   "building": 4665,
+   "source": "Overture"
+  },
+  {
+   "id": "veronique_pontvianne_60fa",
+   "name": "Véronique Pontvianne",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -128.97,
+    372.15,
+    -173.93
+   ],
+   "building": 4665,
+   "source": "Overture"
+  },
+  {
+   "id": "cottet_bretonnier_christophe_1e20",
+   "name": "Cottet Bretonnier Christophe",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -128.97,
+    372.15,
+    -173.93
+   ],
+   "building": 4665,
+   "source": "Overture"
+  },
+  {
+   "id": "correia_eliane_510d",
+   "name": "Correia Eliane",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -109.38,
+    368.66,
+    -105.67
+   ],
+   "building": 4625,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -110.42,
+     371.49,
+     -105.76
+    ],
+    "yaw": 1.506
+   }
+  },
+  {
+   "id": "akena_9319",
+   "name": "Akena",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -130.48,
+    365.44,
+    -99.32
+   ],
+   "building": 4643,
+   "source": "Overture"
+  },
+  {
+   "id": "mangue_cactus_98be",
+   "name": "Mangue & Cactus",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -106.11,
+    372.25,
+    -157.7
+   ],
+   "building": 4609,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -105.54,
+     375.06,
+     -156.83
+    ],
+    "yaw": -2.567
+   }
+  },
+  {
+   "id": "coiffure_hommes_permis_de_coiffer_3454",
+   "name": "Coiffure Hommes Permis de Coiffer",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    -104.29,
+    370.15,
+    -120.2
+   ],
+   "building": 4623,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -103.27,
+     372.99,
+     -119.99
+    ],
+    "yaw": -1.472
+   }
+  },
+  {
+   "id": "laforet_mornant_2eae",
+   "name": "Laforêt Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -86.55,
+    368.25,
+    -82.25
+   ],
+   "building": 4631,
+   "source": "Overture"
+  },
+  {
+   "id": "bouchut_marie_helene_a478",
+   "name": "Bouchut Marie-hélène",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -154.84,
+    359.92,
+    -77.16
+   ],
+   "building": 4640,
+   "source": "Overture"
+  },
+  {
+   "id": "mairie_de_mornant_4bcc",
+   "name": "Mairie de Mornant",
+   "category": "mairie",
+   "label": "Mairie",
+   "pos": [
+    -138.73,
+    362.63,
+    -81.96
+   ],
+   "building": 4949,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -137.58,
+     365.49,
+     -81.8
+    ],
+    "yaw": -3.079
+   }
+  },
+  {
+   "id": "caisse_d_epargne_8ae4",
+   "name": "Caisse d'Épargne",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    -122.37,
+    363.98,
+    -67.69
+   ],
+   "building": 4950,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -122.3,
+     366.78,
+     -68.75
+    ],
+    "yaw": 0.538
+   }
+  },
+  {
+   "id": "ville_de_mornant_eb92",
+   "name": "Ville de Mornant",
+   "category": "mairie",
+   "label": "Mairie",
+   "pos": [
+    -124.68,
+    361.85,
+    -55.71
+   ],
+   "building": 4947,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -125.9,
+     364.65,
+     -54.66
+    ],
+    "yaw": 1.376
+   }
+  },
+  {
+   "id": "ak_couture_internship_dyeing_plant_and_c_03eb",
+   "name": "Ak Couture - Internship Dyeing Plant And Creation",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -124.68,
+    361.85,
+    -55.71
+   ],
+   "building": 4947,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -125.28,
+     364.65,
+     -57.8
+    ],
+    "yaw": 1.376
+   }
+  },
+  {
+   "id": "l_attrape_reves_mornant_592c",
+   "name": "L'attrape REVES Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -117.24,
+    362.59,
+    -50.14
+   ],
+   "building": 4943,
+   "source": "Overture"
+  },
+  {
+   "id": "la_mercerie_des_fifres_2dba",
+   "name": "La Mercerie des Fifres",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -109.9,
+    365.5,
+    -67.28
+   ],
+   "building": 4951,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -109.52,
+     368.39,
+     -66.31
+    ],
+    "yaw": -2.923
+   }
+  },
+  {
+   "id": "mary_cohr_centre_dermo_esthetique_mornan_5a30",
+   "name": "Mary Cohr - Centre Dermo Esthétique - Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -112.99,
+    363.15,
+    -43.67
+   ],
+   "building": 4960,
+   "source": "Overture"
+  },
+  {
+   "id": "berniot_adrien_hypnose_mornant_fr_07e4",
+   "name": "Berniot Adrien Hypnose-mornant.fr",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -107.13,
+    363.15,
+    -34.21
+   ],
+   "building": 4963,
+   "source": "Overture"
+  },
+  {
+   "id": "dina_magnetisme_294c",
+   "name": "Dina Magnétisme",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -107.13,
+    363.15,
+    -34.21
+   ],
+   "building": 4963,
+   "source": "Overture"
+  },
+  {
+   "id": "maison_de_l_etre_9b92",
+   "name": "Maison De L'être",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -107.13,
+    363.15,
+    -34.21
+   ],
+   "building": 4963,
+   "source": "Overture"
+  },
+  {
+   "id": "vanessa_caringi_ec11",
+   "name": "Vanessa Caringi",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -107.13,
+    363.15,
+    -34.21
+   ],
+   "building": 4963,
+   "source": "Overture"
+  },
+  {
+   "id": "pizza_le_camion_2_papa_mornant_55a9",
+   "name": "Pizza le Camion 2 Papa Mornant",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -414.68,
+    346.85,
+    -117.85
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "raynal_benoit_cyril_55f2",
+   "name": "Raynal-benoit Cyril",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -312.33,
+    357.07,
+    -174.06
+   ],
+   "building": 4710,
+   "source": "Overture"
+  },
+  {
+   "id": "gymnase_de_la_tannerie_a46e",
+   "name": "Gymnase de la Tannerie",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -303.26,
+    344.86,
+    3.45
+   ],
+   "building": 4889,
+   "source": "Overture"
+  },
+  {
+   "id": "salle_noel_delorme_4c89",
+   "name": "Salle Noêl Delorme",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -132.87,
+    354.55,
+    32.54
+   ],
+   "building": 4909,
+   "source": "Overture"
+  },
+  {
+   "id": "pulpes_0230",
+   "name": "Pulpés",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -128.97,
+    355.44,
+    24.62
+   ],
+   "building": 4930,
+   "source": "Overture"
+  },
+  {
+   "id": "bet_vidalat_3d86",
+   "name": "Bet Vidalat",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -128.97,
+    355.44,
+    24.62
+   ],
+   "building": 4930,
+   "source": "Overture"
+  },
+  {
+   "id": "bibliotheque_municipale_57de",
+   "name": "Bibliothèque Municipale",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    -102.07,
+    357.19,
+    38.18
+   ],
+   "building": 4907,
+   "source": "Overture"
+  },
+  {
+   "id": "kd_plomberie_d381",
+   "name": "KD PLOMBERIE",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -136.94,
+    346.26,
+    87.35
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "paroisse_catholique_saint_didier_sur_riv_ee2a",
+   "name": "Paroisse Catholique Saint Didier sur Riverie",
+   "category": "eglise",
+   "label": "Église",
+   "pos": [
+    -77.29,
+    345.56,
+    163.68
+   ],
+   "building": 5206,
+   "source": "Overture"
+  },
+  {
+   "id": "la_rotisserie_151a",
+   "name": "La Rôtisserie",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -90.48,
+    341.48,
+    248.77
+   ],
+   "building": 5287,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -91.46,
+     344.35,
+     248.41
+    ],
+    "yaw": 1.493
+   }
+  },
+  {
+   "id": "maitreau_julien_b36a",
+   "name": "Maitreau Julien",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    42.79,
+    354.86,
+    138.49
+   ],
+   "building": 5198,
+   "source": "Overture"
+  },
+  {
+   "id": "docteur_laurence_bache_valette_b99b",
+   "name": "Docteur Laurence Bache-valette",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    11.3,
+    349.33,
+    186.88
+   ],
+   "building": 5313,
+   "source": "Overture"
+  },
+  {
+   "id": "lmd_auto_f124",
+   "name": "Lmd Auto",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    11.3,
+    349.33,
+    186.88
+   ],
+   "building": 5313,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     10.9,
+     351.93,
+     187.84
+    ],
+    "yaw": 2.759
+   }
+  },
+  {
+   "id": "ar_piscine_efea",
+   "name": "Ar'piscine",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    77.84,
+    354.85,
+    144.95
+   ],
+   "building": 5197,
+   "source": "Overture"
+  },
+  {
+   "id": "theatre_cinema_jean_carmet_ef7d",
+   "name": "Théâtre Cinéma Jean Carmet",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    314.2,
+    362.52,
+    180.3
+   ],
+   "building": 5378,
+   "source": "Overture"
+  },
+  {
+   "id": "cercl_36ba",
+   "name": "CERCL",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    310.93,
+    363.9,
+    110.01
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "lavage_clairy_s_f34c",
+   "name": "Lavage Clairy's",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    274.59,
+    364.69,
+    96.31
+   ],
+   "building": 5400,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     275.38,
+     367.52,
+     95.62
+    ],
+    "yaw": -0.482
+   }
+  },
+  {
+   "id": "aclam_c81c",
+   "name": "Aclam",
+   "category": "patrimoine",
+   "label": "Patrimoine",
+   "pos": [
+    316.43,
+    363.32,
+    122.62
+   ],
+   "building": 5394,
+   "source": "Overture"
+  },
+  {
+   "id": "mia_informatique_95df",
+   "name": "MIA Informatique",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    296.13,
+    365.16,
+    73.15
+   ],
+   "building": 5592,
+   "source": "Overture"
+  },
+  {
+   "id": "tbe_renovation_4ddb",
+   "name": "Tbe Rénovation",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    241.86,
+    365.56,
+    76.67
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ecsb_0f5b",
+   "name": "Ecsb",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    289.03,
+    366.23,
+    26.27
+   ],
+   "building": 5586,
+   "source": "Overture"
+  },
+  {
+   "id": "cnpm_nat_synchro_nat_course_32f1",
+   "name": "CNPM nat synchro nat course",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    58.16,
+    359.92,
+    73.34
+   ],
+   "building": 5168,
+   "source": "Overture"
+  },
+  {
+   "id": "espace_danse_bcd2",
+   "name": "Espace Danse",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    58.16,
+    359.92,
+    73.34
+   ],
+   "building": 5168,
+   "source": "Overture"
+  },
+  {
+   "id": "musical_association_de_mornant_123b",
+   "name": "Musical Association De Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    58.16,
+    359.92,
+    73.34
+   ],
+   "building": 5168,
+   "source": "Overture"
+  },
+  {
+   "id": "association_cap_commercants_et_artisans__4798",
+   "name": "Association CAP : Commerçants et Artisans De Proximité",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    58.16,
+    359.92,
+    73.34
+   ],
+   "building": 5168,
+   "source": "Overture"
+  },
+  {
+   "id": "maison_des_associations_3aaa",
+   "name": "Maison des Associations",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    48.28,
+    357.62,
+    104.42
+   ],
+   "building": 5190,
+   "source": "Overture"
+  },
+  {
+   "id": "la_mornantaise_440_9bdb",
+   "name": "La Mornantaise 440",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    64.12,
+    358.94,
+    83.06
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "amities_mornant_sapouy_b047",
+   "name": "Amitiés Mornant Sapouy",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    58.16,
+    359.92,
+    73.34
+   ],
+   "building": 5168,
+   "source": "Overture"
+  },
+  {
+   "id": "ecole_du_puits_de_la_forge_e3a5",
+   "name": "Ecole du Puits de la Forge",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    -57.83,
+    355.82,
+    87.43
+   ],
+   "building": 5233,
+   "source": "Overture"
+  },
+  {
+   "id": "thermeco_5668",
+   "name": "Thermeco",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -41.03,
+    359.7,
+    63.16
+   ],
+   "building": 5156,
+   "source": "Overture"
+  },
+  {
+   "id": "o_fil_du_cuir_31ff",
+   "name": "O Fil Du Cuir",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    13.91,
+    365.52,
+    24.98
+   ],
+   "building": 5101,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     11.09,
+     368.34,
+     23.84
+    ],
+    "yaw": -0.049
+   }
+  },
+  {
+   "id": "callou_nails_7534",
+   "name": "Callou'nails",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    13.91,
+    365.52,
+    24.98
+   ],
+   "building": 5101,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     14.29,
+     368.34,
+     24.0
+    ],
+    "yaw": -0.049
+   }
+  },
+  {
+   "id": "d_peinture_industriel_8068",
+   "name": "D Peinture Industriel",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    13.91,
+    365.52,
+    24.98
+   ],
+   "building": 5101,
+   "source": "Overture"
+  },
+  {
+   "id": "la_guilde_des_monts_boutique_bar_a_jeux_70be",
+   "name": "La Guilde des Monts - Boutique & bar à jeux",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    13.91,
+    365.52,
+    24.98
+   ],
+   "building": 5101,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     17.48,
+     368.34,
+     24.16
+    ],
+    "yaw": -0.049
+   }
+  },
+  {
+   "id": "botticelli_maryse_635d",
+   "name": "Botticelli Maryse",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -28.07,
+    365.8,
+    21.86
+   ],
+   "building": 5113,
+   "source": "Overture"
+  },
+  {
+   "id": "au_bois_d_isa_515c",
+   "name": "Au Bois D'isa",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -42.81,
+    364.97,
+    20.39
+   ],
+   "building": 5130,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -42.04,
+     367.81,
+     21.1
+    ],
+    "yaw": -2.557
+   }
+  },
+  {
+   "id": "charlotte_atelier_e4fb",
+   "name": "Charlotte Atelier",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -21.79,
+    366.52,
+    16.46
+   ],
+   "building": 5114,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -22.46,
+     369.24,
+     15.67
+    ],
+    "yaw": 0.78
+   }
+  },
+  {
+   "id": "cfdp_assurances_045e",
+   "name": "Cfdp Assurances",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -21.79,
+    366.52,
+    16.46
+   ],
+   "building": 5114,
+   "source": "Overture"
+  },
+  {
+   "id": "chambre_et_table_d_hotes_chateau_de_rive_6036",
+   "name": "Chambre et table d'hôtes - Château de Riverie",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    -24.95,
+    367.56,
+    -5.32
+   ],
+   "building": 4991,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -25.29,
+     370.35,
+     -4.33
+    ],
+    "yaw": 2.793
+   }
+  },
+  {
+   "id": "jessica_jautard_c13e",
+   "name": "Jessica Jautard",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -30.29,
+    368.17,
+    -27.23
+   ],
+   "building": 5006,
+   "source": "Overture"
+  },
+  {
+   "id": "audionova_france_65a7",
+   "name": "Audionova France",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -30.29,
+    368.17,
+    -27.23
+   ],
+   "building": 5006,
+   "source": "Overture"
+  },
+  {
+   "id": "patisserie_berthet_b457",
+   "name": "Pâtisserie Berthet",
+   "category": "boulangerie",
+   "label": "Boulangerie",
+   "pos": [
+    -17.69,
+    368.6,
+    -40.58
+   ],
+   "building": 5005,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -18.33,
+     371.4,
+     -39.75
+    ],
+    "yaw": 2.505
+   }
+  },
+  {
+   "id": "rrunning_mornant_103a",
+   "name": "Rrunning Mornant",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -7.25,
+    368.07,
+    -16.97
+   ],
+   "building": 5002,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_latour_3ebd",
+   "name": "Dr Latour",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    2.1,
+    368.08,
+    -25.69
+   ],
+   "building": 5062,
+   "source": "Overture"
+  },
+  {
+   "id": "venditti_jean_claude_4eda",
+   "name": "Venditti Jean-claude",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    2.1,
+    368.08,
+    -25.69
+   ],
+   "building": 5062,
+   "source": "Overture"
+  },
+  {
+   "id": "alex_beaute_cc2e",
+   "name": "Alex Beauté",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    2.1,
+    368.08,
+    -25.69
+   ],
+   "building": 5062,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     3.08,
+     370.91,
+     -26.03
+    ],
+    "yaw": -1.127
+   }
+  },
+  {
+   "id": "photo_flash_evasion_d788",
+   "name": "Photo Flash Evasion",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -8.06,
+    368.38,
+    -32.89
+   ],
+   "building": 5003,
+   "source": "Overture"
+  },
+  {
+   "id": "histoires_de_fromages_2e04",
+   "name": "Histoires de fromages",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -3.96,
+    368.34,
+    -35.25
+   ],
+   "building": 5004,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -5.06,
+     371.16,
+     -38.17
+    ],
+    "yaw": -0.877
+   }
+  },
+  {
+   "id": "mornant_kebab_0add",
+   "name": "Mornant Kebab",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    -3.96,
+    368.34,
+    -35.25
+   ],
+   "building": 5004,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -3.01,
+     371.16,
+     -35.7
+    ],
+    "yaw": -0.877
+   }
+  },
+  {
+   "id": "le_gourmanvin_1ebf",
+   "name": "Le Gourmanvin",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -3.96,
+    368.34,
+    -35.25
+   ],
+   "building": 5004,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -0.97,
+     371.16,
+     -33.24
+    ],
+    "yaw": -0.877
+   }
+  },
+  {
+   "id": "esprit_boudoir_481c",
+   "name": "Esprit Boudoir",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    0.21,
+    368.2,
+    -29.5
+   ],
+   "building": 5060,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     1.06,
+     371.02,
+     -30.1
+    ],
+    "yaw": -1.067
+   }
+  },
+  {
+   "id": "flore_2000_55f5",
+   "name": "Flore 2000",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    1.86,
+    367.68,
+    -8.76
+   ],
+   "building": 5072,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     3.51,
+     370.45,
+     -9.89
+    ],
+    "yaw": -2.0
+   }
+  },
+  {
+   "id": "maniglier_richard_6301",
+   "name": "Maniglier Richard",
+   "category": "boucherie",
+   "label": "Boucherie",
+   "pos": [
+    18.16,
+    367.1,
+    -9.77
+   ],
+   "building": 5073,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     17.9,
+     369.92,
+     -8.77
+    ],
+    "yaw": 2.826
+   }
+  },
+  {
+   "id": "boucherie_dorson_2923",
+   "name": "Boucherie Dorson",
+   "category": "boucherie",
+   "label": "Boucherie",
+   "pos": [
+    1.86,
+    367.68,
+    -8.76
+   ],
+   "building": 5072,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2.18,
+     370.45,
+     -6.98
+    ],
+    "yaw": -2.0
+   }
+  },
+  {
+   "id": "nourry_manon_dieteticienne_4cff",
+   "name": "Nourry Manon Diététicienne",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    39.83,
+    365.64,
+    10.53
+   ],
+   "building": 5102,
+   "source": "Overture"
+  },
+  {
+   "id": "laverie_l_amaryllis_a930",
+   "name": "Laverie L'amaryllis",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    24.78,
+    366.05,
+    9.12
+   ],
+   "building": 5103,
+   "source": "Overture"
+  },
+  {
+   "id": "n_c_coiffure_0f45",
+   "name": "N.C Coiffure",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    39.72,
+    365.93,
+    3.8
+   ],
+   "building": 5104,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     39.44,
+     368.76,
+     1.99
+    ],
+    "yaw": -0.815
+   }
+  },
+  {
+   "id": "curabet_nathalie_ei_0207",
+   "name": "Curabet Nathalie EI",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    39.72,
+    365.93,
+    3.8
+   ],
+   "building": 5104,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     41.64,
+     368.76,
+     4.32
+    ],
+    "yaw": -0.815
+   }
+  },
+  {
+   "id": "pharmacie_de_la_tour_ronde_b0f2",
+   "name": "Pharmacie De La Tour Ronde",
+   "category": "pharmacie",
+   "label": "Pharmacie",
+   "pos": [
+    68.57,
+    366.76,
+    -7.64
+   ],
+   "building": 5080,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     68.56,
+     369.56,
+     -6.6
+    ],
+    "yaw": -3.137
+   }
+  },
+  {
+   "id": "regie_lozano_033d",
+   "name": "Regie Lozano",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    68.57,
+    366.76,
+    -7.64
+   ],
+   "building": 5080,
+   "source": "Overture"
+  },
+  {
+   "id": "mc_pizza_e4b8",
+   "name": "Mc Pizza",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    97.11,
+    366.29,
+    6.5
+   ],
+   "building": 5517,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     97.84,
+     369.09,
+     5.68
+    ],
+    "yaw": -1.724
+   }
+  },
+  {
+   "id": "mck_production_2b2b",
+   "name": "Mck.production",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    97.11,
+    366.29,
+    6.5
+   ],
+   "building": 5517,
+   "source": "Overture"
+  },
+  {
+   "id": "maroquinerie_sacadoune_5edf",
+   "name": "Maroquinerie Sacadoune",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    72.12,
+    366.81,
+    -11.08
+   ],
+   "building": 5077,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     72.09,
+     369.59,
+     -12.12
+    ],
+    "yaw": -0.04
+   }
+  },
+  {
+   "id": "dumon_marielle_f5ea",
+   "name": "Dumon Marielle",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    60.12,
+    367.25,
+    -20.59
+   ],
+   "building": 5076,
+   "source": "Overture"
+  },
+  {
+   "id": "elodie_pagliaroli_41ff",
+   "name": "Elodie Pagliaroli",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    60.12,
+    367.25,
+    -20.59
+   ],
+   "building": 5076,
+   "source": "Overture"
+  },
+  {
+   "id": "bouriez_veronique_83d3",
+   "name": "Bouriez Véronique",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    60.12,
+    367.25,
+    -20.59
+   ],
+   "building": 5076,
+   "source": "Overture"
+  },
+  {
+   "id": "comptabilite_des_monts_du_lyonnais_da48",
+   "name": "Comptabilité des Monts du Lyonnais",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    57.51,
+    367.16,
+    -19.5
+   ],
+   "building": 5075,
+   "source": "Overture"
+  },
+  {
+   "id": "isis_beaute_1b34",
+   "name": "Isis Beauté",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    36.48,
+    366.76,
+    -11.97
+   ],
+   "building": 5069,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     36.56,
+     369.57,
+     -13.01
+    ],
+    "yaw": -0.013
+   }
+  },
+  {
+   "id": "villas_passion_b518",
+   "name": "Villas Passion",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    63.87,
+    367.97,
+    -55.55
+   ],
+   "building": 5043,
+   "source": "Overture"
+  },
+  {
+   "id": "le_lotus_bio_75e4",
+   "name": "Le Lotus Bio",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    63.87,
+    367.97,
+    -55.55
+   ],
+   "building": 5043,
+   "source": "Overture"
+  },
+  {
+   "id": "a_j_agencement_menuiserie_8fcb",
+   "name": "A.j Agencement Menuiserie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    40.05,
+    368.19,
+    -77.24
+   ],
+   "building": 5036,
+   "source": "Overture"
+  },
+  {
+   "id": "mornant_cycles_1332",
+   "name": "Mornant Cycles",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    10.23,
+    368.51,
+    -80.45
+   ],
+   "building": 4581,
+   "source": "Overture"
+  },
+  {
+   "id": "pharmacie_de_la_place_743c",
+   "name": "Pharmacie de la Place",
+   "category": "pharmacie",
+   "label": "Pharmacie",
+   "pos": [
+    7.57,
+    368.49,
+    -64.71
+   ],
+   "building": 5020,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     6.73,
+     371.29,
+     -65.32
+    ],
+    "yaw": 0.957
+   }
+  },
+  {
+   "id": "arnoux_sebastien_06b6",
+   "name": "Arnoux Sébastien",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    39.94,
+    368.22,
+    -82.31
+   ],
+   "building": 5035,
+   "source": "Overture"
+  },
+  {
+   "id": "visions_d_origine_3ff3",
+   "name": "Visions d'origine",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    8.68,
+    368.47,
+    -66.87
+   ],
+   "building": 5032,
+   "source": "Overture"
+  },
+  {
+   "id": "les_chaussures_de_caro_431f",
+   "name": "Les Chaussures De Caro",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -4.61,
+    368.59,
+    -48.08
+   ],
+   "building": 5022,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -6.42,
+     371.39,
+     -47.4
+    ],
+    "yaw": 0.926
+   }
+  },
+  {
+   "id": "un_moment_pour_soi_8fd2",
+   "name": "Un Moment Pour Soi",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    -4.61,
+    368.59,
+    -48.08
+   ],
+   "building": 5022,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -4.5,
+     371.39,
+     -49.96
+    ],
+    "yaw": 0.926
+   }
+  },
+  {
+   "id": "win_impact_marketing_9ff9",
+   "name": "Win Impact Marketing",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1.68,
+    368.56,
+    -56.42
+   ],
+   "building": 5021,
+   "source": "Overture"
+  },
+  {
+   "id": "le_petit_bistrot_3930",
+   "name": "Le Petit Bistrot",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    1.68,
+    368.56,
+    -56.42
+   ],
+   "building": 5021,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     0.83,
+     371.36,
+     -57.03
+    ],
+    "yaw": 0.944
+   }
+  },
+  {
+   "id": "ileja_ed52",
+   "name": "ILEJA",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -30.07,
+    368.85,
+    -58.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "hall_de_presse_63b2",
+   "name": "HALL De Presse",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -35.93,
+    368.09,
+    -29.79
+   ],
+   "building": 5007,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -35.45,
+     370.91,
+     -30.71
+    ],
+    "yaw": -0.425
+   }
+  },
+  {
+   "id": "lcl_mornant_5af4",
+   "name": "LCL MORNANT",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    -33.27,
+    368.83,
+    -51.0
+   ],
+   "building": 5012,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -33.77,
+     371.64,
+     -50.09
+    ],
+    "yaw": 2.637
+   }
+  },
+  {
+   "id": "boulangerie_patisserie_braly_dc07",
+   "name": "Boulangerie patisserie BRALY",
+   "category": "boulangerie",
+   "label": "Boulangerie",
+   "pos": [
+    -53.79,
+    367.41,
+    -37.93
+   ],
+   "building": 5014,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -53.59,
+     370.34,
+     -38.96
+    ],
+    "yaw": -0.42
+   }
+  },
+  {
+   "id": "agence_nestenn_immobilier_mornant_cfcj_9ac8",
+   "name": "Agence Nestenn Immobilier Mornant CFCJ",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -53.79,
+    367.41,
+    -37.93
+   ],
+   "building": 5014,
+   "source": "Overture"
+  },
+  {
+   "id": "amplifon_france_470c",
+   "name": "Amplifon France",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -65.22,
+    367.91,
+    -54.7
+   ],
+   "building": 5015,
+   "source": "Overture"
+  },
+  {
+   "id": "bib_immo_da46",
+   "name": "Bib'immo",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -64.66,
+    368.33,
+    -60.87
+   ],
+   "building": 5019,
+   "source": "Overture"
+  },
+  {
+   "id": "cathy_et_bruno_cadeau_jouet_articles_de__1414",
+   "name": "Cathy Et Bruno Cadeau Jouet Articles De Cuisine",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -76.65,
+    368.63,
+    -81.15
+   ],
+   "building": 4588,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -77.44,
+     371.59,
+     -83.45
+    ],
+    "yaw": -0.89
+   }
+  },
+  {
+   "id": "banque_populaire_7611",
+   "name": "Banque Populaire",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    -38.15,
+    369.41,
+    -78.78
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "battlekart_lyon_mornant_8b42",
+   "name": "BattleKart Lyon Mornant",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    -34.6,
+    369.43,
+    -88.13
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "riberon_georges_8465",
+   "name": "Riberon Georges",
+   "category": "supermarche",
+   "label": "Supermarché",
+   "pos": [
+    -76.65,
+    368.63,
+    -81.15
+   ],
+   "building": 4588,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -75.42,
+     371.59,
+     -80.96
+    ],
+    "yaw": -0.89
+   }
+  },
+  {
+   "id": "vival_b3a8",
+   "name": "Vival",
+   "category": "supermarche",
+   "label": "Supermarché",
+   "pos": [
+    -68.86,
+    369.79,
+    -88.93
+   ],
+   "building": 4589,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -71.65,
+     372.66,
+     -90.86
+    ],
+    "yaw": -0.294
+   }
+  },
+  {
+   "id": "petit_casino_3c19",
+   "name": "Petit Casino",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    -68.86,
+    369.79,
+    -88.93
+   ],
+   "building": 4589,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -68.59,
+     372.66,
+     -89.94
+    ],
+    "yaw": -0.294
+   }
+  },
+  {
+   "id": "boucherie_barril_8434",
+   "name": "Boucherie Barril",
+   "category": "boucherie",
+   "label": "Boucherie",
+   "pos": [
+    -68.86,
+    369.79,
+    -88.93
+   ],
+   "building": 4589,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -65.52,
+     372.66,
+     -89.01
+    ],
+    "yaw": -0.294
+   }
+  },
+  {
+   "id": "maison_petit_f656",
+   "name": "Maison Petit",
+   "category": "boucherie",
+   "label": "Boucherie",
+   "pos": [
+    -57.09,
+    370.74,
+    -113.76
+   ],
+   "building": 4591,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -58.18,
+     373.56,
+     -113.54
+    ],
+    "yaw": 2.78
+   }
+  },
+  {
+   "id": "les_ptits_services_de_bea_4c03",
+   "name": "Les Ptits Services De Bea",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -53.32,
+    370.9,
+    -126.4
+   ],
+   "building": 4592,
+   "source": "Overture"
+  },
+  {
+   "id": "poyet_christophe_8d39",
+   "name": "Poyet Christophe",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -53.32,
+    370.9,
+    -126.4
+   ],
+   "building": 4592,
+   "source": "Overture"
+  },
+  {
+   "id": "bernard_anne_bertrand_armand_et_ania_max_313c",
+   "name": "Bernard Anne, Bertrand Armand Et Ania Maxime",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    -53.32,
+    370.9,
+    -126.4
+   ],
+   "building": 4592,
+   "source": "Overture"
+  },
+  {
+   "id": "credit_agricole_01d0",
+   "name": "Crédit Agricole",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    -53.32,
+    370.9,
+    -126.4
+   ],
+   "building": 4592,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -54.28,
+     373.77,
+     -126.0
+    ],
+    "yaw": 1.976
+   }
+  },
+  {
+   "id": "l_eco_logis_493f",
+   "name": "L'Eco-Logis",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    -24.97,
+    369.3,
+    -104.52
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "axa_assurance_et_banque_4468",
+   "name": "AXA Assurance et Banque",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    -25.73,
+    369.35,
+    -100.01
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "logis_hotel_de_la_poste_9661",
+   "name": "Logis Hôtel de la Poste",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    -25.41,
+    369.55,
+    -117.32
+   ],
+   "building": 4587,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -24.71,
+     372.37,
+     -118.09
+    ],
+    "yaw": -0.807
+   }
+  },
+  {
+   "id": "redken_fr_54f8",
+   "name": "Redken (FR)",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    7.07,
+    370.82,
+    -205.26
+   ],
+   "building": 4544,
+   "source": "Overture"
+  },
+  {
+   "id": "andre_barrandon_ameublement_c291",
+   "name": "André Barrandon Ameublement",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture"
+  },
+  {
+   "id": "lulu_388c",
+   "name": "Lulu",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     14.58,
+     373.28,
+     -205.56
+    ],
+    "yaw": -1.016
+   }
+  },
+  {
+   "id": "marbrerie_francis_pilot_466b",
+   "name": "Marbrerie Francis Pilot",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture"
+  },
+  {
+   "id": "fleur_et_apparence_9b30",
+   "name": "Fleur Et Apparence",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     16.26,
+     373.28,
+     -202.84
+    ],
+    "yaw": -1.016
+   }
+  },
+  {
+   "id": "immobilier_fidesien_08ef",
+   "name": "Immobilier Fidesien",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture"
+  },
+  {
+   "id": "ultime_music_e6f1",
+   "name": "Ultime Music",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     17.95,
+     373.28,
+     -200.12
+    ],
+    "yaw": -1.016
+   }
+  },
+  {
+   "id": "mornant_2a85",
+   "name": "Mornant",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     19.63,
+     373.28,
+     -197.4
+    ],
+    "yaw": -1.016
+   }
+  },
+  {
+   "id": "allianz_fba0",
+   "name": "Allianz",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    16.65,
+    370.49,
+    -202.61
+   ],
+   "building": 4562,
+   "source": "Overture"
+  },
+  {
+   "id": "amplifon_audioprothesiste_optique_mornan_37f3",
+   "name": "Amplifon Audioprothésiste Optique Mornant",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    70.39,
+    370.1,
+    -210.32
+   ],
+   "building": 4541,
+   "source": "Overture"
+  },
+  {
+   "id": "optique_mornant_bc7f",
+   "name": "Optique Mornant",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    70.39,
+    370.1,
+    -210.32
+   ],
+   "building": 4541,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     69.74,
+     372.9,
+     -211.13
+    ],
+    "yaw": 0.786
+   }
+  },
+  {
+   "id": "audrey_galifier_liberation_emotionnelle_d6ac",
+   "name": "Audrey GALIFIER - Libération émotionnelle",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    83.13,
+    370.25,
+    -204.8
+   ],
+   "building": 6177,
+   "source": "Overture"
+  },
+  {
+   "id": "seon_lablanche_estelle_552d",
+   "name": "Séon-lablanche Estelle",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    93.24,
+    370.46,
+    -214.67
+   ],
+   "building": 6216,
+   "source": "Overture"
+  },
+  {
+   "id": "centre_fishspa_mornant_0ca9",
+   "name": "Centre Fishspa Mornant",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    106.3,
+    370.13,
+    -162.69
+   ],
+   "building": 6172,
+   "source": "Overture"
+  },
+  {
+   "id": "venturini_amelie_a1b9",
+   "name": "Venturini Amélie",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    106.3,
+    370.13,
+    -162.69
+   ],
+   "building": 6172,
+   "source": "Overture"
+  },
+  {
+   "id": "amplifon_6c57",
+   "name": "Amplifon",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    59.27,
+    369.24,
+    -145.66
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cash_services_mornant_13_rue_du_souvenir_b42d",
+   "name": "CASH SERVICES MORNANT 13 RUE DU SOUVENIR",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    23.36,
+    369.26,
+    -146.83
+   ],
+   "building": 4569,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     24.13,
+     372.06,
+     -146.11
+    ],
+    "yaw": -2.697
+   }
+  },
+  {
+   "id": "western_union_b277",
+   "name": "Western Union",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    45.62,
+    368.74,
+    -120.81
+   ],
+   "building": 4571,
+   "source": "Overture"
+  },
+  {
+   "id": "piscine_intercommunale_6b04",
+   "name": "Piscine Intercommunale",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    51.71,
+    368.6,
+    -110.34
+   ],
+   "building": 4573,
+   "source": "Overture"
+  },
+  {
+   "id": "gymnase_municipal_61bd",
+   "name": "Gymnase Municipal",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    79.39,
+    369.15,
+    -115.76
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "prefalu_048c",
+   "name": "Prefalu",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    79.39,
+    369.15,
+    -115.76
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "bnp_paribas_4ea2",
+   "name": "BNP Paribas",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    78.49,
+    369.14,
+    -115.87
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "laboratoire_unibio_mornant_dcd1",
+   "name": "Laboratoire UNIBIO Mornant",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    141.74,
+    370.25,
+    -101.62
+   ],
+   "building": 6164,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_thomas_rey_d02e",
+   "name": "Dr Thomas Rey",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_meryne_vallon_8dfd",
+   "name": "Dr Méryne Vallon",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_d_orthophonie_charline_escot_2175",
+   "name": "Cabinet D'orthophonie Charline Escot",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "dr_nicolas_bertholon_a449",
+   "name": "Dr Nicolas Bertholon",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_d_orthophonie_alice_claron_01eb",
+   "name": "Cabinet D'orthophonie Alice Claron",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "la_tribu_des_fifres_260a",
+   "name": "La Tribu Des Fifres",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "magali_vial_osteopathe_4b84",
+   "name": "Magali Vial Ostéopathe",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "scm_bertholon_rey_4433",
+   "name": "Scm Bertholon Rey",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_de_philippe_salmon_manon_jalliff_7106",
+   "name": "Cabinet De Philippe Salmon : Manon Jalliffier, Julie Delmas",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    129.79,
+    370.43,
+    -124.38
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "creation_de_site_web_communication_evene_4e14",
+   "name": "Création De Site Web / Communication / Évènementiel",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    141.74,
+    370.25,
+    -101.62
+   ],
+   "building": 6164,
+   "source": "Overture"
+  },
+  {
+   "id": "l_eclosion_marianne_mogier_coach_certifi_b800",
+   "name": "L'éclosion Marianne Mogier / Coach Certifiée Adolescents-parents-professionnels Tdah Et Atypiques",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "entre_terre_et_ciel_368b",
+   "name": "Entre Terre Et Ciel",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "christophe_outtrabady_5552",
+   "name": "Christophe Outtrabady",
+   "category": "coiffeur",
+   "label": "Coiffeur / Beauté",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     175.21,
+     372.93,
+     -65.16
+    ],
+    "yaw": -2.198
+   }
+  },
+  {
+   "id": "bureau_d_etudes_bret_8ca5",
+   "name": "Bureau D'etudes Bret",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "camille_maudoux_a453",
+   "name": "Camille Maudoux",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "les_soins_bien_etre_d_amelie_41ea",
+   "name": "Les Soins Bien-être D'amélie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_jeanne_ciuffa_ebf6",
+   "name": "Cabinet Jeanne Ciuffa",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "espace_aelia_mornant_a7cf",
+   "name": "Espace Aelia - Mornant",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "etiopathe_camille_viennet_055c",
+   "name": "Etiopathe Camille Viennet",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "symbieau_tech_ccc3",
+   "name": "Symbieau Tech",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "bir_architecture_architecte_dplg_mornant_a631",
+   "name": "Bir Architecture, Architecte Dplg, Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "chrysalidis_cbd7",
+   "name": "Chrysalidis",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "luce_fitte_psychologue_b3cd",
+   "name": "Luce Fitte Psychologue",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "ingellipse_1404",
+   "name": "Ingellipse",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "zeoffice_d964",
+   "name": "Zeoffice",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    174.42,
+    370.16,
+    -65.84
+   ],
+   "building": 5544,
+   "source": "Overture"
+  },
+  {
+   "id": "au_paradis_d_ophelie_e2f7",
+   "name": "Au Paradis D'ophelie",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    163.41,
+    367.69,
+    1.12
+   ],
+   "building": 5490,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     162.4,
+     370.46,
+     0.88
+    ],
+    "yaw": 1.403
+   }
+  },
+  {
+   "id": "restaurant_le_deja_vu_e992",
+   "name": "Restaurant Le Déjà Vu",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    318.4,
+    366.07,
+    -25.44
+   ],
+   "building": 5549,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     319.84,
+     368.87,
+     -26.78
+    ],
+    "yaw": -1.84
+   }
+  },
+  {
+   "id": "cafe_le_deja_vu_d5eb",
+   "name": "Café Le Déjà Vu",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    318.4,
+    366.07,
+    -25.44
+   ],
+   "building": 5549,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     318.99,
+     368.87,
+     -23.7
+    ],
+    "yaw": -1.84
+   }
+  },
+  {
+   "id": "abras_leyral_karen_5fb9",
+   "name": "Abras-Leyral Karen",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    432.8,
+    365.73,
+    -17.4
+   ],
+   "building": 5608,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_d_avocats_benedicte_del_vecchio__e111",
+   "name": "Cabinet d'Avocats Bénédicte Del Vecchio-Zinsch",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    435.43,
+    365.77,
+    8.4
+   ],
+   "building": 5606,
+   "source": "Overture"
+  },
+  {
+   "id": "scm_fournier_vannier_6814",
+   "name": "Scm Fournier-vannier",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    466.09,
+    365.26,
+    2.11
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "alternatives_democratiques_b005",
+   "name": "Alternatives Démocratiques",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    466.09,
+    365.26,
+    2.11
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "vannier_sandra_246b",
+   "name": "Vannier Sandra",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    466.09,
+    365.26,
+    2.11
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "photomaton_aa42",
+   "name": "Photomaton",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    479.12,
+    364.12,
+    -30.27
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "julie_chabert_712d",
+   "name": "Julie Chabert",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    504.45,
+    363.15,
+    -35.62
+   ],
+   "building": 5637,
+   "source": "Overture"
+  },
+  {
+   "id": "casino_supermarche_0419",
+   "name": "Casino supermarché",
+   "category": "supermarche",
+   "label": "Supermarché",
+   "pos": [
+    476.51,
+    363.83,
+    -61.21
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "apel_ecole_st_thomas_d_aquin_mornant_58bd",
+   "name": "APEL École St-Thomas d'Aquin - Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    481.04,
+    363.13,
+    -82.88
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "school_saint_thomas_d_aquin_fcab",
+   "name": "School Saint-Thomas D'Aquin",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    448.1,
+    364.28,
+    -141.06
+   ],
+   "building": 6077,
+   "source": "Overture"
+  },
+  {
+   "id": "firex_mornant_3d91",
+   "name": "Firex Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    567.19,
+    364.67,
+    11.42
+   ],
+   "building": 5600,
+   "source": "Overture"
+  },
+  {
+   "id": "bca_conseils_0e61",
+   "name": "BCA Conseils",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "renaud_soulier_avocats_828b",
+   "name": "Renaud Soulier Avocats",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "berlioz_olivier_be69",
+   "name": "Berlioz Olivier",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "huissiers_reunis_mornant_f186",
+   "name": "Huissiers Reunis Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_dorthophonie_amelie_guyot_a16e",
+   "name": "Cabinet D’orthophonie Amélie Guyot",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "gourmanvin_783b",
+   "name": "Gourmanvin",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "infirmier_oltra_pascal_et_belly_celine_4634",
+   "name": "Infirmier Oltra Pascal Et Belly Céline",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "bonnot_christine_c260",
+   "name": "Bonnot Christine",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "cabinet_d_orthophonie_mariane_deschamps_6aca",
+   "name": "Cabinet D'orthophonie Mariane Deschamps",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    563.1,
+    365.64,
+    30.68
+   ],
+   "building": 5598,
+   "source": "Overture"
+  },
+  {
+   "id": "intermarche_contact_mornant_f723",
+   "name": "Intermarché CONTACT Mornant",
+   "category": "supermarche",
+   "label": "Supermarché",
+   "pos": [
+    504.16,
+    365.45,
+    19.16
+   ],
+   "building": 5599,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     505.21,
+     368.25,
+     19.07
+    ],
+    "yaw": -0.998
+   }
+  },
+  {
+   "id": "la_coworquie_d6ff",
+   "name": "La Coworquie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    316.43,
+    363.32,
+    122.62
+   ],
+   "building": 5394,
+   "source": "Overture"
+  },
+  {
+   "id": "emmaus_e683",
+   "name": "Emmaüs",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    316.43,
+    363.32,
+    122.62
+   ],
+   "building": 5394,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     317.26,
+     366.15,
+     121.89
+    ],
+    "yaw": -1.862
+   }
+  },
+  {
+   "id": "school_co_366c",
+   "name": "School Co",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    464.32,
+    367.2,
+    100.1
+   ],
+   "building": 5699,
+   "source": "Overture"
+  },
+  {
+   "id": "la_repasserie_plus_09ec",
+   "name": "La Repasserie Plus",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    553.43,
+    369.47,
+    163.04
+   ],
+   "building": 5721,
+   "source": "Overture"
+  },
+  {
+   "id": "sarl_mgvr_menuiserie_gen_vernay_regis_54ec",
+   "name": "Sarl Mgvr Menuiserie Gen Vernay Regis",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    570.36,
+    370.12,
+    179.1
+   ],
+   "building": 5760,
+   "source": "Overture"
+  },
+  {
+   "id": "eurl_georges_perrin_5acd",
+   "name": "Eurl Georges Perrin",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    954.76,
+    347.28,
+    -124.71
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "menuiserie_cuisines_perrin_df98",
+   "name": "Menuiserie & Cuisines Perrin",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1018.96,
+    346.61,
+    -122.55
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "decocharme_f06d",
+   "name": "Decocharme",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    1047.62,
+    350.35,
+    -61.6
+   ],
+   "building": 5903,
+   "source": "Overture"
+  },
+  {
+   "id": "garage_flachy_3813",
+   "name": "GARAGE FLACHY",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    1055.02,
+    350.53,
+    -53.16
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "peugeot_garage_flachy_2682",
+   "name": "PEUGEOT - GARAGE FLACHY",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    807.24,
+    355.28,
+    -88.25
+   ],
+   "building": 5923,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     807.47,
+     358.13,
+     -87.24
+    ],
+    "yaw": -2.964
+   }
+  },
+  {
+   "id": "chambre_d_hotes_la_ferme_de_chablenas_fe35",
+   "name": "Chambre d'Hôtes la Ferme de Chablenas",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    1569.49,
+    322.64,
+    -489.97
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "decocharme_2c69",
+   "name": "Decocharme",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    1620.45,
+    332.54,
+    -621.24
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "smc2_fb90",
+   "name": "SMC2",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2227.06,
+    327.98,
+    -521.76
+   ],
+   "building": 6547,
+   "source": "Overture"
+  },
+  {
+   "id": "transports_guerre_sa_a82f",
+   "name": "Transports Guerre Sa",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    2205.69,
+    328.42,
+    -165.52
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "atelier_celle_dd65",
+   "name": "Atelier Celle",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2238.93,
+    326.55,
+    -116.0
+   ],
+   "building": 6706,
+   "source": "Overture"
+  },
+  {
+   "id": "cfi_services_694a",
+   "name": "Cfi Services",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2238.93,
+    326.55,
+    -116.0
+   ],
+   "building": 6706,
+   "source": "Overture"
+  },
+  {
+   "id": "elypso_sas_1710",
+   "name": "Elypso Sas",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2238.46,
+    321.28,
+    -45.49
+   ],
+   "building": 6715,
+   "source": "Overture"
+  },
+  {
+   "id": "la_galerie_vintage_872d",
+   "name": "La Galerie Vintage",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2213.94,
+    322.53,
+    -77.04
+   ],
+   "building": 6705,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2212.92,
+     325.29,
+     -77.29
+    ],
+    "yaw": 0.885
+   }
+  },
+  {
+   "id": "nourrir_comme_la_nature_2de1",
+   "name": "Nourrir Comme La Nature",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2501.04,
+    317.79,
+    177.91
+   ],
+   "building": 6760,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2500.29,
+     320.61,
+     177.19
+    ],
+    "yaw": 0.725
+   }
+  },
+  {
+   "id": "jpkb_59ef",
+   "name": "Jpkb",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2581.48,
+    316.64,
+    192.27
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "pizza_traiteur_la_stazione_mornant_2d8f",
+   "name": "Pizza & Traiteur - La Stazione Mornant",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2675.59,
+    316.34,
+    161.58
+   ],
+   "building": 6763,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2676.34,
+     319.1,
+     161.51
+    ],
+    "yaw": -2.374
+   }
+  },
+  {
+   "id": "four_bois_italia_f78b",
+   "name": "Four / Bois Italia",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2645.16,
+    316.3,
+    169.11
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "e_s_p_i_7a3c",
+   "name": "E.s.p.i",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2610.6,
+    318.88,
+    111.44
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "m_t_l_mornant_thermo_laquage_daa8",
+   "name": "M.t.l Mornant Thermo Laquage",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2377.77,
+    321.8,
+    11.43
+   ],
+   "building": 6696,
+   "source": "Overture"
+  },
+  {
+   "id": "phma_menuiserie_alu_75a8",
+   "name": "Phma Menuiserie Alu",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2381.41,
+    320.99,
+    57.94
+   ],
+   "building": 6754,
+   "source": "Overture"
+  },
+  {
+   "id": "europoly_4fb3",
+   "name": "Europoly",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2381.41,
+    320.99,
+    57.94
+   ],
+   "building": 6754,
+   "source": "Overture"
+  },
+  {
+   "id": "caex_boutique_ba92",
+   "name": "Caex Boutique",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2346.9,
+    322.54,
+    -22.58
+   ],
+   "building": 6710,
+   "source": "Overture"
+  },
+  {
+   "id": "callybso_022e",
+   "name": "Callybso",
+   "category": "banque",
+   "label": "Banque",
+   "pos": [
+    2346.9,
+    322.54,
+    -22.58
+   ],
+   "building": 6710,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2347.48,
+     325.29,
+     -20.49
+    ],
+    "yaw": 2.317
+   }
+  },
+  {
+   "id": "caillebotis_express_51fc",
+   "name": "Caillebotis Express",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2346.9,
+    322.54,
+    -22.58
+   ],
+   "building": 6710,
+   "source": "Overture"
+  },
+  {
+   "id": "vena_sylvain_4b17",
+   "name": "Vena Sylvain",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2346.9,
+    322.54,
+    -22.58
+   ],
+   "building": 6710,
+   "source": "Overture"
+  },
+  {
+   "id": "bistrot_barbet_5a57",
+   "name": "Bistrot Barbet",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2346.9,
+    322.54,
+    -22.58
+   ],
+   "building": 6710,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2345.3,
+     325.29,
+     -22.84
+    ],
+    "yaw": 2.317
+   }
+  },
+  {
+   "id": "point_s_2226",
+   "name": "Point S",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2355.82,
+    322.77,
+    -24.35
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "alutechnie_fa19",
+   "name": "Alutechnie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2273.23,
+    321.12,
+    -22.43
+   ],
+   "building": 6713,
+   "source": "Overture"
+  },
+  {
+   "id": "jamais_vu_7b2e",
+   "name": "Jamais Vu",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2316.12,
+    322.96,
+    -38.63
+   ],
+   "building": 6711,
+   "source": "Overture"
+  },
+  {
+   "id": "mc_metallerie_4f00",
+   "name": "MC Métallerie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2301.1,
+    325.46,
+    -88.92
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "transports_laroche_fa50",
+   "name": "Transports Laroche",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2311.32,
+    327.98,
+    -132.77
+   ],
+   "building": 6708,
+   "source": "Overture"
+  },
+  {
+   "id": "l_et_a_renovation_de_l_habitat_0fc3",
+   "name": "L Et A Renovation De L'habitat",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2299.46,
+    325.75,
+    -93.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "it_composites_f5b3",
+   "name": "It Composites",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2299.46,
+    325.75,
+    -93.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "menuiserie_pan_fabricant_et_createur_de__e472",
+   "name": "Menuiserie Pan - Fabricant Et Créateur De Mobilier Sur-mesure",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2283.85,
+    331.26,
+    -227.65
+   ],
+   "building": 6628,
+   "source": "Overture"
+  },
+  {
+   "id": "rhone_saone_legumes_291a",
+   "name": "Rhône-saône Légumes",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2305.43,
+    331.41,
+    -232.62
+   ],
+   "building": 6629,
+   "source": "Overture"
+  },
+  {
+   "id": "chipier_sas_a276",
+   "name": "Chipier SAS",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2451.32,
+    328.08,
+    -242.59
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "select_up_7a1e",
+   "name": "Select'up",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2549.81,
+    326.77,
+    -157.84
+   ],
+   "building": 6606,
+   "source": "Overture"
+  },
+  {
+   "id": "atelier_mornantais_scieur_434c",
+   "name": "Atelier Mornantais Scieur",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2541.29,
+    326.97,
+    -195.54
+   ],
+   "building": 6611,
+   "source": "Overture"
+  },
+  {
+   "id": "arbr_en_form_4ea9",
+   "name": "Arbr’ En Form’",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2578.42,
+    325.99,
+    -182.61
+   ],
+   "building": 6609,
+   "source": "Overture"
+  },
+  {
+   "id": "monts_panier_lyonnais_fb1b",
+   "name": "Monts panier Lyonnais",
+   "category": "supermarche",
+   "label": "Supermarché",
+   "pos": [
+    2611.91,
+    325.09,
+    -76.97
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "mgb_travaux_publics_6826",
+   "name": "MGB Travaux Publics",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2647.66,
+    324.43,
+    -96.54
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ccs_resine_et_deco_f1ad",
+   "name": "Ccs Resine et Deco",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2789.23,
+    320.63,
+    -157.64
+   ],
+   "building": 8381,
+   "source": "Overture"
+  },
+  {
+   "id": "la_stazione_120e",
+   "name": "La Stazione",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2789.23,
+    320.63,
+    -157.64
+   ],
+   "building": 8381,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2789.73,
+     323.43,
+     -155.68
+    ],
+    "yaw": 2.356
+   }
+  },
+  {
+   "id": "rachat_deee_cb5b",
+   "name": "Rachat-deee",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    2821.12,
+    320.26,
+    -130.82
+   ],
+   "building": 8385,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2820.75,
+     323.05,
+     -129.84
+    ],
+    "yaw": 2.384
+   }
+  },
+  {
+   "id": "sam_rhone_5735",
+   "name": "Sam Rhône",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2821.12,
+    320.26,
+    -130.82
+   ],
+   "building": 8385,
+   "source": "Overture"
+  },
+  {
+   "id": "sam_demangel_7714",
+   "name": "SAM & Demangel",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2821.12,
+    320.26,
+    -130.82
+   ],
+   "building": 8385,
+   "source": "Overture"
+  },
+  {
+   "id": "arteba_e027",
+   "name": "Arteba",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2789.23,
+    320.63,
+    -157.64
+   ],
+   "building": 8381,
+   "source": "Overture"
+  },
+  {
+   "id": "sol_nuances_2365",
+   "name": "Sol Nuances",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2789.23,
+    320.63,
+    -157.64
+   ],
+   "building": 8381,
+   "source": "Overture"
+  },
+  {
+   "id": "materiel_materiaux_06d1",
+   "name": "Matériel & Matériaux",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2789.23,
+    320.63,
+    -157.64
+   ],
+   "building": 8381,
+   "source": "Overture"
+  },
+  {
+   "id": "minssieux_10a7",
+   "name": "Minssieux",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2789.23,
+    320.63,
+    -157.64
+   ],
+   "building": 8381,
+   "source": "Overture"
+  },
+  {
+   "id": "caval_ouest_et_jps_e5d4",
+   "name": "Caval'ouest et jps",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2789.23,
+    320.63,
+    -157.64
+   ],
+   "building": 8381,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2787.47,
+     323.43,
+     -157.94
+    ],
+    "yaw": 2.356
+   }
+  },
+  {
+   "id": "kinetic_systems_3aa1",
+   "name": "Kinetic Systems",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2750.65,
+    321.22,
+    -100.37
+   ],
+   "building": 8383,
+   "source": "Overture"
+  },
+  {
+   "id": "arex_industrie_fci_b0c0",
+   "name": "Arex Industrie-fci",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2664.01,
+    324.36,
+    -127.48
+   ],
+   "building": 6741,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2665.06,
+     327.13,
+     -127.64
+    ],
+    "yaw": -1.973
+   }
+  },
+  {
+   "id": "clean_car_93ce",
+   "name": "Clean Car",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2757.14,
+    321.71,
+    -184.83
+   ],
+   "building": 8444,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2757.42,
+     324.54,
+     -183.1
+    ],
+    "yaw": 2.357
+   }
+  },
+  {
+   "id": "rs_construction_bois_601f",
+   "name": "Rs Construction Bois",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2662.41,
+    324.55,
+    -200.61
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "rs_toitures_84af",
+   "name": "Rs Toitures",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2662.41,
+    324.55,
+    -200.61
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "conception_jardin_1598",
+   "name": "Conception Jardin",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2662.41,
+    324.55,
+    -200.61
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "mcd_21_42a5",
+   "name": "Mcd 21",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2675.2,
+    324.39,
+    -236.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "o_carre_spa_79d1",
+   "name": "Ô Carré Spa",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2675.2,
+    324.39,
+    -236.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ics_auto_0383",
+   "name": "Ics Auto",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2675.2,
+    324.39,
+    -236.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "auto_alb_3da0",
+   "name": "Auto Alb",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2675.2,
+    324.39,
+    -236.22
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "agent_ford_garage_de_la_poste_0c22",
+   "name": "Agent Ford Garage de la Poste",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2748.2,
+    322.74,
+    -244.93
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "les_brunchs_de_sarah_8f3c",
+   "name": "Les Brunchs De Sarah",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2700.99,
+    323.93,
+    -236.3
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "fc_fenetres_bed4",
+   "name": "Fc Fenetres",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2737.93,
+    322.71,
+    -217.31
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "pgc_transports_dee2",
+   "name": "Pgc Transports",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "l_instant_douceur_by_sev_55b1",
+   "name": "L'instant Douceur By Sev",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "couleurs_laser_20bd",
+   "name": "Couleurs Laser",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2796.12,
+     323.7,
+     -189.16
+    ],
+    "yaw": -0.794
+   }
+  },
+  {
+   "id": "maurand_et_fils_demenagements_df2f",
+   "name": "Maurand Et Fils Déménagements",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "camma_nett_r2l_nettoyage_7745",
+   "name": "Camma-nett' (r2l Nettoyage)",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "arc_en_soins_071c",
+   "name": "Arc En Soins",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "olivier_reiki_libre_2f38",
+   "name": "Olivier Reiki-libre",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "m_m_bardages_f2d9",
+   "name": "M M Bardages",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "renoval_verandas_extensions_pergolas_et__c9e9",
+   "name": "Renoval Verandas, Extensions, Pergolas Et Abris De Piscine",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2795.73,
+    320.9,
+    -188.18
+   ],
+   "building": 8443,
+   "source": "Overture"
+  },
+  {
+   "id": "la_bella_piazza_d142",
+   "name": "La Bella Piazza",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2771.25,
+    321.26,
+    -183.96
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "centre_pare_brise_s_glass_mornant_1bb1",
+   "name": "Centre Pare-brise S Glass Mornant",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2771.25,
+    321.26,
+    -183.96
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "point_s_auto_centre_760a",
+   "name": "Point S Auto Centre",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2757.14,
+    321.71,
+    -184.83
+   ],
+   "building": 8444,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2755.16,
+     324.54,
+     -185.36
+    ],
+    "yaw": 2.357
+   }
+  },
+  {
+   "id": "garage_de_la_poste_eurl_3194",
+   "name": "Garage de la Poste EURL",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2797.66,
+    320.75,
+    -174.29
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "verand_habitat_8022",
+   "name": "Verand'Habitat",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2794.95,
+    320.77,
+    -169.15
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "boulangerie_des_platieres_eab3",
+   "name": "Boulangerie des Platières",
+   "category": "boulangerie",
+   "label": "Boulangerie",
+   "pos": [
+    2938.66,
+    318.49,
+    -38.35
+   ],
+   "building": 8393,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2937.8,
+     321.31,
+     -38.94
+    ],
+    "yaw": 0.778
+   }
+  },
+  {
+   "id": "cote_champs_0b5d",
+   "name": "Côté champs",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3026.99,
+    317.52,
+    -55.24
+   ],
+   "building": 8392,
+   "source": "Overture"
+  },
+  {
+   "id": "l_appart_fitness_06c0",
+   "name": "L'Appart Fitness",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    3038.12,
+    318.24,
+    24.04
+   ],
+   "building": 8407,
+   "source": "Overture"
+  },
+  {
+   "id": "l_appart_fitness_mornant_204b",
+   "name": "L'Appart Fitness Mornant",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    3038.78,
+    318.25,
+    24.32
+   ],
+   "building": 8407,
+   "source": "Overture"
+  },
+  {
+   "id": "body_addict_studio_6706",
+   "name": "Body Addict'Studio",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2924.42,
+    318.98,
+    -24.35
+   ],
+   "building": 8400,
+   "source": "Overture"
+  },
+  {
+   "id": "expert_elec_showroom_388f",
+   "name": "Expert Elec - Showroom",
+   "category": "tabac",
+   "label": "Tabac - Presse",
+   "pos": [
+    2845.14,
+    320.45,
+    -22.02
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "coprefa_d492",
+   "name": "Copréfa",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2727.94,
+    320.27,
+    -8.93
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "garage_morellon_ddb5",
+   "name": "Garage Morellon",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2839.35,
+    320.53,
+    1.77
+   ],
+   "building": 8376,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2840.08,
+     323.33,
+     2.51
+    ],
+    "yaw": -2.442
+   }
+  },
+  {
+   "id": "clinique_veterinaire_de_mornant_0708",
+   "name": "Clinique Vétérinaire de Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2806.48,
+    319.86,
+    82.88
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "mama_pizza_mornant_9bcf",
+   "name": "Mama Pizza Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2830.13,
+    319.68,
+    97.71
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "baguettes_sandwichs_tradition_7e0d",
+   "name": "Baguettes Sandwichs & Tradition",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2775.64,
+    318.89,
+    126.14
+   ],
+   "building": 8361,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2774.66,
+     321.72,
+     125.62
+    ],
+    "yaw": 0.006
+   }
+  },
+  {
+   "id": "promo_chr_italmarket_0830",
+   "name": "Promo Chr - Italmarket",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2675.59,
+    316.34,
+    161.58
+   ],
+   "building": 6763,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2674.03,
+     319.1,
+     163.74
+    ],
+    "yaw": -2.374
+   }
+  },
+  {
+   "id": "ducreux_056c",
+   "name": "Ducreux",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2966.29,
+    318.8,
+    131.51
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "neofeu_53a3",
+   "name": "Neofeu",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3101.42,
+    317.79,
+    105.84
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "sas_plastic_print_73d8",
+   "name": "SAS Plastic Print",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3062.11,
+    318.04,
+    -22.79
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "naturhouse_17db",
+   "name": "Naturhouse",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3116.02,
+    317.94,
+    -4.55
+   ],
+   "building": 8407,
+   "source": "Overture"
+  },
+  {
+   "id": "elcya_f1ac",
+   "name": "Elcya",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    3186.84,
+    316.33,
+    27.82
+   ],
+   "building": 8419,
+   "source": "Overture"
+  },
+  {
+   "id": "in_jungle_hotel_8c13",
+   "name": "In Jungle hôtel",
+   "category": "hebergement",
+   "label": "Hébergement",
+   "pos": [
+    3049.79,
+    317.5,
+    -115.31
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "seni_color_ca24",
+   "name": "Sèni Color",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    3096.51,
+    318.09,
+    -133.14
+   ],
+   "building": 8409,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     3097.21,
+     320.86,
+     -132.37
+    ],
+    "yaw": -2.334
+   }
+  },
+  {
+   "id": "les_sens_bois_5d3c",
+   "name": "Les Sens Bois",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2658.9,
+    330.44,
+    -528.63
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "hot_rod_station_87a2",
+   "name": "Hot Rod Station",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2718.8,
+    331.79,
+    -520.0
+   ],
+   "building": 8452,
+   "source": "Overture"
+  },
+  {
+   "id": "mechanik_robert_6053",
+   "name": "Mechanik Robert",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2811.83,
+    322.4,
+    -309.51
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "aluk_france_mornant_670e",
+   "name": "AluK France - Mornant",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2643.53,
+    324.83,
+    -242.18
+   ],
+   "building": 6599,
+   "source": "Overture"
+  },
+  {
+   "id": "leshappyvintage_c227",
+   "name": "Leshappyvintage",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2657.83,
+    325.35,
+    -300.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "pro_print_bd5f",
+   "name": "Pro Print",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2657.83,
+    325.35,
+    -300.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "les_fils_de_lyon_r_stat_560f",
+   "name": "Les Fils De Lyon - R.stat",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2657.83,
+    325.35,
+    -300.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ham_let_france_62b6",
+   "name": "Ham-let France",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2657.83,
+    325.35,
+    -300.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "imprimerie_tapuca_2e13",
+   "name": "Imprimerie Tapuca",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2657.83,
+    325.35,
+    -300.23
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "sica_sicodis_surgele_b440",
+   "name": "Sica Sicodis Surgele",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2686.49,
+    328.16,
+    -415.16
+   ],
+   "building": 8451,
+   "source": "Overture"
+  },
+  {
+   "id": "struktur_concevoir_construire_amenager_a36e",
+   "name": "Struktur - Concevoir / Construire / Aménager",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2653.1,
+    328.5,
+    -421.65
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "louis_moulin_da95",
+   "name": "Louis Moulin",
+   "category": "sante",
+   "label": "Santé",
+   "pos": [
+    2687.5,
+    329.44,
+    -452.83
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cqfd_bd88",
+   "name": "Cqfd",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2687.5,
+    329.44,
+    -452.83
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "borrelly_spring_washers_fac6",
+   "name": "Borrelly Spring Washers",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2630.03,
+    328.4,
+    -429.79
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "impro_les_primeveres_adapei_69_d40e",
+   "name": "Impro Les Primevères - Adapei 69",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2621.82,
+    327.72,
+    -386.76
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "sud_ouest_4x4_907c",
+   "name": "Sud Ouest 4x4",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2516.62,
+    327.5,
+    -289.91
+   ],
+   "building": 6623,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2515.84,
+     330.35,
+     -290.6
+    ],
+    "yaw": 0.848
+   }
+  },
+  {
+   "id": "menuiserie_agencement_veyre_3d0a",
+   "name": "Menuiserie Agencement Veyre",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2464.9,
+    328.07,
+    -351.49
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "transports_peter_c8f9",
+   "name": "Transports Peter",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2457.1,
+    328.04,
+    -361.08
+   ],
+   "building": 6578,
+   "source": "Overture"
+  },
+  {
+   "id": "carl_elec_b75b",
+   "name": "Carl Elec",
+   "category": "bar",
+   "label": "Bar / Café",
+   "pos": [
+    2446.03,
+    328.57,
+    -320.05
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "partnr_365_ick_solutions_5c31",
+   "name": "Partnr.365 / Ick Solutions",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2444.81,
+    328.75,
+    -285.21
+   ],
+   "building": 6625,
+   "source": "Overture"
+  },
+  {
+   "id": "lm_coaching_et_bilan_de_competences_a8a7",
+   "name": "Lm Coaching Et Bilan De Compétences",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2444.81,
+    328.75,
+    -285.21
+   ],
+   "building": 6625,
+   "source": "Overture"
+  },
+  {
+   "id": "coworking_technologique_bbee",
+   "name": "Coworking Technologique",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2444.81,
+    328.75,
+    -285.21
+   ],
+   "building": 6625,
+   "source": "Overture"
+  },
+  {
+   "id": "instrumea_34d4",
+   "name": "Instrumea",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2444.81,
+    328.75,
+    -285.21
+   ],
+   "building": 6625,
+   "source": "Overture"
+  },
+  {
+   "id": "univers_software_5913",
+   "name": "Univers Software",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2456.46,
+    328.46,
+    -271.84
+   ],
+   "building": 6624,
+   "source": "Overture"
+  },
+  {
+   "id": "prefalu_le_specialiste_du_portail_alumin_0c97",
+   "name": "Prefalu - Le Spécialiste Du Portail Aluminium",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2379.46,
+    330.47,
+    -279.56
+   ],
+   "building": 6637,
+   "source": "Overture"
+  },
+  {
+   "id": "ads_elevateurs_503e",
+   "name": "ADS Elevateurs",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2336.38,
+    328.77,
+    -449.88
+   ],
+   "building": 6640,
+   "source": "Overture"
+  },
+  {
+   "id": "thermenergies_1941",
+   "name": "Thermenergies",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2303.81,
+    326.72,
+    -546.58
+   ],
+   "building": 6548,
+   "source": "Overture"
+  },
+  {
+   "id": "jollyburger_f626",
+   "name": "Jollyburger",
+   "category": "restaurant",
+   "label": "Restaurant",
+   "pos": [
+    2303.81,
+    326.72,
+    -546.58
+   ],
+   "building": 6548,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2304.62,
+     329.51,
+     -545.93
+    ],
+    "yaw": -2.274
+   }
+  },
+  {
+   "id": "mealthy_5e5a",
+   "name": "Mealthy",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2303.81,
+    326.72,
+    -546.58
+   ],
+   "building": 6548,
+   "source": "Overture"
+  },
+  {
+   "id": "las_detailing_a5e2",
+   "name": "Las Detailing",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2339.53,
+    326.32,
+    -518.47
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "depmes_d5e9",
+   "name": "Depmes",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2339.53,
+    326.32,
+    -518.47
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "carapack_df01",
+   "name": "Carapack",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2339.53,
+    326.32,
+    -518.47
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "yomi_groupe_acs_by_yomi_groupe_profire_b_00e9",
+   "name": "Yomi Groupe / Acs By Yomi Groupe / Profire By Yomi Groupe",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2339.53,
+    326.32,
+    -518.47
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ergoconcept_2ac2",
+   "name": "ErgoConcept",
+   "category": "ecole",
+   "label": "École",
+   "pos": [
+    2344.15,
+    327.19,
+    -617.37
+   ],
+   "building": 6537,
+   "source": "Overture"
+  },
+  {
+   "id": "ravoux_sas_cfd4",
+   "name": "Ravoux Sas",
+   "category": "sport",
+   "label": "Sport",
+   "pos": [
+    2411.49,
+    327.42,
+    -614.93
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "mpu3di_374e",
+   "name": "Mpu3di",
+   "category": "commerce",
+   "label": "Commerce",
+   "pos": [
+    2411.49,
+    327.42,
+    -614.93
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "garde_menuiserie_c567",
+   "name": "Garde Menuiserie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2417.25,
+    327.45,
+    -609.28
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "petrole_gaz_services_0af5",
+   "name": "Pétrole Gaz Services",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2417.25,
+    327.45,
+    -609.28
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "aluk_france_9006",
+   "name": "Aluk France",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2358.82,
+    325.64,
+    -548.79
+   ],
+   "building": 6539,
+   "source": "Overture"
+  },
+  {
+   "id": "car_master_serwis_robert_lyon_081f",
+   "name": "Car Master Serwis Robert Lyon",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2386.02,
+    325.75,
+    -545.95
+   ],
+   "building": 6551,
+   "source": "Overture"
+  },
+  {
+   "id": "la_bella_piazza_6ebe",
+   "name": "La Bella Piazza",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2490.54,
+    328.25,
+    -526.31
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "ivalto_8456",
+   "name": "Ivalto",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2613.7,
+    329.91,
+    -563.07
+   ],
+   "building": 6562,
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2612.86,
+     332.67,
+     -562.46
+    ],
+    "yaw": 2.192
+   }
+  },
+  {
+   "id": "dugi_menuiserie_7130",
+   "name": "Dugi Menuiserie",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2599.0,
+    330.23,
+    -595.32
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "luz_eva_8323",
+   "name": "Luz Eva",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2592.73,
+    330.25,
+    -618.51
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "kbo_c30e",
+   "name": "Kbo",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2592.73,
+    330.25,
+    -618.51
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "brindas_vitrage_5f41",
+   "name": "Brindas Vitrage",
+   "category": "garage",
+   "label": "Garage auto",
+   "pos": [
+    2592.73,
+    330.25,
+    -618.51
+   ],
+   "building": null,
+   "source": "Overture"
+  },
+  {
+   "id": "cerise_hollywood_peggy_ciais_1a5b",
+   "name": "Cerise Hollywood - Peggy Ciais",
+   "category": "parc",
+   "label": "Parc",
+   "pos": [
+    2522.01,
+    329.54,
+    -614.07
+   ],
+   "building": 6555,
+   "source": "Overture"
+  },
+  {
+   "id": "cubik_agenceur_7500",
+   "name": "Cubik Agenceur",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2495.01,
+    329.69,
+    -638.41
+   ],
+   "building": 6532,
+   "source": "Overture"
+  },
+  {
+   "id": "pavelec_fc1c",
+   "name": "Pavelec",
+   "category": "service",
+   "label": "Service",
+   "pos": [
+    2532.57,
+    329.57,
+    -616.95
+   ],
+   "building": 6559,
+   "source": "Overture"
+  }
+ ]
+}

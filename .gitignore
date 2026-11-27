@@ -1,5 +1,4 @@
-# donnees generees (livrees dans le zip des "Releases" GitHub, telecharge par le lanceur)
-game/data/world/
+# cache local du generateur et de Godot
 pipeline/cache/
 game/.godot/
 __pycache__/
