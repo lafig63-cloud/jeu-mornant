@@ -1,0 +1,39 @@
+{
+  "npcs": [
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "pos": [-24.0, -22.0],
+      "colors": {"shirt": "#b8452e", "pants": "#3a3f55", "hair": "#3b2414"},
+      "dialogue": {
+        "default": ["Salut ! Belle journee a Mornant, hein ?"],
+        "premiers-pas:0": [
+          "Ah, te voila enfin !",
+          "Tu viens d'arriver a Mornant, alors je vais te faire visiter.",
+          "Commence par la mairie, c'est juste en bas. Regarde la balise jaune."
+        ],
+        "premiers-pas:1": ["La mairie, c'est par la. Suis la balise jaune."],
+        "premiers-pas:2": ["Et n'oublie pas le pain !"],
+        "premiers-pas:3": ["Prends une voiture, il y en a garees pas loin."],
+        "premiers-pas:4": [
+          "Alors, tu as tout trouve ?",
+          "Parfait. Tu connais deja un peu le village.",
+          "La suite de l'histoire... c'est a toi de l'ecrire !"
+        ]
+      }
+    },
+    {
+      "id": "denise",
+      "name": "Denise",
+      "near": "name:Mairie de Mornant",
+      "offset": [3.0, 2.0],
+      "colors": {"shirt": "#5b7d3a", "pants": "#2c2c34", "hair": "#c9c4bc"},
+      "dialogue": {
+        "default": [
+          "Bonjour ! La mairie est ouverte du lundi au samedi matin.",
+          "Enfin... dans le jeu, elle est toujours ouverte."
+        ]
+      }
+    }
+  ]
+}

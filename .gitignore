@@ -1,0 +1,8 @@
+# donnees generees (livrees dans le zip des "Releases" GitHub, telecharge par le lanceur)
+game/data/world/
+pipeline/cache/
+game/.godot/
+__pycache__/
+*.pyc
+version.txt
+godot/

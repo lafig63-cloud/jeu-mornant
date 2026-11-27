@@ -1,0 +1,17 @@
+{
+  "quests": [
+    {
+      "id": "premiers-pas",
+      "title": "Premiers pas a Mornant",
+      "auto_start": true,
+      "steps": [
+        {"type": "talk", "npc": "lucas", "text": "Parler a Lucas"},
+        {"type": "visit", "target": "name:Mairie de Mornant", "radius": 10, "text": "Aller a la {lieu}"},
+        {"type": "interact", "target": "category:boulangerie", "text": "Acheter du pain : {lieu} (E devant la porte)"},
+        {"type": "drive", "text": "Monter dans une voiture (E)"},
+        {"type": "talk", "npc": "lucas", "text": "Revenir voir Lucas"}
+      ],
+      "reward": {"message": "Quete terminee : Premiers pas a Mornant !"}
+    }
+  ]
+}

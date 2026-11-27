@@ -1,0 +1,6 @@
+Pour exporter le jeu (Projet > Exporter) :
+1. Dans "Ressources > Filtres pour exporter des fichiers non-ressources", ajoutez :
+    data/world/*.json
+2. Apres l'export, copiez le dossier data/world/chunks/ a cote de l'executable,
+   dans data/world/chunks/ (Godot ne l'inclut pas : il est volontairement ignore
+   pour eviter un import tres long). Le jeu le trouve tout seul.

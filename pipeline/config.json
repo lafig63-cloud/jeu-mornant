@@ -1,0 +1,16 @@
+{
+  "_comment": "Configuration du monde. Toutes les villes partagent la meme origine, donc on peut les ajouter une par une sans rien casser.",
+  "world_origin_lonlat": [4.6720, 45.6187],
+  "chunk_size_m": 500,
+  "terrain_spacing_m": 5,
+  "landcover_px_m": 2,
+  "margin_m": 250,
+  "far_margin_m": 5000,
+  "far_spacing_m": 40,
+  "towns": {
+    "mornant":    {"name": "Mornant",    "insee": "69141", "spawn_lonlat": [4.6716, 45.6189]},
+    "chabaniere": {"name": "Chabanière", "insee": "69228", "spawn_lonlat": [4.6243, 45.5866]},
+    "beauvallon": {"name": "Beauvallon", "insee": "69179", "spawn_lonlat": [4.7097, 45.5935]},
+    "givors":     {"name": "Givors",     "insee": "69091", "spawn_lonlat": [4.7690, 45.5905]}
+  }
+}
