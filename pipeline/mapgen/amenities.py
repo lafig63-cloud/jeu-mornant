@@ -1,8 +1,8 @@
 """Remplit les grands espaces qui etaient vides : cimetieres (mur d'enceinte, allees de tombes),
-# NB : tombes et fontaines vont dans la couche "buildings" (toujours affichee) : la couche
-# props_solid est masquee selon la distance au centre de la tuile, les tombes disparaissaient.
 parkings (places peintes + emplacements pour des voitures garees), places (fontaine, arbres,
 bancs, lampadaires)."""
+# NB : tombes et fontaines vont dans la couche "buildings" (toujours affichee) : la couche
+# props_solid est masquee selon la distance au centre de la tuile, les tombes disparaissaient.
 import math
 
 import numpy as np
