@@ -90,8 +90,9 @@ def cemeteries(add, landuse, terrain, carriage, blds):
     return n_graves
 
 
-def parkings(add, landuse, terrain, carriage, blds):
+def parkings(add, landuse, terrain, carriage, blds, lines=True):
     """Places peintes + emplacements de voitures garees (pour le jeu)."""
+    draw = lines
     spots = []
     for lu in landuse:
         if lu.get("kind") != "parking" or lu["xz"].area < 120:
@@ -122,7 +123,7 @@ def parkings(add, landuse, terrain, carriage, blds):
                             y = float(terrain.sample(pc[0], pc[1]))
                             spots.append([round(pc[0], 2), round(y + 0.07, 2), round(pc[1], 2),
                                           round(math.atan2(-v[0], -v[1]), 3)])
-            if lines:
+            if lines and draw:
                 cs = [(m[0], m[1]) for m in lines]
                 ys = terrain.sample(np.array([c[0] for c in cs]), np.array([c[1] for c in cs]))
                 boxes(add, cs, [(0.12, 0.03, 5.0)] * len(cs), [yaw] * len(cs),

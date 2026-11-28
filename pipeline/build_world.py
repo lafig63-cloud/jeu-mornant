@@ -249,12 +249,15 @@ def main():
             # places et parvis : dallage pose sur le terrain (on peut y marcher et y rouler)
             area = lu["xz"].difference(net.carriage).difference(blds_union)
             slab(add_to_chunk, area, terrain, 0.1, "sidewalk", "sidewalks", (1, 1, 1, 0), chunk=C, seg=3.0, bottom=-0.15)
-        if lu["kind"] == "parking":
+        if lu["kind"] == "parking" and args.dem != "ign":
+            # avec les photos IGN, le sol montre le vrai parking (enrobe + vraies lignes) :
+            # pas de dalle dessinee par-dessus (ses formes OSM se chevauchaient mal)
             slab(add_to_chunk, lu["xz"].difference(net.carriage), terrain, 0.07, "parking", "roads", (1, 1, 1, 0), chunk=C, bottom=-0.1)
     water.build(add_to_chunk, C)
     parcels.build(add_to_chunk, terrain)
     n_graves = amenities.cemeteries(add_to_chunk, data["landuse"], terrain, net.carriage, blds_union)
-    parking_spots = amenities.parkings(add_to_chunk, data["landuse"], terrain, net.carriage, blds_union)
+    parking_spots = amenities.parkings(add_to_chunk, data["landuse"], terrain, net.carriage, blds_union,
+                                       lines=args.dem != "ign")
     log(f"  {n_graves} tombes dans les cimetieres, {len(parking_spots)} places de parking")
 
     log("7/9 Batiments et lieux")
