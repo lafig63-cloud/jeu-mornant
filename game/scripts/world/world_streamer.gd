@@ -280,8 +280,14 @@ func _load_far_task(path: String) -> void:
 	_push_result(r)
 
 
-func _load_chunk_task(key: Vector2i, glb: String, props: String) -> void:
-	var r := {"kind": "chunk", "key": key, "scene": null, "faces": [], "fnames": [], "props": []}
+func _load_chunk_task(key: Vector2i, glb: String, props: String, orth := "") -> void:
+	var r := {"kind": "chunk", "key": key, "scene": null, "faces": [], "fnames": [], "props": [], "ortho": null}
+	if orth != "":
+		# photo aerienne IGN a 50 cm de cette tuile (fichier hors import : lu directement)
+		var img := Image.new()
+		if img.load(data_path(orth)) == OK:
+			img.generate_mipmaps()
+			r["ortho"] = img
 	if glb != "":
 		var g := _parse_glb(data_path(glb), COLLIDE_LAYERS)
 		r["scene"] = g["scene"]
@@ -467,8 +473,9 @@ func _request(key: Vector2i) -> void:
 	var entry: Dictionary = _chunks[key]
 	var glb: String = String(entry["glb"]) if entry.get("glb") != null else ""
 	var props: String = String(entry["props"]) if entry.get("props") != null else ""
+	var orth: String = String(entry["ortho"]) if entry.get("ortho") != null else ""
 	_pending[key] = true
-	_start_task(_load_chunk_task.bind(key, glb, props))
+	_start_task(_load_chunk_task.bind(key, glb, props, orth))
 
 
 func _build_chunk(r: Dictionary) -> void:
@@ -483,10 +490,21 @@ func _build_chunk(r: Dictionary) -> void:
 	var c := {"node": node, "faces": r["faces"], "fnames": r.get("fnames", []), "props": [], "details": [], "mmis": [],
 		"col_state": 0, "col_gen": 0, "col_nodes": []}
 	var scene: Node = r["scene"]
+	var hi_mat: ShaderMaterial = null
+	if r.get("ortho") != null:
+		hi_mat = (_materials["terrain"] as ShaderMaterial).duplicate()
+		hi_mat.set_shader_parameter("ortho_hi", ImageTexture.create_from_image(r["ortho"]))
+		hi_mat.set_shader_parameter("hi_rect", Vector3(key.x * chunk_size, key.y * chunk_size, chunk_size))
+		hi_mat.set_shader_parameter("use_hi", true)
 	if scene:
 		node.add_child(scene)
 		for mi: MeshInstance3D in scene.find_children("*", "MeshInstance3D", true, false):
 			_apply_materials(mi)
+			if hi_mat and String(mi.name).to_lower().begins_with("terrain"):
+				for si in mi.mesh.get_surface_count():
+					var sm := mi.get_surface_override_material(si)
+					if sm == _materials["terrain"]:
+						mi.set_surface_override_material(si, hi_mat)
 			var lname := String(mi.name).to_lower()
 			for layer in NO_SHADOW_LAYERS:
 				if lname.begins_with(layer):

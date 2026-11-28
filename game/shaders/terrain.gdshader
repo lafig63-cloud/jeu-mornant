@@ -9,6 +9,10 @@ uniform sampler2D classes : filter_nearest, repeat_disable;
 // photos aeriennes IGN (1 m / pixel), meme rectangle que landcover
 uniform sampler2D ortho : source_color, filter_linear_mipmap_anisotropic, repeat_disable;
 uniform bool use_ortho = false;
+// photo a 50 cm de la tuile (x0, z0, taille en m)
+uniform sampler2D ortho_hi : source_color, filter_linear_mipmap_anisotropic, repeat_disable;
+uniform vec3 hi_rect = vec3(0.0, 0.0, 500.0);
+uniform bool use_hi = false;
 
 varying vec3 world_pos;
 varying vec3 world_normal;
@@ -84,6 +88,12 @@ void fragment() {
 		// la vraie couleur vient de la photo ; le dessin ne garde que le grain de pres (rangs, gravier...)
 		vec3 lw = vec3(0.299, 0.587, 0.114);
 		vec3 o = texture(ortho, UV).rgb;
+		if (use_hi) {
+			vec2 huv = (world_pos.xz - hi_rect.xy) / hi_rect.z;
+			if (huv.x >= 0.0 && huv.x <= 1.0 && huv.y >= 0.0 && huv.y <= 1.0) {
+				o = texture(ortho_hi, huv).rgb;
+			}
+		}
 		float lo = dot(o, lw);
 		o = mix(vec3(lo), o, 1.2) * vec3(1.04, 1.01, 0.94);
 		float grain = clamp(dot(col, lw) / max(dot(base, lw), 0.04), 0.8, 1.2);

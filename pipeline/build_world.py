@@ -321,6 +321,7 @@ def main():
 
     log("9/9 Ecriture des fichiers Godot")
     chunk_list = []
+    ortho_hi_ok = [True, 0]
     for key in sorted(set(chunks) | set(prop_chunks)):
         layers = chunks.get(key, {})
         name = f"c_{key[0]}_{key[1]}"
@@ -341,6 +342,20 @@ def main():
                     rows = rows[rng.permutation(len(rows))]
                     f.write(rows.astype(np.float32).tobytes())
             entry["props"] = fn
+        if ortho_file and ortho_hi_ok[0] and (entry["glb"] or entry["props"]):
+            # photo aerienne a 50 cm pour cette tuile (le jeu la charge avec la tuile)
+            try:
+                kx0, kz0 = key[0] * C, key[1] * C
+                if gx0 <= kx0 and kx0 + C <= gx1 and gz0 <= kz0 and kz0 + C <= gz1:
+                    img = ortho.fetch(kx0, kz0, kx0 + C, kz0 + C, frame, os.path.join(cache, "ortho"),
+                                      px=cfg.get("ortho_hi_px_m", 0.5), log=lambda *_: None)
+                    fn = f"chunks/o_{key[0]}_{key[1]}.jpg"
+                    img.save(os.path.join(out, fn), quality=80)
+                    entry["ortho"] = fn
+                    ortho_hi_ok[1] += 1
+            except Exception as e:
+                log(f"  !! photos 50 cm indisponibles ({e})")
+                ortho_hi_ok[0] = False
         if entry["glb"] or entry["props"]:
             chunk_list.append(entry)
     fN = Terrain(fgrid, FH).normals()
@@ -378,6 +393,8 @@ def main():
         "attribution": attribution(sources_used, dem_name),
     }
     json.dump(meta, open(os.path.join(out, "world.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if ortho_hi_ok[1]:
+        log(f"  photos aeriennes 50 cm : {ortho_hi_ok[1]} tuiles")
     log(f"Termine en {time.time() - t0:.0f} s : {len(chunk_list)} tuiles ecrites dans {out}")
 
 
