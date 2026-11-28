@@ -94,8 +94,10 @@ void fragment() {
 				o = texture(ortho_hi, huv).rgb;
 			}
 		}
+		// les photos sont claires et un peu voilees : on les assombrit et on ravive les couleurs
+		o = pow(o, vec3(1.2));
 		float lo = dot(o, lw);
-		o = mix(vec3(lo), o, 1.2) * vec3(1.04, 1.01, 0.94);
+		o = mix(vec3(lo), o, 1.3) * vec3(1.05, 1.02, 0.92);
 		float grain = clamp(dot(col, lw) / max(dot(base, lw), 0.04), 0.8, 1.2);
 		float near = 1.0 - smoothstep(30.0, 120.0, length(world_pos - CAMERA_POSITION_WORLD));
 		col = o * mix(1.0, grain, near * 0.7) * (0.94 + 0.12 * n);
