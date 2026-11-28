@@ -16,6 +16,9 @@ render_mode diffuse_burley;
 // Les fenetres sont creusees "en trompe-l'oeil" (parallaxe) : on voit l'epaisseur du mur,
 // l'ombre du linteau et la vitre en retrait, sans ajouter de geometrie.
 
+// 0 le jour, 1 la nuit (regle par le jeu selon l'heure) : fenetres eclairees
+global uniform float night;
+
 varying vec3 world_pos;
 varying vec3 w_nrm;
 
@@ -100,6 +103,7 @@ void fragment() {
 	}
 	float rough = 0.93;
 	float metal = 0.0;
+	vec3 lit = vec3(0.0);
 	float bx = fract(UV.x);
 	float bay = floor(UV.x);
 	float y = UV.y;
@@ -217,7 +221,8 @@ void fragment() {
 			vec3 r = recess(sp, vec2(bw * 0.42, 1.1), 0.22, v, n, t);
 			if (r.x == 1.0) {
 				col = glass_col(v, n, wseed) * 1.1;
-				if (abs(r.y) > bw * 0.42 - 0.07 || r.z < -1.0) col = vec3(0.18, 0.19, 0.2);
+				lit = vec3(1.0, 0.86, 0.62) * 1.6;
+				if (abs(r.y) > bw * 0.42 - 0.07 || r.z < -1.0) { col = vec3(0.18, 0.19, 0.2); lit = vec3(0.0); }
 				rough = 0.08;
 				metal = 0.2;
 			} else if (r.x > 1.5) {
@@ -255,6 +260,8 @@ void fragment() {
 					col = glass_col(v, n, wseed);
 					rough = 0.06;
 					metal = 0.2;
+					// la nuit, environ une fenetre sur trois est allumee
+					if (fract(wseed * 17.3) < 0.36) lit = mix(vec3(1.0, 0.72, 0.38), vec3(0.85, 0.9, 1.0), step(0.8, fract(wseed * 5.1))) * 0.9;
 					// rideaux
 					if (wseed > 0.45 && abs(g.x) > hs.x * 0.45 && g.y > -hs.y * 0.6) {
 						col = mix(vec3(0.85, 0.82, 0.74), vec3(0.75, 0.65, 0.55), wseed) * 0.75;
@@ -266,6 +273,7 @@ void fragment() {
 					bool fr = abs(g.x) > hs.x - fw || abs(g.y) > hs.y - fw || abs(g.x) < 0.03;
 					if (old && fract((g.y + hs.y) / (hs.y * 2.0 / 3.0)) < 0.03) fr = true;
 					if (fr) {
+						lit = vec3(0.0);
 						col = old ? vec3(0.86, 0.85, 0.80) : vec3(0.95, 0.95, 0.94);
 						rough = 0.5;
 						metal = 0.0;
@@ -314,4 +322,5 @@ void fragment() {
 	ALBEDO = col;
 	ROUGHNESS = rough;
 	METALLIC = metal;
+	EMISSION = lit * night * (1.0 - smoothstep(600.0, 1400.0, dist) * 0.5);
 }

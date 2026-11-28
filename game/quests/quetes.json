@@ -5,13 +5,65 @@
       "title": "Premiers pas a Mornant",
       "auto_start": true,
       "steps": [
-        {"type": "talk", "npc": "lucas", "text": "Parler a Lucas"},
-        {"type": "visit", "target": "name:Mairie de Mornant", "radius": 10, "text": "Aller a la {lieu}"},
-        {"type": "interact", "target": "category:boulangerie", "text": "Acheter du pain : {lieu} (E devant la porte)"},
-        {"type": "drive", "text": "Monter dans une voiture (E)"},
-        {"type": "talk", "npc": "lucas", "text": "Revenir voir Lucas"}
+        {
+          "type": "talk",
+          "npc": "lucas",
+          "text": "Parler a Lucas"
+        },
+        {
+          "type": "visit",
+          "target": "name:Mairie de Mornant",
+          "radius": 10,
+          "text": "Aller a la {lieu}"
+        },
+        {
+          "type": "interact",
+          "target": "category:boulangerie",
+          "text": "Acheter du pain : {lieu} (E devant la porte)"
+        },
+        {
+          "type": "drive",
+          "text": "Monter dans une voiture (E)"
+        },
+        {
+          "type": "talk",
+          "npc": "lucas",
+          "text": "Revenir voir Lucas"
+        }
       ],
-      "reward": {"message": "Quete terminee : Premiers pas a Mornant !"}
+      "reward": {
+        "message": "Quete terminee : Premiers pas a Mornant !"
+      },
+      "next": "se-faire-des-amis"
+    },
+    {
+      "id": "se-faire-des-amis",
+      "title": "Se faire des amis",
+      "steps": [
+        {
+          "type": "talk",
+          "npc": "role:boulanger",
+          "text": "Faire connaissance avec un boulanger ou une boulangere (E, puis 1 : saluer)"
+        },
+        {
+          "type": "buy",
+          "item": "baguette",
+          "text": "Acheter une baguette (choix 5 pendant la discussion)"
+        },
+        {
+          "type": "social",
+          "action": "complimenter",
+          "text": "Faire un compliment a un habitant (choix 3)"
+        },
+        {
+          "type": "social",
+          "action": "suivre",
+          "text": "Devenir assez ami avec quelqu'un pour qu'il accepte de te suivre (choix 7)"
+        }
+      ],
+      "reward": {
+        "message": "Quete terminee : tu commences a etre connu au village !"
+      }
     }
   ]
 }

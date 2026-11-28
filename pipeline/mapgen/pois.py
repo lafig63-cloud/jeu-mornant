@@ -13,32 +13,37 @@ CATEGORIES = [
     (("pharmacy", "pharmacie"), "pharmacie", "Pharmacie"),
     (("butcher",), "boucherie", "Boucherie"),
     (("supermarket", "grocery", "convenience", "hypermarket"), "supermarche", "Supermarché"),
-    (("pizza", "restaurant", "fast_food", "brasserie", "kebab", "burger"), "restaurant", "Restaurant"),
+    (("pizza", "restaurant", "fast_food", "brasserie", "kebab", "burger", "eatery"), "restaurant", "Restaurant"),
     (("bar", "pub", "cafe", "coffee"), "bar", "Bar / Café"),
     (("tobacco", "newsagent", "kiosk", "tabac"), "tabac", "Tabac - Presse"),
     (("post_office", "post"), "poste", "La Poste"),
     (("bank", "atm"), "banque", "Banque"),
-    (("church", "place_of_worship", "chapel", "religious"), "eglise", "Église"),
+    (("church", "place_of_worship", "worship", "chapel", "religious"), "eglise", "Église"),
     (("school", "college", "kindergarten", "education"), "ecole", "École"),
-    (("doctor", "dentist", "hospital", "clinic", "medical", "physiotherap", "health", "nurse"), "sante", "Santé"),
+    (("doctor", "dentist", "hospital", "clinic", "medical", "physiotherap", "physiotherapist", "health", "nurse", "medicine", "dental", "surgery"), "sante", "Santé"),
     (("hair", "barber", "beauty", "salon"), "coiffeur", "Coiffeur / Beauté"),
-    (("car_repair", "auto", "car_dealer", "garage", "tire"), "garage", "Garage auto"),
+    (("car_repair", "auto", "automotive", "car_dealer", "garage", "tire"), "garage", "Garage auto"),
     (("fuel", "gas_station", "petrol"), "station", "Station-service"),
-    (("police", "gendarmerie"), "gendarmerie", "Gendarmerie"),
+    (("police", "gendarmerie", "police_station"), "gendarmerie", "Gendarmerie"),
+    (("fire_station", "pompiers"), "pompiers", "Pompiers"),
     (("library",), "bibliotheque", "Bibliothèque"),
     (("museum", "gallery", "attraction", "monument", "historic"), "patrimoine", "Patrimoine"),
-    (("hotel", "guest_house", "bed_and_breakfast", "camp"), "hebergement", "Hébergement"),
+    (("hotel", "guest_house", "bed_and_breakfast", "camp", "campground", "lodging"), "hebergement", "Hébergement"),
     (("sport", "stadium", "gym", "fitness", "swimming", "tennis", "football"), "sport", "Sport"),
     (("park", "playground", "garden"), "parc", "Parc"),
-    (("florist", "clothing", "shoe", "store", "shop", "boutique", "optician", "jewel", "hardware"), "commerce", "Commerce"),
+    (("florist", "clothing", "shoe", "store", "shop", "boutique", "optician", "jewel", "hardware", "shopping"), "commerce", "Commerce"),
 ]
 
 
 def categorize(raw):
-    raw = (raw or "").lower()
-    for keys, cid, label in CATEGORIES:
-        if any(k in raw for k in keys):
-            return cid, label
+    """raw : categorie principale d'abord, puis categories plus generales (separees par des espaces).
+    On compare mot a mot ("bar" ne doit pas reconnaitre "barber" ni "public_safety_service")."""
+    for word in (raw or "").lower().split():
+        parts = set(word.split("_"))
+        for keys, cid, label in CATEGORIES:
+            for k in keys:
+                if k == word or ("_" not in k and k in parts):
+                    return cid, label
     return "service", "Service"
 
 
@@ -52,7 +57,8 @@ def _slug(name):
 
 # categories qui ont une enseigne sur la facade (texte = vrai nom du lieu)
 SIGN_CATS = {"mairie", "boulangerie", "pharmacie", "boucherie", "supermarche", "restaurant", "bar", "tabac",
-             "poste", "banque", "coiffeur", "garage", "commerce", "hebergement", "bibliotheque", "gendarmerie"}
+             "poste", "banque", "coiffeur", "garage", "commerce", "hebergement", "bibliotheque", "gendarmerie",
+             "pompiers", "ecole", "station"}
 
 
 def _facade_frame(ring, q, poly):

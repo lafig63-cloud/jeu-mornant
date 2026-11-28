@@ -15,7 +15,15 @@ run/max_fps=60
 
 Settings="*res://scripts/settings.gd"
 Game="*res://scripts/game.gd"
+Life="*res://scripts/life/life.gd"
 Quests="*res://scripts/quests/quest_manager.gd"
+
+[shader_globals]
+
+night={
+"type": "float",
+"value": 0.0
+}
 
 [display]
 

@@ -17,6 +17,8 @@ var toast_label: Label
 var dialogue_panel: PanelContainer
 var dialogue_name: Label
 var dialogue_text: RichTextLabel
+var clock_label: Label
+var money_label: Label
 var _toast_time := 0.0
 var credits_text := ""
 
@@ -24,8 +26,9 @@ const HELP := """[b]Commandes[/b]  (clavier AZERTY ou QWERTY)
 Z Q S D / fleches : se deplacer / conduire
 Souris : tourner la camera   Molette : zoom
 Maj : courir      Espace : sauter / frein a main
-E ou F : parler, entrer dans un lieu, monter / descendre de voiture
-R : remettre la voiture sur ses roues
+E ou F : parler a un habitant, entrer dans un lieu, monter / descendre, voler un vehicule
+1 a 7 : choix pendant une discussion (saluer, discuter, complimenter, provoquer...)
+R : remettre le vehicule sur ses roues
 Tab : grande carte      F1 : afficher/masquer l'aide
 F2 : qualite graphique (Sans echec / Basse / Moyenne / Haute)
 Echap : pause et credits"""
@@ -90,7 +93,7 @@ func _ready() -> void:
 	help_panel.anchor_right = 1.0
 	help_panel.offset_left = -430
 	help_panel.offset_right = -20
-	help_panel.offset_top = 20
+	help_panel.offset_top = 84
 
 	pause_panel = _panel(root, "")
 	pause_panel.set_anchors_preset(Control.PRESET_CENTER)
@@ -106,6 +109,22 @@ func _ready() -> void:
 
 	objective_label = _label(root, 20, Vector2(24, 86))
 	objective_label.add_theme_color_override("font_color", Color(1.0, 0.86, 0.3))
+
+	clock_label = _label(root, 24, Vector2.ZERO)
+	clock_label.anchor_left = 1.0
+	clock_label.anchor_right = 1.0
+	clock_label.offset_left = -330
+	clock_label.offset_right = -24
+	clock_label.offset_top = 18
+	clock_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	money_label = _label(root, 20, Vector2.ZERO)
+	money_label.anchor_left = 1.0
+	money_label.anchor_right = 1.0
+	money_label.offset_left = -330
+	money_label.offset_right = -24
+	money_label.offset_top = 50
+	money_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	money_label.add_theme_color_override("font_color", Color(0.7, 1.0, 0.7))
 
 	toast_label = _label(root, 24, Vector2.ZERO)
 	toast_label.anchor_left = 0.5
@@ -126,9 +145,9 @@ func _ready() -> void:
 	dialogue_panel.anchor_right = 0.5
 	dialogue_panel.anchor_top = 1.0
 	dialogue_panel.anchor_bottom = 1.0
-	dialogue_panel.offset_left = -420
-	dialogue_panel.offset_right = 420
-	dialogue_panel.offset_top = -250
+	dialogue_panel.offset_left = -520
+	dialogue_panel.offset_right = 520
+	dialogue_panel.offset_top = -270
 	dialogue_panel.offset_bottom = -130
 	dialogue_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	var vb := VBoxContainer.new()
@@ -233,10 +252,18 @@ func show_toast(text: String) -> void:
 	_toast_time = 4.0
 
 
-func show_dialogue(speaker: String, line: String) -> void:
+func show_dialogue(speaker: String, line: String, raw := false) -> void:
 	dialogue_panel.visible = true
 	dialogue_name.text = speaker
-	dialogue_text.text = line + "\n[right][color=#aaaaaa][font_size=14]E pour continuer[/font_size][/color][/right]"
+	if raw:
+		dialogue_text.text = line
+	else:
+		dialogue_text.text = line + "\n[right][color=#aaaaaa][font_size=14]E pour continuer[/font_size][/color][/right]"
+
+
+func set_clock(text: String, money: float) -> void:
+	clock_label.text = text
+	money_label.text = "%.2f EUR" % money
 
 
 func hide_dialogue() -> void:

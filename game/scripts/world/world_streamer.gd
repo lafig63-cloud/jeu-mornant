@@ -38,6 +38,10 @@ var _timer := 0.0
 var _initial_done := false
 var _landcover: Texture2D
 var _shapes_cache := {}
+var _mask_img: Image
+var _mask_tex: ImageTexture
+var _mask_origin := Vector2i.ZERO
+var _mask_dirty := false
 
 const DETAIL_LAYERS := ["fences", "props_solid"]
 const DENSITY_TYPES := [PropLibrary.TREE, PropLibrary.CONIFER, PropLibrary.SHRUB, PropLibrary.VINE]
@@ -65,7 +69,35 @@ func load_world() -> bool:
 	if meta.has("far_terrain"):
 		_start_task(_load_far_task.bind(data_path(String(meta["far_terrain"]))))
 	_make_bounds()
+	_make_mask()
 	return true
+
+
+## Masque des tuiles affichees, pour que le terrain lointain bouche les trous ailleurs
+func _make_mask() -> void:
+	var kmin := Vector2i(1 << 20, 1 << 20)
+	var kmax := Vector2i(-(1 << 20), -(1 << 20))
+	for k: Vector2i in _chunks:
+		kmin = Vector2i(mini(kmin.x, k.x), mini(kmin.y, k.y))
+		kmax = Vector2i(maxi(kmax.x, k.x), maxi(kmax.y, k.y))
+	_mask_origin = kmin
+	var size := kmax - kmin + Vector2i.ONE
+	_mask_img = Image.create(maxi(size.x, 1), maxi(size.y, 1), false, Image.FORMAT_R8)
+	_mask_tex = ImageTexture.create_from_image(_mask_img)
+	_far_material.set_shader_parameter("chunk_mask", _mask_tex)
+	_far_material.set_shader_parameter("mask_origin", Vector2(kmin))
+	_far_material.set_shader_parameter("mask_size", Vector2(size))
+	_far_material.set_shader_parameter("chunk_size", chunk_size)
+
+
+func _set_mask(key: Vector2i, on: bool) -> void:
+	if _mask_img == null:
+		return
+	var p := key - _mask_origin
+	if p.x < 0 or p.y < 0 or p.x >= _mask_img.get_width() or p.y >= _mask_img.get_height():
+		return
+	_mask_img.set_pixel(p.x, p.y, Color(1, 0, 0) if on else Color(0, 0, 0))
+	_mask_dirty = true
 
 
 func get_minimap_texture() -> Texture2D:
@@ -320,9 +352,9 @@ func is_inside(p: Vector3) -> bool:
 func _process(delta: float) -> void:
 	if meta.is_empty():
 		return
-	if _far_material:
-		_far_material.set_shader_parameter("focus", Vector2(focus.x, focus.z))
-		_far_material.set_shader_parameter("hole_radius", load_radius - chunk_size * 0.75)
+	if _mask_dirty:
+		_mask_dirty = false
+		_mask_tex.update(_mask_img)
 	_timer -= delta
 	if _timer <= 0.0:
 		_timer = 0.25
@@ -400,6 +432,7 @@ func _update_wanted() -> void:
 		if _dist(key) > unload_radius:
 			_loaded[key]["node"].queue_free()
 			_loaded.erase(key)
+			_set_mask(key, false)
 
 
 func _request(key: Vector2i) -> void:
@@ -451,6 +484,7 @@ func _build_chunk(r: Dictionary) -> void:
 	_apply_chunk_quality(c)
 	add_child(node)
 	_loaded[key] = c
+	_set_mask(key, scene != null)
 
 
 # ------------------------------------------------------------------ collisions (pres du joueur)

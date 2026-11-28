@@ -1,7 +1,8 @@
 extends Node3D
-## Point d'entree du jeu : cree le monde, le joueur, les voitures, la camera et l'interface,
-## place les PNJ (quests/pnj.json) et gere les interactions (touche E) :
-##   1. parler au PNJ le plus proche   2. monter / descendre de voiture   3. entrer dans un lieu
+## Point d'entree du jeu : cree le monde, le joueur, les vehicules, la camera et l'interface,
+## place les PNJ (quests/pnj.json), les habitants (Life), la circulation, et gere les
+## interactions (touche E) : discussion en cours > descendre du vehicule > PNJ > habitant >
+## vehicule gare > voler un vehicule de la circulation > lieu.
 ## Les quetes elles-memes sont gerees par le singleton Quests (scripts/quests/quest_manager.gd).
 
 const NPC_FILE := "res://quests/pnj.json"
@@ -29,6 +30,23 @@ var _dialogue_lines: Array = []
 var _dialogue_i := 0
 var _near_poi := {}
 var _beacon: MeshInstance3D
+var graph := RoadGraph.new()
+var peds: PedestrianManager
+var traffic: TrafficManager
+var interaction: InteractionMenu
+var last_car: Car
+var _parked := {}            # emplacement de stationnement -> Car
+var _parked_t := 0.0
+var _sky_mat: ProceduralSkyMaterial
+var _sun: DirectionalLight3D
+var _env: Environment
+var _day_t := 0.0
+var _crash_cd := 0.0
+
+## vehicules gares au depart : un de chaque gamme pour essayer
+const START_FLEET := ["scooter", "citadine", "trail", "compacte", "tacot", "suv", "coupe", "fourgon", "break",
+	"vipere", "fusee", "berline", "pickup", "citadine", "compacte", "suv", "tacot", "break"]
+const PARKED_BY_LEVEL := [8, 20, 32, 48]
 
 
 func _ready() -> void:
@@ -53,6 +71,10 @@ func _ready() -> void:
 	hud.loading_label.text = "Chargement de la carte...\nQualite graphique : %s (F2 pour changer en jeu)" % Settings.level_name()
 	streets.load_file(WorldStreamer.DATA_DIR + "streets.json")
 	Game.load_pois(WorldStreamer.DATA_DIR + "pois.json")
+	if graph.load_file(WorldStreamer.data_path("roads.json")):
+		Life.setup(graph, WorldStreamer.data_path("homes.json"))
+	else:
+		push_warning("roads.json absent : pas d'habitants ni de circulation (relancez le pipeline)")
 	for t in world.meta["towns"]:
 		var poly := PackedVector2Array()
 		for p in t["boundary"]:
@@ -77,15 +99,18 @@ func _on_world_ready() -> void:
 	Game.player = player
 
 	var i := 0
+	var crng := RandomNumberGenerator.new()
+	crng.seed = 77
 	for c in world.meta["cars"]:
+		var d := VehicleCatalog.get_def(START_FLEET[i % START_FLEET.size()])
 		var car := Car.new()
-		car.body_color = Car.COLORS[i % Car.COLORS.size()]
+		car.setup(d, VehicleCatalog.pick_color(crng, d))
 		car.process_mode = Node.PROCESS_MODE_PAUSABLE
 		actors.add_child(car)
 		var p := Vector3(c["pos"][0], c["pos"][1], c["pos"][2])
 		var h := world.ground_height(p.x, p.z)
 		if not is_nan(h):
-			p.y = h + 0.65
+			p.y = h + car.ride_height() + 0.05
 		car.place(p, float(c["yaw"]))
 		cars.append(car)
 		i += 1
@@ -104,7 +129,23 @@ func _on_world_ready() -> void:
 	hud.set_pois(Game.pois)
 	_spawn_npcs()
 	_make_signs()
+	_make_storefronts()
 	_make_beacon()
+	interaction = InteractionMenu.new(hud)
+	interaction.name = "Discussion"
+	add_child(interaction)
+	if Life.ready_ok:
+		peds = PedestrianManager.new()
+		peds.name = "Habitants"
+		peds.process_mode = Node.PROCESS_MODE_PAUSABLE
+		add_child(peds)
+		peds.setup(graph)
+		traffic = TrafficManager.new()
+		traffic.name = "Circulation"
+		traffic.process_mode = Node.PROCESS_MODE_PAUSABLE
+		add_child(traffic)
+		traffic.setup(graph, peds)
+		Life.resident_event.connect(func(t: String) -> void: Game.say(t))
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	_started = true
 	Quests.begin()
@@ -253,7 +294,13 @@ func _make_beacon() -> void:
 
 func _update_quest_ui() -> void:
 	var tp := Quests.target_position()
-	hud.set_objective(Quests.objective_text(), tp)
+	var txt := Quests.objective_text()
+	if tp == Vector3.INF and Game.waypoint != Vector3.INF:
+		tp = Game.waypoint
+		txt = "Aller au lieu indique"
+		if player.global_position.distance_to(tp) < 12.0:
+			Game.waypoint = Vector3.INF
+	hud.set_objective(txt, tp)
 	_beacon.visible = tp != Vector3.INF
 	if _beacon.visible:
 		_beacon.global_position = tp + Vector3.UP * 30.0
@@ -263,6 +310,7 @@ func _setup_environment() -> void:
 	var env := Environment.new()
 	var sky := Sky.new()
 	var sky_mat := ProceduralSkyMaterial.new()
+	_sky_mat = sky_mat
 	sky_mat.sky_top_color = Color(0.32, 0.52, 0.82)
 	sky_mat.sky_horizon_color = Color(0.70, 0.78, 0.86)
 	sky_mat.ground_horizon_color = Color(0.70, 0.78, 0.86)
@@ -288,6 +336,7 @@ func _setup_environment() -> void:
 	env.ssr_enabled = false
 	env.volumetric_fog_enabled = false
 	Settings.environment = env
+	_env = env
 	var we := WorldEnvironment.new()
 	we.environment = env
 	add_child(we)
@@ -300,6 +349,7 @@ func _setup_environment() -> void:
 	sun.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
 	add_child(sun)
 	Settings.sun = sun
+	_sun = sun
 	Settings.apply()
 
 
@@ -366,6 +416,16 @@ func _unhandled_input(event: InputEvent) -> void:
 		hud.toggle_help()
 	elif event.is_action_pressed("interact") and _started and not get_tree().paused:
 		_interact()
+	elif event is InputEventKey and event.pressed and not event.echo and interaction and interaction.active:
+		var k: int = (event as InputEventKey).physical_keycode
+		if k >= KEY_1 and k <= KEY_7:
+			interaction.choose(k - KEY_1)
+			if not interaction.active:
+				player.set_active(true)
+		elif k >= KEY_KP_1 and k <= KEY_KP_7:
+			interaction.choose(k - KEY_KP_1)
+			if not interaction.active:
+				player.set_active(true)
 
 
 func _set_paused(on: bool) -> void:
@@ -376,8 +436,13 @@ func _set_paused(on: bool) -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if on else Input.MOUSE_MODE_CAPTURED
 
 
-## Touche E : dialogue en cours > sortir de voiture > PNJ proche > voiture proche > lieu proche
+## Touche E : discussion en cours > sortir du vehicule > PNJ proche > habitant proche >
+## vehicule proche > voler un vehicule de la circulation > lieu proche
 func _interact() -> void:
+	if interaction and interaction.active:
+		interaction.close()
+		player.set_active(true)
+		return
 	if _dialogue_npc:
 		_next_line()
 		return
@@ -387,11 +452,83 @@ func _interact() -> void:
 	var npc := _nearest_npc()
 	if npc:
 		_start_dialogue(npc)
-	elif _nearest_car():
+		return
+	var ped := _nearest_ped()
+	if ped:
+		player.set_active(false)
+		player.visible = true
+		interaction.open(ped)
+		return
+	if _nearest_car():
 		_toggle_car()
-	elif not _near_poi.is_empty():
+		return
+	var tv := _nearest_traffic()
+	if tv:
+		_steal(tv)
+		return
+	if not _near_poi.is_empty():
 		Game.say("%s (%s)" % [_near_poi["name"], _near_poi["label"]])
 		Game.poi_interacted.emit(_near_poi)
+
+
+func _nearest_ped() -> Pedestrian:
+	if peds == null:
+		return null
+	var p := peds.nearest(player.global_position, 2.6)
+	return p
+
+
+func _nearest_traffic() -> TrafficVehicle:
+	if traffic == null:
+		return null
+	var t := traffic.nearest(player.global_position, 4.2)
+	if t and t.v < 2.5:
+		return t
+	return null
+
+
+## Vole un vehicule de la circulation : le conducteur sort, furieux.
+func _steal(tv: TrafficVehicle) -> void:
+	var rid := tv.driver
+	var side := tv.global_basis.x
+	var door := tv.global_position - side * (tv.width * 0.5 + 0.7)
+	var car := traffic.to_physics(tv, actors)
+	car.process_mode = Node.PROCESS_MODE_PAUSABLE
+	car.stolen = true
+	cars.append(car)
+	if rid >= 0 and peds:
+		var p := peds.spawn_at(rid, door)
+		p.say(Life.line("vol_voiture"), Color(1, 0.4, 0.35), 4.0)
+		var tr: Dictionary = Life.residents[rid]["traits"]
+		if tr["colere"] > 0.6:
+			p.get_angry(3.0)
+		else:
+			p.flee(4.0)
+		Life.change_affinity(rid, -50.0)
+		Life.resident_interacted.emit(rid, "voler", {"job": Life.residents[rid]["job"]})
+	_witness("vol de vehicule", 90.0)
+	current_car = car
+	car.driven = true
+	last_car = car
+	player.set_active(false)
+	rig.set_target(car, true)
+	rig.yaw = car.global_rotation.y
+	if car.is_moto:
+		car.set_rider(player.model.look)
+
+
+## Un gendarme a vu la scene : amende
+func _witness(what: String, fine: float) -> void:
+	if peds == null:
+		return
+	for rid in peds.peds:
+		var p: Pedestrian = peds.peds[rid]
+		if is_instance_valid(p) and Life.residents[rid]["job"] == "gendarme" and p.global_position.distance_to(player.global_position) < 60.0:
+			var paid := minf(fine, Game.money)
+			Game.money -= paid
+			p.say("Gendarmerie ! Arretez-vous !", Color(0.6, 0.75, 1.0), 4.0)
+			Game.say("Un gendarme t'a vu (%s) : amende de %d EUR" % [what, int(paid)])
+			return
 
 
 func _nearest_npc() -> NPC:
@@ -437,6 +574,7 @@ func _toggle_car() -> void:
 		if not is_nan(gh) and gh > exit_pos.y - 3.0:
 			exit_pos.y = gh + 0.1
 		car.driven = false
+		car.set_rider({})
 		current_car = null
 		player.global_position = exit_pos
 		player.set_active(true)
@@ -445,10 +583,16 @@ func _toggle_car() -> void:
 	var best := _nearest_car()
 	if best:
 		current_car = best
+		last_car = best
 		best.driven = true
+		best.sleeping = false
 		player.set_active(false)
 		rig.set_target(best, true)
 		rig.yaw = best.global_rotation.y
+		if best.is_moto:
+			best.set_rider(player.model.look)
+		_free_parking_slot(best)
+		Game.say(VehicleCatalog.label(best.def))
 
 
 func _process(delta: float) -> void:
@@ -472,6 +616,20 @@ func _process(delta: float) -> void:
 			_snap_npcs()
 		_freeze_far_cars(pos)
 		_update_quest_ui()
+		if interaction and interaction.active and (interaction.ped == null or not is_instance_valid(interaction.ped)
+				or interaction.ped.global_position.distance_to(player.global_position) > 5.0):
+			interaction.close()
+			player.set_active(true)
+	_parked_t -= delta
+	if _parked_t <= 0.0:
+		_parked_t = 0.6
+		_update_parked(pos)
+	_day_t -= delta
+	if _day_t <= 0.0:
+		_day_t = 0.5
+		_update_daylight()
+	hud.set_clock(Life.clock_text(), Game.money)
+	_check_crash(delta)
 	var heading: float = focus_node.global_rotation.y
 	if focus_node == player:
 		heading = player.heading()
@@ -479,12 +637,21 @@ func _process(delta: float) -> void:
 	hud.update_state(pos, heading, _town, _street, spd, current_car != null)
 	# indication "monter en voiture"
 	var hint := ""
-	if _dialogue_npc == null and current_car == null:
+	if _dialogue_npc == null and current_car == null and not (interaction and interaction.active):
 		var npc := _nearest_npc()
+		var ped := _nearest_ped()
 		if npc:
 			hint = "E : parler a " + npc.display_name
+		elif ped:
+			if Life.mem(ped.rid)["met"]:
+				hint = "E : parler a %s (%s)" % [Life.full_name(ped.rid), Life.job_label(ped.rid)]
+			else:
+				hint = "E : aborder cette personne"
 		elif _nearest_car():
-			hint = "E : monter dans la voiture"
+			var nc := _nearest_car()
+			hint = "E : monter  -  " + VehicleCatalog.label(nc.def)
+		elif _nearest_traffic():
+			hint = "E : voler le vehicule  -  " + VehicleCatalog.label(_nearest_traffic().def)
 		elif not _near_poi.is_empty():
 			hint = "E : %s (%s)" % [_near_poi["name"], _near_poi["label"]]
 	hud.hint_label.text = hint
@@ -503,7 +670,7 @@ func _freeze_far_cars(pos: Vector3) -> void:
 			var h := world.ground_height(c.global_position.x, c.global_position.z)
 			if is_nan(h):
 				continue
-			c.global_position.y = h + 0.65
+			c.global_position.y = h + c.ride_height()
 		c.freeze = far
 
 
@@ -523,3 +690,360 @@ func _respawn() -> void:
 	else:
 		player.global_position = p
 		player.velocity = Vector3.ZERO
+
+
+# ------------------------------------------------------------------ jour et nuit
+func _update_daylight() -> void:
+	if _sun == null:
+		return
+	var h := Life.hour()
+	var e := sin((h - 6.6) / 13.2 * PI)          # hauteur du soleil (-1..1), lever ~6h40, coucher ~19h50
+	var day := smoothstep(-0.12, 0.25, e)
+	var night := 1.0 - smoothstep(-0.14, 0.12, e)
+	_sun.rotation_degrees = Vector3(-maxf(e, 0.08) * 62.0 - 4.0, -90.0 + (h - 6.6) / 13.2 * 180.0, 0)
+	if e < 0.0:
+		# la nuit, la "lune" eclaire faiblement en bleu
+		_sun.rotation_degrees = Vector3(-38.0, 30.0, 0)
+	_sun.light_energy = lerpf(0.12, 1.25, day)
+	_sun.light_color = Color(0.55, 0.62, 0.9).lerp(Color(1.0, 0.97, 0.9), day).lerp(Color(1.0, 0.7, 0.45), (1.0 - absf(e - 0.15) / 0.2) * 0.6 * float(e > -0.05 and e < 0.35))
+	if _sky_mat:
+		_sky_mat.sky_top_color = Color(0.02, 0.03, 0.08).lerp(Color(0.32, 0.52, 0.82), day)
+		var hz := Color(0.05, 0.06, 0.12).lerp(Color(0.70, 0.78, 0.86), day)
+		if e > -0.1 and e < 0.25:
+			hz = hz.lerp(Color(0.95, 0.6, 0.38), 0.5 * (1.0 - absf(e - 0.07) / 0.18))
+		_sky_mat.sky_horizon_color = hz
+		_sky_mat.ground_horizon_color = hz
+	if _env:
+		_env.ambient_light_energy = lerpf(0.22, 1.0, day)
+		_env.fog_light_color = Color(0.06, 0.07, 0.12).lerp(Color(0.72, 0.79, 0.86), day)
+	RenderingServer.global_shader_parameter_set("night", night)
+	PropLibrary.set_night(night)
+
+
+# ------------------------------------------------------------------ voitures garees le long des trottoirs
+func _slot_key(ei: int, k: int, side: int) -> String:
+	return "%d:%d:%d" % [ei, k, side]
+
+
+func _update_parked(focus: Vector3) -> void:
+	if not Life.ready_ok:
+		return
+	var limit: int = PARKED_BY_LEVEL[clampi(Settings.level, 0, 3)]
+	# on retire celles qui sont loin (si personne ne les a deplacees)
+	for key in _parked.keys():
+		var c: Car = _parked[key]
+		if not is_instance_valid(c):
+			_parked.erase(key)
+			continue
+		if c != current_car and c.global_position.distance_to(focus) > 175.0:
+			_parked.erase(key)
+			cars.erase(c)
+			c.queue_free()
+	if _parked.size() >= limit:
+		return
+	var rng := RandomNumberGenerator.new()
+	for ei in graph.car_edges_near(focus, 0.0, 150.0):
+		var e: Dictionary = graph.edges[ei]
+		if not e["urban"] or not (e["kind"] in ["residential", "unclassified", "tertiary", "living_street", "service", "secondary"]):
+			continue
+		var L: float = e["len"]
+		var n := int((L - 16.0) / 13.0)
+		for k in n:
+			for side in [1, -1]:
+				if side < 0 and e["oneway"] and float(e["w"]) < 7.0:
+					continue
+				var key := _slot_key(ei, k, side)
+				if _parked.has(key):
+					continue
+				rng.seed = hash(key)
+				if rng.randf() > 0.2:
+					continue
+				var s := 8.0 + k * 13.0 + rng.randf() * 4.0
+				var smp: Array = graph.sample(ei, s if side > 0 else L - s, side, float(e["w"]) * 0.5 + 1.05)
+				var p: Vector3 = smp[0]
+				if p.distance_to(focus) > 140.0:
+					continue
+				var gh := world.ground_height(p.x, p.z)
+				if is_nan(gh) or absf(gh - p.y) > 1.5:
+					continue
+				var d := VehicleCatalog.pick(rng, ["voiture", "moto"])
+				var car := Car.new()
+				car.setup(d, VehicleCatalog.pick_color(rng, d))
+				car.process_mode = Node.PROCESS_MODE_PAUSABLE
+				car.set_meta("slot", key)
+				actors.add_child(car)
+				var tan: Vector3 = smp[1]
+				car.place(Vector3(p.x, gh + car.ride_height() + 0.03, p.z), atan2(-tan.x, -tan.z))
+				cars.append(car)
+				_parked[key] = car
+				if _parked.size() >= limit:
+					return
+
+
+func _free_parking_slot(c: Car) -> void:
+	if c.has_meta("slot"):
+		_parked.erase(c.get_meta("slot"))
+		c.remove_meta("slot")
+
+
+## Collision du joueur avec un vehicule de la circulation : il devient physique (il est percute)
+func _check_crash(delta: float) -> void:
+	_crash_cd -= delta
+	if traffic == null or current_car == null or _crash_cd > 0.0:
+		return
+	var cc := current_car
+	var t := traffic.nearest(cc.global_position, 9.0)
+	if t == null:
+		return
+	var dims: Array = cc.def.get("dims", [4.2, 1.8, 1.5])
+	var reach := (t.length + float(dims[0])) * 0.5 * 0.8
+	var tv := -t.global_basis.z * t.v
+	var rel := (cc.linear_velocity - tv).length()
+	var d := cc.global_position.distance_to(t.global_position)
+	if d < reach and rel > 4.0:
+		_crash_cd = 0.5
+		var rid := t.driver
+		var car := traffic.to_physics(t, actors)
+		car.process_mode = Node.PROCESS_MODE_PAUSABLE
+		cars.append(car)
+		Game.say("Accident !")
+		if rid >= 0 and peds:
+			get_tree().create_timer(1.8).timeout.connect(func() -> void:
+				if not is_instance_valid(car):
+					return
+				var p := peds.spawn_at(rid, car.global_position - car.global_basis.x * 2.0)
+				p.say(Life.line("heurte"), Color(1, 0.4, 0.35), 4.0)
+				Life.change_affinity(rid, -30.0)
+				if Life.residents[rid]["traits"]["colere"] > 0.6:
+					p.get_angry(4.0))
+
+
+# ------------------------------------------------------------------ devantures caricaturees
+## Chaque type de commerce / service est reconnaissable de loin : store de boulangerie, croix verte
+## de pharmacie, carotte rouge du tabac, drapeau de la mairie, terrasse de bar, enseigne bleue de
+## la gendarmerie, enseigne rouge des pompiers, enseigne jaune de la poste, enseigne de coiffeur...
+func _make_storefronts() -> void:
+	var root := Node3D.new()
+	root.name = "Devantures"
+	add_child(root)
+	for poi in Game.pois:
+		if not poi.has("sign"):
+			continue
+		var sg: Dictionary = poi["sign"]
+		var f := Node3D.new()
+		f.position = Vector3(sg["pos"][0], sg["pos"][1], sg["pos"][2])
+		f.rotation.y = float(sg["yaw"])
+		var built := true
+		match String(poi["category"]):
+			"boulangerie":
+				_awning(f, Color(0.93, 0.86, 0.7), Color(0.55, 0.28, 0.12), 3.4)
+				_baguette(f)
+			"boucherie":
+				_awning(f, Color(0.95, 0.95, 0.95), Color(0.7, 0.08, 0.1), 3.2)
+			"pharmacie":
+				_pharma_cross(f)
+			"tabac":
+				_tabac_carrot(f)
+			"mairie":
+				_flag(f, Vector3(-1.6, 0.6, 0.05))
+				_flag(f, Vector3(1.6, 0.6, 0.05), true)
+				_text(f, "Liberte  Egalite  Fraternite", Vector3(0, 0.62, 0.08), 0.0035, Color(0.95, 0.92, 0.8))
+			"ecole":
+				_flag(f, Vector3(-1.4, 0.4, 0.05))
+				_text(f, "ECOLE PUBLIQUE", Vector3(0, -0.45, 0.08), 0.004, Color(0.95, 0.92, 0.8))
+			"gendarmerie":
+				_panel(f, Color(0.07, 0.17, 0.42), Vector3(4.2, 0.7, 0.08), Vector3(0, 0.55, 0.02))
+				_text(f, "GENDARMERIE NATIONALE", Vector3(0, 0.55, 0.08), 0.0055, Color(1, 1, 1))
+				_flag(f, Vector3(2.4, 0.3, 0.05), true)
+				var lamp := _box_mi(f, Vector3(0.35, 0.25, 0.25), Vector3(-2.3, 0.2, 0.2), _emit_mat(Color(0.2, 0.4, 1.0), 2.5))
+				lamp.name = "Lanterne"
+			"pompiers":
+				_panel(f, Color(0.72, 0.05, 0.06), Vector3(3.6, 0.7, 0.08), Vector3(0, 0.55, 0.02))
+				_text(f, "SAPEURS-POMPIERS", Vector3(0, 0.55, 0.08), 0.0055, Color(1, 1, 1))
+			"poste":
+				_panel(f, Color(0.98, 0.78, 0.0), Vector3(2.8, 0.6, 0.08), Vector3(0, 0.55, 0.02))
+				_text(f, "POSTE", Vector3(0, 0.55, 0.08), 0.007, Color(0.1, 0.15, 0.45))
+			"bar":
+				_awning(f, Color(0.12, 0.3, 0.18), Color(0.12, 0.3, 0.18), 3.6)
+				_terrace(f, 3)
+			"restaurant":
+				_awning(f, Color(0.5, 0.08, 0.1), Color(0.95, 0.9, 0.8), 3.6)
+				_terrace(f, 2)
+			"coiffeur":
+				_barber_pole(f)
+			"banque":
+				_panel(f, Color(0.1, 0.22, 0.4), Vector3(0.9, 0.5, 0.25), Vector3(-1.6, -1.2, 0.1))
+				_text(f, "DAB", Vector3(-1.6, -1.2, 0.24), 0.005, Color(1, 1, 1))
+			_:
+				built = false
+		if built:
+			root.add_child(f)
+			for c in f.find_children("*", "GeometryInstance3D", true, false):
+				(c as GeometryInstance3D).visibility_range_end = 220.0
+		else:
+			f.free()
+
+
+func _emit_mat(c: Color, e: float) -> StandardMaterial3D:
+	return VehicleModel.mat(c, 0.0, 0.6, e)
+
+
+func _box_mi(parent: Node3D, size: Vector3, pos: Vector3, m: Material) -> MeshInstance3D:
+	var mi := MeshInstance3D.new()
+	var bm := BoxMesh.new()
+	bm.size = size
+	mi.mesh = bm
+	mi.material_override = m
+	mi.position = pos
+	parent.add_child(mi)
+	return mi
+
+
+func _panel(f: Node3D, c: Color, size: Vector3, pos: Vector3) -> void:
+	_box_mi(f, size, pos, VehicleModel.mat(c, 0.1, 0.5))
+
+
+func _text(f: Node3D, t: String, pos: Vector3, px: float, c: Color) -> void:
+	var l := Label3D.new()
+	l.text = t
+	l.font_size = 64
+	l.pixel_size = px
+	l.outline_size = 0
+	l.modulate = c
+	l.position = pos
+	l.double_sided = false
+	l.visibility_range_end = 80.0
+	f.add_child(l)
+
+
+## Store banne a rayures (au-dessus de la vitrine)
+func _awning(f: Node3D, c1: Color, c2: Color, w: float) -> void:
+	var piv := Node3D.new()
+	piv.position = Vector3(0, -0.45, 0.05)
+	piv.rotation.x = 0.42
+	f.add_child(piv)
+	var n := 8
+	for i in n:
+		var m := VehicleModel.mat(c1 if i % 2 == 0 else c2, 0.0, 0.9)
+		_box_mi(piv, Vector3(w / n, 0.04, 1.3), Vector3(-w * 0.5 + (i + 0.5) * w / n, 0, 0.65), m)
+	# lambrequin (bande qui pend devant)
+	for i in n:
+		var m := VehicleModel.mat(c1 if i % 2 == 0 else c2, 0.0, 0.9)
+		var mi := _box_mi(piv, Vector3(w / n, 0.22, 0.03), Vector3(-w * 0.5 + (i + 0.5) * w / n, -0.1, 1.3), m)
+		mi.rotation.x = -0.42
+
+
+func _baguette(f: Node3D) -> void:
+	var m := VehicleModel.mat(Color(0.82, 0.58, 0.28), 0.0, 0.7)
+	var mi := MeshInstance3D.new()
+	var cap := CapsuleMesh.new()
+	cap.radius = 0.12
+	cap.height = 1.7
+	mi.mesh = cap
+	mi.material_override = m
+	mi.position = Vector3(0, 0.55, 0.18)
+	mi.rotation = Vector3(0, 0, PI / 2 - 0.2)
+	f.add_child(mi)
+	for k in 4:
+		_box_mi(mi, Vector3(0.03, 0.05, 0.2), Vector3(0, -0.5 + k * 0.33, 0.1), VehicleModel.mat(Color(0.95, 0.82, 0.55), 0.0, 0.8))
+
+
+## Croix de pharmacie lumineuse, perpendiculaire a la facade (visible des deux cotes de la rue)
+func _pharma_cross(f: Node3D, c := Color(0.1, 0.85, 0.3)) -> void:
+	var piv := Node3D.new()
+	piv.position = Vector3(1.9, 0.5, 0.75)
+	f.add_child(piv)
+	_box_mi(piv, Vector3(0.06, 0.06, 0.75), Vector3(0, 0.0, -0.4), VehicleModel.mat(Color(0.3, 0.3, 0.32), 0.8, 0.4))
+	var m := _emit_mat(c, 3.0)
+	_box_mi(piv, Vector3(0.1, 0.85, 0.3), Vector3(0, 0, 0), m)
+	_box_mi(piv, Vector3(0.1, 0.3, 0.85), Vector3(0, 0, 0), m)
+
+
+## "Carotte" rouge des bureaux de tabac
+func _tabac_carrot(f: Node3D) -> void:
+	var piv := Node3D.new()
+	piv.position = Vector3(1.8, 0.6, 0.7)
+	f.add_child(piv)
+	_box_mi(piv, Vector3(0.05, 0.05, 0.7), Vector3(0, 0.55, -0.35), VehicleModel.mat(Color(0.3, 0.3, 0.32), 0.8, 0.4))
+	var red := _emit_mat(Color(0.85, 0.08, 0.06), 1.2)
+	for sy in [1.0, -1.0]:
+		var mi := MeshInstance3D.new()
+		var cyl := CylinderMesh.new()
+		cyl.top_radius = 0.0 if sy > 0 else 0.32
+		cyl.bottom_radius = 0.32 if sy > 0 else 0.0
+		cyl.height = 0.55
+		cyl.radial_segments = 4
+		mi.mesh = cyl
+		mi.material_override = red
+		mi.position = Vector3(0, sy * 0.275, 0)
+		piv.add_child(mi)
+	var l := Label3D.new()
+	l.text = "TABAC"
+	l.font_size = 48
+	l.pixel_size = 0.0035
+	l.outline_size = 0
+	l.modulate = Color(1, 1, 1)
+	l.position = Vector3(0.3, 0, 0)
+	l.rotation.y = PI / 2
+	l.billboard = BaseMaterial3D.BILLBOARD_DISABLED
+	l.double_sided = true
+	piv.add_child(l)
+
+
+## Drapeau tricolore sur un mat incline
+func _flag(f: Node3D, pos: Vector3, mirror := false) -> void:
+	var piv := Node3D.new()
+	piv.position = pos
+	piv.rotation.x = 0.55
+	piv.rotation.z = -0.25 if mirror else 0.25
+	f.add_child(piv)
+	_box_mi(piv, Vector3(0.04, 0.04, 1.6), Vector3(0, 0, 0.8), VehicleModel.mat(Color(0.8, 0.8, 0.8), 0.8, 0.3))
+	var cols := [Color(0.0, 0.14, 0.58), Color(0.96, 0.96, 0.96), Color(0.86, 0.08, 0.15)]
+	for i in 3:
+		_box_mi(piv, Vector3(0.02, 0.7, 0.33), Vector3(0, -0.38, 0.5 + i * 0.33), VehicleModel.mat(cols[i], 0.0, 0.9))
+
+
+func _terrace(f: Node3D, n: int) -> void:
+	var table_m := VehicleModel.mat(Color(0.75, 0.75, 0.72), 0.6, 0.4)
+	var chair_m := VehicleModel.mat(Color(0.35, 0.22, 0.12), 0.0, 0.8)
+	var para_m := VehicleModel.mat(Color(0.92, 0.9, 0.82), 0.0, 0.9)
+	for i in n:
+		var x := (i - (n - 1) * 0.5) * 1.9
+		var t := Node3D.new()
+		t.position = Vector3(x, -2.8, 2.2)
+		f.add_child(t)
+		_box_mi(t, Vector3(0.06, 0.72, 0.06), Vector3(0, 0.36, 0), table_m)
+		_box_mi(t, Vector3(0.7, 0.04, 0.7), Vector3(0, 0.74, 0), table_m)
+		for sx in [-1.0, 1.0]:
+			_box_mi(t, Vector3(0.42, 0.05, 0.42), Vector3(sx * 0.65, 0.45, 0), chair_m)
+			_box_mi(t, Vector3(0.05, 0.45, 0.42), Vector3(sx * 0.86, 0.7, 0), chair_m)
+		_box_mi(t, Vector3(0.04, 2.3, 0.04), Vector3(0, 1.15, 0), table_m)
+		var mi := MeshInstance3D.new()
+		var cyl := CylinderMesh.new()
+		cyl.top_radius = 0.05
+		cyl.bottom_radius = 1.1
+		cyl.height = 0.4
+		cyl.radial_segments = 8
+		mi.mesh = cyl
+		mi.material_override = para_m
+		mi.position = Vector3(0, 2.35, 0)
+		t.add_child(mi)
+
+
+## Enseigne de coiffeur (cylindre a spirale bleu-blanc-rouge)
+func _barber_pole(f: Node3D) -> void:
+	var piv := Node3D.new()
+	piv.position = Vector3(1.7, -0.6, 0.25)
+	f.add_child(piv)
+	var cols := [Color(0.85, 0.08, 0.1), Color(0.96, 0.96, 0.96), Color(0.1, 0.2, 0.7)]
+	for i in 9:
+		var mi := MeshInstance3D.new()
+		var cyl := CylinderMesh.new()
+		cyl.top_radius = 0.1
+		cyl.bottom_radius = 0.1
+		cyl.height = 0.1
+		cyl.radial_segments = 10
+		mi.mesh = cyl
+		mi.material_override = _emit_mat(cols[i % 3], 0.6)
+		mi.position = Vector3(0, i * 0.1, 0)
+		piv.add_child(mi)

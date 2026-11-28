@@ -31,6 +31,7 @@ from mapgen.glb import MeshBuilder, write_glb                  # noqa: E402
 from mapgen.roads import build_roads, build_lines, road_material  # noqa: E402
 from mapgen.buildings import build_buildings                   # noqa: E402
 from mapgen import bdtopo                                       # noqa: E402
+from mapgen import roadgraph                                    # noqa: E402
 from mapgen.meshutil import triangulate                        # noqa: E402
 from mapgen import landcover                                   # noqa: E402
 from mapgen.network import Network, SIDEWALK_W, CURB_H         # noqa: E402
@@ -189,12 +190,21 @@ def main():
     N = terrain.normals()
     n = int(C / S)
     uv_rect = (gx0, gz0, gx1 - gx0, gz1 - gz0)
-    for j in range(0, nz - 1, n):
-        for i in range(0, nx - 1, n):
-            sl = (slice(j, j + n + 1), slice(i, i + n + 1))
-            x, z = gx0 + i * S, gz0 + j * S
-            mb = grid_mesh(terrain.H[sl], N[sl], x, z, S, uv_rect)
-            chunks.setdefault(chunk_of(x + 1, z + 1), {})["terrain"] = {"terrain": mb}
+    # blocs de terrain alignes sur la grille des tuiles du jeu (sinon un bout de terrain d'une
+    # tuile se retrouve dans la voisine, et il manque quand seule l'une des deux est chargee)
+    kx0, kz0 = chunk_of(gx0, gz0)
+    kx1, kz1 = chunk_of(gx1, gz1)
+    for kz in range(kz0, kz1 + 1):
+        for kx in range(kx0, kx1 + 1):
+            i0 = int(np.clip(np.floor((kx * C - gx0) / S), 0, nx - 1))
+            i1 = int(np.clip(np.ceil(((kx + 1) * C - gx0) / S), 0, nx - 1))
+            j0 = int(np.clip(np.floor((kz * C - gz0) / S), 0, nz - 1))
+            j1 = int(np.clip(np.ceil(((kz + 1) * C - gz0) / S), 0, nz - 1))
+            if i1 - i0 < 1 or j1 - j0 < 1:
+                continue
+            sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
+            mb = grid_mesh(terrain.H[sl], N[sl], gx0 + i0 * S, gz0 + j0 * S, S, uv_rect)
+            chunks.setdefault((kx, kz), {})["terrain"] = {"terrain": mb}
     build_roads(net, data["roads"], terrain, add_to_chunk)
     build_lines(data["railways"], terrain, add_to_chunk, "rail", 3.2, 0.12)
     slab(add_to_chunk, sidewalks, terrain, 0.09 + CURB_H, "sidewalk", "sidewalks", (1, 1, 1, 0), chunk=C, seg=3.0)
@@ -270,6 +280,12 @@ def main():
     spawn, cars = pick_spawns(towns[0], data, terrain, frame)
     streets = street_index(data)
     json.dump(streets, open(os.path.join(out, "streets.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    graph = roadgraph.build(net, terrain, data["roads"])
+    roadgraph.write(os.path.join(out, "roads.json"), graph)
+    hm = roadgraph.homes(data["buildings"], terrain, net, rect)
+    roadgraph.write(os.path.join(out, "homes.json"), {"homes": hm})
+    log(f"  graphe routier : {len(graph['nodes'])} noeuds, {len(graph['edges'])} troncons "
+        f"({sum(e['oneway'] for e in graph['edges'])} sens uniques) ; {len(hm)} logements")
     meta = {
         "version": 3,
         "generated": time.strftime("%Y-%m-%d %H:%M"),

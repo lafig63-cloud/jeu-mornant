@@ -107,22 +107,28 @@ class Water:
             xs = g.x0 + np.arange(i0, i1 + 1) * g.s
             zs = g.z0 + np.arange(j0, j1 + 1) * g.s
             X, Z = np.meshgrid(xs, zs)
-            inside = contains_xy(poly.buffer(g.s * 0.6), X, Z)
+            # On ne creuse que les points de la grille situes DANS le plan d'eau (pas autour) :
+            # creuser autour laissait des fosses sans eau au bord des petits etangs.
+            # Les petits plans d'eau ne sont presque pas creuses (la grille de 5 m est trop grossiere).
+            inside = contains_xy(poly, X, Z)
             if not inside.any():
                 continue
+            depth = 1.3 if poly.area > 2500 else 0.25
             sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
             if sloped:
                 lv = np.full(X.shape, np.inf)
                 lv[inside] = self.level_near(X[inside], Z[inside])
             else:
                 lv = np.full(X.shape, w["level"])
-            H[sl] = np.where(inside, np.minimum(H[sl], lv - 1.3), H[sl])
+            H[sl] = np.where(inside, np.minimum(H[sl], lv - depth), H[sl])
 
         for w in self.pools:
             poly = w["xz"]
             ring = np.asarray(poly.exterior.coords)
             ground = float(np.median(self.t.sample(ring[:, 0], ring[:, 1])))
-            w["level"] = ground - 0.15
+            # piscine a fleur de sol : le terrain est aplani autour et l'eau posee juste au-dessus.
+            # (Creuser un bassin dans une grille de 5 m faisait des cratères autour des piscines.)
+            w["level"] = ground + 0.04
             w["ground"] = ground
             i0, i1, j0, j1 = self.t._cells_in(*poly.buffer(2.0 + g.s).bounds)
             if i1 < i0 or j1 < j0:
@@ -133,8 +139,6 @@ class Water:
             sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
             terrace = contains_xy(poly.buffer(2.0 + g.s * 0.5), X, Z)
             H[sl] = np.where(terrace, ground, H[sl])
-            inside = contains_xy(poly.buffer(-0.2), X, Z)
-            H[sl] = np.where(inside, ground - 1.6, H[sl])
 
     def _is_river(self, poly):
         if poly.area < 1500 or len(self.profile_pts) == 0:

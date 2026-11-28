@@ -138,7 +138,11 @@ out geom;"""
                 data["roads"].append({"geom": line, "kind": kind, "name": t.get("name"),
                                       "bridge": t.get("bridge") not in (None, "no"),
                                       "tunnel": t.get("tunnel") not in (None, "no", "building_passage"),
-                                      "width": parse_float(t.get("width"))})
+                                      "width": parse_float(t.get("width")),
+                                      "oneway": {"yes": 1, "1": 1, "true": 1, "-1": -1}.get(t.get("oneway"),
+                                                 1 if t.get("junction") == "roundabout" else 0),
+                                      "maxspeed": parse_float((t.get("maxspeed") or "").replace("FR:urban", "50")
+                                                              .replace("FR:rural", "80").replace("FR:zone30", "30"))})
             continue
         if t.get("railway") == "rail" and typ == "way":
             line = _way_line(el)

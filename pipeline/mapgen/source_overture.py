@@ -99,6 +99,23 @@ def _polys(g):
     return []
 
 
+def _oneway_speed(r):
+    """Sens unique (+1 dans le sens du trace, -1 en sens inverse, 0 double sens) et vitesse maxi (km/h)."""
+    oneway = 0
+    for a in (r.get("access_restrictions") or []):
+        w = a.get("when") or {}
+        if a.get("access_type") == "denied" and w.get("heading") and not w.get("mode") \
+                and not w.get("using") and not w.get("vehicle") and not w.get("during"):
+            oneway = 1 if w["heading"] == "backward" else -1
+    speed = None
+    for sl in (r.get("speed_limits") or []):
+        m = sl.get("max_speed")
+        if m and m.get("value") and not sl.get("when"):
+            v = float(m["value"]) * (1.609 if m.get("unit") == "mph" else 1.0)
+            speed = v if speed is None else min(speed, v)
+    return oneway, speed
+
+
 def fetch(bbox, cache_dir, release=None):
     release = release or latest_release()
     print(f"  Overture release {release}")
@@ -117,9 +134,11 @@ def fetch(bbox, cache_dir, release=None):
         if kind is None:
             continue
         name = (r.get("names") or {}).get("primary")
+        oneway, maxspeed = _oneway_speed(r)
         for piece, is_br, is_tu in _split_by_flags(g, r.get("road_flags")):
             data["roads"].append({"geom": piece, "kind": kind, "name": name,
-                                  "bridge": is_br, "tunnel": is_tu, "width": None})
+                                  "bridge": is_br, "tunnel": is_tu, "width": None,
+                                  "oneway": oneway, "maxspeed": maxspeed})
 
     for r in _query("buildings", "building", bbox, cache_dir, release):
         if r.get("is_underground"):

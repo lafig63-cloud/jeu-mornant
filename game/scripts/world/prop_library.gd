@@ -11,6 +11,8 @@ const RANGE := [1100.0, 1100.0, 600.0, 700.0, 220.0, 180.0, 300.0, 280.0]
 const COLLISION := [[0.3, 3.0], [0.28, 3.0], [0.12, 6.0], [0.16, 8.0], [0.06, 2.2], [], [], []]
 
 static var _meshes: Array[Mesh] = []
+## lanterne des lampadaires (allumee la nuit par le jeu)
+static var lamp_light: StandardMaterial3D
 
 
 static func meshes() -> Array[Mesh]:
@@ -86,6 +88,7 @@ static func _build() -> void:
 	light.emission_enabled = true
 	light.emission = Color(1.0, 0.9, 0.7)
 	light.emission_energy_multiplier = 0.4
+	lamp_light = light
 	var red := _mat(Color(0.75, 0.06, 0.06), 0.5)
 	var white := _mat(Color(0.95, 0.95, 0.95), 0.5)
 	var bench_wood := _mat(Color(0.45, 0.30, 0.18), 0.9)
@@ -142,3 +145,9 @@ static func _build() -> void:
 		[_cyl(0.03, 0.04, 1.3), _t(Vector3(0, 0.65, 0)), wood],
 		[_sphere(0.5, 0.9, 6, 3), _t(Vector3(0, 1.0, 0), Vector3.ZERO, Vector3(1.4, 1.0, 0.6)), vine_green],
 	]))
+
+
+## Allume les lampadaires (0 = jour, 1 = nuit)
+static func set_night(f: float) -> void:
+	if lamp_light:
+		lamp_light.emission_energy_multiplier = lerpf(0.4, 9.0, f)

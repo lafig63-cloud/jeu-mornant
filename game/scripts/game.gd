@@ -17,6 +17,20 @@ var hud: Node
 var pois: Array = []
 var pois_by_id := {}
 var npcs := {}          # id -> NPC
+var money := 50.0       # porte-monnaie du joueur (euros)
+var items := {}         # objets du joueur : nom -> quantite
+var waypoint := Vector3.INF   # destination indiquee par un habitant ("demander le chemin")
+
+signal item_added(item: String)
+
+
+func add_item(item: String, n := 1) -> void:
+	items[item] = int(items.get(item, 0)) + n
+	item_added.emit(item)
+
+
+func has_item(item: String) -> bool:
+	return int(items.get(item, 0)) > 0
 
 
 func load_pois(path: String) -> void:

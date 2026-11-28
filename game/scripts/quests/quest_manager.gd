@@ -8,6 +8,11 @@ extends Node
 ##   interact  {"target": "category:boulangerie"}        aller a un lieu ET appuyer sur E
 ##   drive     {}                                        monter dans une voiture
 ##   zone      {"zone": "id"}                            entrer dans une zone (Game.player_entered_zone)
+##   talk      {"npc": "role:boulanger"}                 parler a n'importe quel habitant de ce metier
+##   social    {"action": "complimenter", "role": "boulanger", "min_affinite": 20}
+##             action : saluer, discuter, complimenter, provoquer, offrir, service, suivre, voler, heurter
+##   buy       {"item": "baguette"}                      obtenir un objet (acheter au boulanger...)
+##   time      {"hour": 20}                              attendre une heure de la journee (jeu)
 
 signal quest_started(quest_id: String)
 signal step_changed(quest_id: String, step: int)
@@ -29,6 +34,8 @@ func _ready() -> void:
 	Game.poi_interacted.connect(_on_poi)
 	Game.dialogue_finished.connect(_on_dialogue_finished)
 	Game.player_entered_zone.connect(_on_zone)
+	Life.resident_interacted.connect(_on_resident)
+	Game.item_added.connect(_on_item)
 
 
 func _load_definitions() -> void:
@@ -101,6 +108,12 @@ func target_position() -> Vector3:
 		return _target["position"]
 	if s.get("type") == "talk" and Game.npcs.has(s.get("npc", "")):
 		return Game.npcs[s["npc"]].global_position
+	var role := _role(s)
+	if role != "" and Game.player and Life.ready_ok:
+		var rid := Life.nearest_with_job(role, Game.player.global_position)
+		if rid >= 0:
+			var r: Dictionary = Life.residents[rid]
+			return r["work_pos"] if r["work_pos"] != Vector3.INF else Life.state_at(r)["pos"]
 	if s.has("pos"):
 		var p: Array = s["pos"]
 		return Vector3(p[0], Game.player.global_position.y if Game.player else 0.0, p[1])
@@ -154,6 +167,12 @@ func _process(delta: float) -> void:
 		"drive":
 			if Game.world and Game.world.get_parent().get("current_car") != null:
 				advance()
+		"buy":
+			if Game.has_item(s.get("item", "")):
+				advance()
+		"time":
+			if absf(Life.hour() - float(s.get("hour", 12))) < 0.25:
+				advance()
 
 
 func _on_poi(poi: Dictionary) -> void:
@@ -165,6 +184,34 @@ func _on_poi(poi: Dictionary) -> void:
 func _on_dialogue_finished(npc_id: String) -> void:
 	var s := current_step()
 	if s.get("type") == "talk" and s.get("npc") == npc_id:
+		advance()
+
+
+## "role:boulanger" -> "boulanger" (etapes talk et social)
+func _role(s: Dictionary) -> String:
+	var r: String = s.get("role", "")
+	var n: String = s.get("npc", "")
+	if r == "" and n.begins_with("role:"):
+		r = n.substr(5)
+	return r
+
+
+func _on_resident(rid: int, action: String, info: Dictionary) -> void:
+	var s := current_step()
+	var t: String = s.get("type", "")
+	var role := _role(s)
+	if role != "" and info.get("job", "") != role:
+		return
+	if t == "talk" and role != "" and action in ["saluer", "discuter"]:
+		advance()
+	elif t == "social" and s.get("action", action) == action:
+		if Life.affinity(rid) >= float(s.get("min_affinite", -1000.0)):
+			advance()
+
+
+func _on_item(item: String) -> void:
+	var s := current_step()
+	if s.get("type") == "buy" and s.get("item") == item:
 		advance()
 
 
