@@ -205,10 +205,17 @@ def main():
             sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
             mb = grid_mesh(terrain.H[sl], N[sl], gx0 + i0 * S, gz0 + j0 * S, S, uv_rect)
             chunks.setdefault((kx, kz), {})["terrain"] = {"terrain": mb}
+    import mapgen.roads as _roads_mod
+    _roads_mod.UV_RECT = uv_rect
     build_roads(net, data["roads"], terrain, add_to_chunk)
     build_lines(data["railways"], terrain, add_to_chunk, "rail", 3.2, 0.12)
     slab(add_to_chunk, sidewalks, terrain, 0.09 + CURB_H, "sidewalk", "sidewalks", (1, 1, 1, 0), chunk=C, seg=3.0)
+    blds_union = parcels.all_blds
     for lu in data["landuse"]:
+        if lu["kind"] == "plaza":
+            # places et parvis : dallage pose sur le terrain (on peut y marcher et y rouler)
+            area = lu["xz"].difference(net.carriage).difference(blds_union)
+            slab(add_to_chunk, area, terrain, 0.1, "sidewalk", "sidewalks", (1, 1, 1, 0), chunk=C, seg=3.0, bottom=-0.15)
         if lu["kind"] == "parking":
             slab(add_to_chunk, lu["xz"].difference(net.carriage), terrain, 0.07, "parking", "roads", (1, 1, 1, 0), chunk=C, bottom=-0.1)
     water.build(add_to_chunk, C)

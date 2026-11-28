@@ -17,6 +17,11 @@ var dest := Vector3.INF
 var dest_inside := false
 var act_idx := -1
 var act_kind := ""
+var act_poi := -1
+var act_work := false
+var stand_after := 0.0
+var hp := 100.0              # points de vie (coups, accidents)
+var _hit_t := 0.0       # en arrivant (sans rentrer) : reste sur place ce temps-la
 var wander_center := Vector3.INF
 var wander_radius := 0.0
 var talk_partner: Pedestrian
@@ -109,7 +114,7 @@ func stand(t := 0.0) -> void:
 
 
 func busy() -> bool:
-	return state in ["talk", "fallen", "player_talk", "angry", "flee", "angry_run", "follow"]
+	return state in ["talk", "fallen", "player_talk", "angry", "flee", "angry_run", "follow", "fight", "chase", "dead"]
 
 
 func _physics_process(delta: float) -> void:
@@ -129,7 +134,8 @@ func _physics_process(delta: float) -> void:
 					state = "gone"
 					arrived_inside.emit(self)
 				else:
-					stand()
+					stand(stand_after if stand_after > 0.0 else _rng.randf_range(20.0, 45.0))
+					stand_after = 0.0
 		"wander":
 			if path.is_empty() or path_i >= path.size():
 				_timer -= delta
@@ -167,6 +173,36 @@ func _physics_process(delta: float) -> void:
 			if Life.time_min > follow_until:
 				say(Life.line("suivre_fin"))
 				stand(1.0)
+		"fight", "chase":
+			# bagarre (il riposte) ou gendarme qui poursuit le joueur
+			_timer -= delta
+			_hit_t -= delta
+			var tgt: Vector3 = Game.player.global_position if Game.player else global_position
+			var main := _main()
+			if main and main.get("current_car"):
+				tgt = main.current_car.global_position
+			var to := tgt - global_position
+			to.y = 0.0
+			if to.length() > 1.1:
+				move = to.normalized()
+				spd = speed * (2.9 if state == "chase" else 2.3)
+			else:
+				face(tgt)
+				if state == "fight" and _hit_t <= 0.0 and Game.player is Player and (Game.player as Player).active:
+					_hit_t = 1.1
+					model.gesture = "dispute"
+					_push_player()
+					var sv: Node = main.get("survival") if main else null
+					if sv:
+						sv.damage(7.0 + float(res["traits"]["colere"]) * 6.0, "coups")
+			if to.length() > 70.0 or _timer <= 0.0 or (state == "fight" and hp < 30.0):
+				if state == "fight" and hp < 30.0:
+					say("Ca va, ca va, j'arrete !", Color(1, 0.8, 0.5), 2.5)
+					flee(6.0)
+				else:
+					stand(2.0)
+		"dead":
+			pass
 		"fallen":
 			_timer -= delta
 			if _timer <= 0.0:
@@ -224,8 +260,18 @@ func face(p: Vector3) -> void:
 
 
 ## Renverse par un vehicule
-func knock(from: Vector3) -> void:
-	if state == "fallen":
+func knock(from: Vector3, speed := 8.0) -> void:
+	if state == "fallen" or state == "dead":
+		return
+	hp -= speed * speed * 0.16      # 30 km/h : blesse ; au-dela de ~45 km/h : mortel
+	if hp <= 0.0:
+		var main := _main()
+		var sv: Node = main.get("survival") if main else null
+		if sv:
+			sv.kill_ped(self, "voiture")
+		else:
+			die()
+		global_position += (global_position - from).normalized() * 2.5 * Vector3(1, 0, 1)
 		return
 	state = "fallen"
 	_timer = 4.5
@@ -246,6 +292,35 @@ func dodge(car_pos: Vector3, car_fwd: Vector3) -> void:
 	model.gesture = "peur"
 	cooldown = 3.0
 	stand(1.5)
+
+
+func _main() -> Node:
+	var m := get_parent()
+	return m.get_parent() if m else null
+
+
+func fight() -> void:
+	state = "fight"
+	_timer = 25.0
+	_hit_t = 0.6
+	model.gesture = "dispute"
+
+
+func chase() -> void:
+	if state == "dead":
+		return
+	state = "chase"
+	_timer = 60.0
+	model.gesture = ""
+
+
+func die() -> void:
+	state = "dead"
+	hp = 0.0
+	model.fallen = true
+	model.gesture = ""
+	path = PackedVector3Array()
+	collision_layer = 0
 
 
 func flee(t := 5.0) -> void:

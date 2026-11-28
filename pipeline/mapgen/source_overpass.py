@@ -105,7 +105,9 @@ def fetch(bbox, cache_dir):
   way["landuse"]({b}); relation["landuse"]({b});
   way["natural"]({b}); relation["natural"]({b});
   way["leisure"]({b}); relation["leisure"]({b});
-  way["amenity"~"parking|school|grave_yard"]({b});
+  way["amenity"~"parking|school|grave_yard|marketplace"]({b});
+  way["place"="square"]({b}); relation["place"="square"]({b});
+  relation["highway"="pedestrian"]({b});
   way["waterway"]({b});
   way["railway"="rail"]({b});
   node["natural"="tree"]({b});
@@ -134,6 +136,11 @@ out geom;"""
         if "highway" in t and typ == "way":
             kind = normalize_road_kind(t["highway"])
             line = _way_line(el)
+            if t.get("area") == "yes" and t["highway"] in ("pedestrian", "footway", "service"):
+                # place pietonne, parvis : une zone paveee
+                for p in _polys(_way_poly(el)):
+                    data["landuse"].append({"geom": p, "kind": "plaza"})
+                continue
             if kind and line is not None and t.get("area") != "yes":
                 data["roads"].append({"geom": line, "kind": kind, "name": t.get("name"),
                                       "bridge": t.get("bridge") not in (None, "no"),
@@ -174,7 +181,11 @@ out geom;"""
                 data["water"].append({"geom": p, "kind": kind})
             continue
         kind = None
+        if t.get("place") == "square" or t.get("amenity") == "marketplace" or t.get("highway") == "pedestrian":
+            kind = "plaza"
         for key in ("landuse", "natural", "leisure"):
+            if kind:
+                break
             if key in t:
                 kind = normalize_landuse(t[key])
                 if kind:

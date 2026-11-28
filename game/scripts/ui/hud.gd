@@ -4,6 +4,14 @@ extends CanvasLayer
 ## objectif de quete, messages et boite de dialogue des PNJ.
 
 var minimap: MinimapView
+var legend_label: Label
+var stat_bars: StatBars
+var wanted_label: Label
+var death_panel: Control
+var death_title: Label
+var death_text: Label
+var damage_rect: ColorRect
+var _damage_a := 0.0
 var bigmap: MinimapView
 var street_label: Label
 var town_label: Label
@@ -28,6 +36,7 @@ Souris : tourner la camera   Molette : zoom
 Maj : courir      Espace : sauter / frein a main
 E ou F : parler a un habitant, entrer dans un lieu, monter / descendre, voler un vehicule
 1 a 7 : choix pendant une discussion (saluer, discuter, complimenter, provoquer...)
+Clic gauche ou C : coup de poing      G : manger (pain, repas...)
 R : remettre le vehicule sur ses roues
 Tab : grande carte      F1 : afficher/masquer l'aide
 F2 : qualite graphique (Sans echec / Basse / Moyenne / Haute)
@@ -54,6 +63,68 @@ func _ready() -> void:
 	minimap.offset_left = 20
 	minimap.offset_right = 260
 	root.add_child(minimap)
+	# barres de vie / endurance / faim, juste au-dessus de la mini-carte
+	stat_bars = StatBars.new()
+	stat_bars.anchor_top = 1.0
+	stat_bars.anchor_bottom = 1.0
+	stat_bars.offset_left = 20
+	stat_bars.offset_right = 260
+	stat_bars.offset_top = -318
+	stat_bars.offset_bottom = -264
+	root.add_child(stat_bars)
+	# voile rouge quand on prend un coup
+	damage_rect = ColorRect.new()
+	damage_rect.set_anchors_preset(Control.PRESET_FULL_RECT)
+	damage_rect.color = Color(0.8, 0.0, 0.0, 0.0)
+	damage_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	root.add_child(damage_rect)
+	# ecran de mort / arrestation
+	death_panel = Control.new()
+	death_panel.set_anchors_preset(Control.PRESET_FULL_RECT)
+	death_panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	death_panel.visible = false
+	var veil := ColorRect.new()
+	veil.set_anchors_preset(Control.PRESET_FULL_RECT)
+	veil.color = Color(0, 0, 0, 0.55)
+	veil.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	death_panel.add_child(veil)
+	death_title = Label.new()
+	death_title.set_anchors_preset(Control.PRESET_CENTER)
+	death_title.offset_left = -400
+	death_title.offset_right = 400
+	death_title.offset_top = -90
+	death_title.offset_bottom = 0
+	death_title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	death_title.add_theme_font_size_override("font_size", 72)
+	death_title.add_theme_color_override("font_color", Color(0.9, 0.15, 0.1))
+	death_title.add_theme_color_override("font_outline_color", Color(0, 0, 0))
+	death_title.add_theme_constant_override("outline_size", 12)
+	death_panel.add_child(death_title)
+	death_text = Label.new()
+	death_text.set_anchors_preset(Control.PRESET_CENTER)
+	death_text.offset_left = -400
+	death_text.offset_right = 400
+	death_text.offset_top = 10
+	death_text.offset_bottom = 90
+	death_text.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	death_text.add_theme_font_size_override("font_size", 24)
+	death_panel.add_child(death_text)
+	root.add_child(death_panel)
+	# legende de la mini-carte : lettre -> nom du lieu, a droite de la carte
+	legend_label = Label.new()
+	legend_label.anchor_top = 1.0
+	legend_label.anchor_bottom = 1.0
+	legend_label.offset_left = 270
+	legend_label.offset_right = 640
+	legend_label.offset_top = -260
+	legend_label.offset_bottom = -20
+	legend_label.vertical_alignment = VERTICAL_ALIGNMENT_BOTTOM
+	legend_label.add_theme_font_size_override("font_size", 15)
+	legend_label.add_theme_color_override("font_color", Color(0.93, 0.93, 0.93))
+	legend_label.add_theme_color_override("font_outline_color", Color(0, 0, 0))
+	legend_label.add_theme_constant_override("outline_size", 5)
+	legend_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	root.add_child(legend_label)
 
 	bigmap = MinimapView.new()
 	bigmap.full_map = true
@@ -93,7 +164,7 @@ func _ready() -> void:
 	help_panel.anchor_right = 1.0
 	help_panel.offset_left = -430
 	help_panel.offset_right = -20
-	help_panel.offset_top = 84
+	help_panel.offset_top = 116
 
 	pause_panel = _panel(root, "")
 	pause_panel.set_anchors_preset(Control.PRESET_CENTER)
@@ -125,6 +196,14 @@ func _ready() -> void:
 	money_label.offset_top = 50
 	money_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
 	money_label.add_theme_color_override("font_color", Color(0.7, 1.0, 0.7))
+	wanted_label = _label(root, 30, Vector2.ZERO)
+	wanted_label.anchor_left = 1.0
+	wanted_label.anchor_right = 1.0
+	wanted_label.offset_left = -330
+	wanted_label.offset_right = -24
+	wanted_label.offset_top = 76
+	wanted_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	wanted_label.add_theme_color_override("font_color", Color(1.0, 0.85, 0.2))
 
 	toast_label = _label(root, 24, Vector2.ZERO)
 	toast_label.anchor_left = 0.5
@@ -223,8 +302,12 @@ func setup(map_tex: Texture2D, landcover_rect: Array, attribution: Array) -> voi
 func update_state(pos: Vector3, heading: float, town: String, street: String, speed_kmh: float, in_car: bool) -> void:
 	minimap.player_pos = pos
 	minimap.heading = heading
-	minimap.zoom_m = lerpf(minimap.zoom_m, 350.0 + clampf(speed_kmh * 4.0, 0.0, 450.0), 0.05)
+	minimap.zoom_m = lerpf(minimap.zoom_m, 230.0 + clampf(speed_kmh * 4.0, 0.0, 450.0), 0.05)
 	minimap.queue_redraw()
+	var lines: Array[String] = []
+	for it in minimap.legend:
+		lines.append("%s  %s  (%s)" % [it[0], it[1], it[2]])
+	legend_label.text = "\n".join(lines)
 	if bigmap.visible:
 		bigmap.player_pos = pos
 		bigmap.heading = heading
@@ -274,6 +357,9 @@ func _process(delta: float) -> void:
 	if _toast_time > 0.0:
 		_toast_time -= delta
 		toast_label.modulate.a = clampf(_toast_time, 0.0, 1.0)
+	if _damage_a > 0.0:
+		_damage_a = maxf(_damage_a - delta * 0.9, 0.0)
+		damage_rect.color.a = _damage_a
 
 
 func toggle_help() -> void:
@@ -283,7 +369,28 @@ func toggle_help() -> void:
 func toggle_map() -> void:
 	bigmap.visible = not bigmap.visible
 	minimap.visible = not bigmap.visible
+	legend_label.visible = not bigmap.visible
+	stat_bars.visible = not bigmap.visible
 
 
 func set_paused(on: bool) -> void:
 	pause_panel.visible = on
+
+
+# ------------------------------------------------------------------ survie
+func flash_damage() -> void:
+	_damage_a = 0.45
+
+
+func show_death(title: String, text: String) -> void:
+	death_title.text = title
+	death_text.text = text
+	death_panel.visible = true
+
+
+func hide_death() -> void:
+	death_panel.visible = false
+
+
+func set_wanted(n: int) -> void:
+	wanted_label.text = "★".repeat(n) + "☆".repeat(3 - n) if n > 0 else ""

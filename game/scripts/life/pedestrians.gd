@@ -9,6 +9,8 @@ const DESPAWN_R := 165.0
 const MAX_BY_LEVEL := [10, 22, 34, 50]
 const WANDER := {"promenade": 140.0, "ronde": 220.0, "jogging": 300.0, "loisir": 6.0, "soiree": 5.0, "messe": 6.0}
 
+const POI_CAP := 3            # clients visibles au maximum devant un meme lieu
+
 var graph: RoadGraph
 var peds := {}               # rid -> Pedestrian
 var _hidden := {}            # rid -> idx d'activite (deja rentre chez lui : ne pas reafficher)
@@ -80,7 +82,24 @@ func _scan(focus: Vector3, n: int) -> void:
 		var pos: Vector3 = st["pos"]
 		if Vector2(pos.x - focus.x, pos.z - focus.z).length() > SPAWN_R:
 			continue
+		# pas d'attroupement : au-dela de quelques personnes devant un meme lieu, les autres
+		# sont a l'interieur (dans le bar, l'eglise, la boutique...)
+		var poi: int = st["act"]["poi"]
+		if not st["moving"] and poi >= 0 and _count_at(poi, st["act"]["work"]) >= (1 if st["act"]["work"] else POI_CAP):
+			_hidden[rid] = st["idx"]
+			continue
 		_spawn(rid, st)
+
+
+func _count_at(poi: int, work: bool) -> int:
+	var n := 0
+	for rid in peds:
+		var p: Pedestrian = peds[rid]
+		if not is_instance_valid(p) or p.act_idx < 0:
+			continue
+		if p.act_poi == poi and p.act_work == work and p.state != "walk":
+			n += 1
+	return n
 
 
 func _spawn(rid: int, st: Dictionary) -> void:
@@ -90,19 +109,43 @@ func _spawn(rid: int, st: Dictionary) -> void:
 	p.name = "Habitant_%d" % rid
 	add_child(p)
 	var pos: Vector3 = st["pos"]
-	var gh: float = get_parent().world.ground_height(pos.x, pos.z)
-	if not is_nan(gh):
-		pos.y = gh
+	# en chemin, la position calculee est sur la ligne droite entre deux lieux : elle peut tomber
+	# dans une maison. On le pose sur le trottoir le plus proche (jamais sur un toit).
+	if graph and (st["moving"] or _inside_building(pos)):
+		pos = graph.snap_sidewalk(pos)
+	pos.y = _ground_at(pos)
 	p.global_position = pos
 	p.arrived_inside.connect(_on_inside)
 	peds[rid] = p
 	_apply(p, st)
 
 
+## Sol sous p : rayon lance depuis juste au-dessus du sol attendu (pas depuis le ciel, qui
+## renverrait le toit d'une maison)
+func _ground_at(pos: Vector3) -> float:
+	var space := get_world_3d().direct_space_state
+	var q := PhysicsRayQueryParameters3D.create(pos + Vector3.UP * 2.0, pos + Vector3.DOWN * 30.0, 1)
+	var hit := space.intersect_ray(q)
+	if not hit.is_empty():
+		return hit["position"].y
+	var gh: float = get_parent().world.ground_height(pos.x, pos.z)
+	return pos.y if is_nan(gh) else gh
+
+
+## Vrai si un toit (ou un mur) se trouve nettement au-dessus de ce point
+func _inside_building(pos: Vector3) -> bool:
+	var space := get_world_3d().direct_space_state
+	var q := PhysicsRayQueryParameters3D.create(pos + Vector3.UP * 40.0, pos + Vector3.DOWN * 5.0, 1)
+	var hit := space.intersect_ray(q)
+	return not hit.is_empty() and hit["position"].y > pos.y + 2.0
+
+
 func _apply(p: Pedestrian, st: Dictionary) -> void:
 	var act: Dictionary = st["act"]
 	p.act_idx = st["idx"]
 	p.act_kind = act["k"]
+	p.act_poi = act["poi"]
+	p.act_work = act["work"]
 	var dest: Vector3 = st["dest"]
 	if st["car"]:
 		# trajet en voiture : il va vers la route la plus proche et "monte en voiture"
@@ -126,7 +169,7 @@ func _settle(p: Pedestrian, act: Dictionary) -> void:
 	elif not act["out"]:
 		_on_inside(p)
 	else:
-		p.stand()
+		p.stand(_rng.randf_range(20.0, 50.0))
 		var poi: int = act["poi"]
 		if poi >= 0 and poi < Game.pois.size():
 			var door: Vector3 = Game.pois[poi]["position"]
@@ -168,6 +211,36 @@ func _update_all(focus: Vector3) -> void:
 			_apply(p, st)
 		elif p.state == "idle" and p._timer <= 0.0 and WANDER.has(p.act_kind) and p.act_kind in ["promenade", "ronde", "jogging"]:
 			_settle(p, st["act"])
+		elif p.state == "idle" and p._timer <= 0.0 and st["act"]["out"]:
+			_idle_cycle(p, st["act"])
+
+
+## Personne n'attend sans but : apres un moment sur place, l'habitant bouge un peu, va voir
+## la vitrine d'a cote, ou entre dans le lieu (et ressortira a sa prochaine activite)
+func _idle_cycle(p: Pedestrian, act: Dictionary) -> void:
+	var poi: int = act["poi"]
+	var door: Vector3 = Game.pois[poi]["position"] if poi >= 0 and poi < Game.pois.size() else p.global_position
+	var r := _rng.randf()
+	if act["work"]:
+		# le commercant rentre servir ses clients, ou fait quelques pas devant sa boutique
+		if r < 0.35:
+			p.go_to(door, true)
+		else:
+			p.go_to(_near_spot(door, 3.0), false)
+			p.stand_after = _rng.randf_range(15.0, 35.0)
+	elif r < 0.45:
+		p.go_to(door, true)
+	elif r < 0.8:
+		p.go_to(_near_spot(door, 7.0), false)
+		p.stand_after = _rng.randf_range(10.0, 30.0)
+	else:
+		p.wander(door, 25.0)
+
+
+func _near_spot(c: Vector3, radius: float) -> Vector3:
+	var a := _rng.randf() * TAU
+	var q := c + Vector3(cos(a), 0, sin(a)) * radius * (0.4 + 0.6 * _rng.randf())
+	return graph.snap_sidewalk(q, 12.0) if graph and _inside_building(q) else q
 
 
 # ------------------------------------------------------------------ rencontres entre habitants
@@ -245,14 +318,14 @@ func _vehicle_reactions() -> void:
 	var inv := car.global_transform.affine_inverse()
 	for rid in peds:
 		var p: Pedestrian = peds[rid]
-		if not is_instance_valid(p) or p.state == "fallen":
+		if not is_instance_valid(p) or p.state == "fallen" or p.state == "dead":
 			continue
 		var rel := p.global_position - car.global_position
 		if rel.length() > 25.0:
 			continue
 		var lp := inv * p.global_position
 		if absf(lp.x) < half_w and absf(lp.z) < half_l and absf(lp.y) < 2.0:
-			p.knock(car.global_position)
+			p.knock(car.global_position, spd)
 			Life.change_affinity(rid, -35.0)
 			Life.resident_interacted.emit(rid, "heurter", {})
 			continue
@@ -268,7 +341,7 @@ func nearest(pos: Vector3, radius: float) -> Pedestrian:
 	var best_d := radius
 	for rid in peds:
 		var p: Pedestrian = peds[rid]
-		if not is_instance_valid(p) or p.state == "fallen":
+		if not is_instance_valid(p) or p.state in ["fallen", "dead", "fight", "chase", "flee"]:
 			continue
 		var d := p.global_position.distance_to(pos)
 		if d < best_d:

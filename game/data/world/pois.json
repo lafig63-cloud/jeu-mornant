@@ -7,7 +7,7 @@
    "label": "Service",
    "pos": [
     -2952.87,
-    444.97,
+    444.83,
     2050.97
    ],
    "building": null,
@@ -19,9 +19,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2963.92,
-    456.88,
-    3845.46
+    -2966.68,
+    457.12,
+    3849.25
    ],
    "building": 454,
    "source": "Overture"
@@ -32,9 +32,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2963.92,
-    456.88,
-    3845.46
+    -2966.68,
+    457.12,
+    3849.25
    ],
    "building": 454,
    "source": "Overture"
@@ -59,7 +59,7 @@
    "label": "Service",
    "pos": [
     -2970.05,
-    464.11,
+    464.03,
     3931.07
    ],
    "building": null,
@@ -71,9 +71,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2998.14,
-    464.7,
-    3929.3
+    -2997.98,
+    464.05,
+    3920.25
    ],
    "building": 438,
    "source": "Overture"
@@ -84,9 +84,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2756.66,
-    449.95,
-    3867.95
+    -2757.38,
+    449.27,
+    3867.94
    ],
    "building": 499,
    "source": "Overture"
@@ -98,7 +98,7 @@
    "label": "Commerce",
    "pos": [
     -2796.41,
-    446.04,
+    445.86,
     3634.68
    ],
    "building": null,
@@ -111,7 +111,7 @@
    "label": "Sport",
    "pos": [
     -2358.29,
-    427.08,
+    427.13,
     3692.79
    ],
    "building": null,
@@ -124,7 +124,7 @@
    "label": "Service",
    "pos": [
     -2365.71,
-    424.74,
+    424.63,
     3730.04
    ],
    "building": null,
@@ -137,7 +137,7 @@
    "label": "Sport",
    "pos": [
     -2365.71,
-    424.74,
+    424.63,
     3730.04
    ],
    "building": null,
@@ -149,9 +149,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2502.3,
-    433.7,
-    3718.53
+    -2502.31,
+    433.53,
+    3718.48
    ],
    "building": 672,
    "source": "Overture"
@@ -163,7 +163,7 @@
    "label": "Service",
    "pos": [
     -2657.07,
-    414.41,
+    414.22,
     3215.48
    ],
    "building": null,
@@ -201,9 +201,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -1615.8,
-    411.49,
-    660.62
+    -1615.96,
+    411.28,
+    656.83
    ],
    "building": 3364,
    "source": "Overture"
@@ -214,9 +214,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -1844.64,
-    390.48,
-    2942.86
+    -1843.69,
+    390.39,
+    2941.82
    ],
    "building": 767,
    "source": "Overture"
@@ -227,9 +227,9 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -1868.65,
-    389.46,
-    2912.07
+    -1868.64,
+    389.44,
+    2916.89
    ],
    "building": 2463,
    "source": "Overture",
@@ -237,9 +237,9 @@
     "pos": [
      -1867.61,
      392.25,
-     2912.07
+     2916.72
     ],
-    "yaw": -1.571
+    "yaw": -1.411
    }
   },
   {
@@ -262,7 +262,7 @@
    "label": "Service",
    "pos": [
     -1228.01,
-    354.97,
+    355.02,
     2291.07
    ],
    "building": null,
@@ -274,9 +274,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -1329.12,
-    398.58,
-    396.05
+    -1328.9,
+    398.53,
+    396.43
    ],
    "building": 3293,
    "source": "Overture"
@@ -287,9 +287,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -1146.39,
-    391.02,
-    424.9
+    -1143.15,
+    390.9,
+    425.66
    ],
    "building": 3217,
    "source": "Overture"
@@ -300,9 +300,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -628.39,
-    377.3,
-    1502.93
+    -628.41,
+    377.31,
+    1502.87
    ],
    "building": 2589,
    "source": "Overture"
@@ -313,16 +313,16 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -356.76,
-    365.59,
-    808.01
+    -356.95,
+    365.46,
+    808.16
    ],
    "building": 2747,
    "source": "Overture",
    "sign": {
     "pos": [
      -356.22,
-     368.44,
+     368.34,
      808.9
     ],
     "yaw": -2.363
@@ -334,9 +334,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -397.06,
-    370.05,
-    852.82
+    -396.61,
+    369.88,
+    852.71
    ],
    "building": 2697,
    "source": "Overture"
@@ -347,9 +347,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -271.49,
-    358.12,
-    716.38
+    -271.46,
+    357.99,
+    713.36
    ],
    "building": 2942,
    "source": "Overture"
@@ -360,9 +360,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -286.37,
-    357.27,
-    675.85
+    -287.16,
+    357.35,
+    677.7
    ],
    "building": 2926,
    "source": "Overture"
@@ -374,7 +374,7 @@
    "label": "Service",
    "pos": [
     -194.74,
-    348.3,
+    348.09,
     618.15
    ],
    "building": null,
@@ -386,9 +386,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -232.58,
-    342.85,
-    522.22
+    -241.71,
+    343.98,
+    533.56
    ],
    "building": 3061,
    "source": "Overture"
@@ -425,9 +425,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -107.54,
-    340.06,
-    264.56
+    -109.89,
+    339.71,
+    260.09
    ],
    "building": 3196,
    "source": "Overture"
@@ -438,9 +438,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -451,9 +451,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -464,9 +464,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -477,9 +477,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -490,9 +490,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -503,9 +503,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -516,9 +516,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -529,9 +529,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -542,9 +542,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -555,9 +555,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -568,9 +568,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -86.22,
-    338.01,
-    293.76
+    -88.19,
+    338.09,
+    290.59
    ],
    "building": 3199,
    "source": "Overture"
@@ -582,7 +582,7 @@
    "label": "Service",
    "pos": [
     -84.56,
-    335.44,
+    335.41,
     339.46
    ],
    "building": null,
@@ -595,7 +595,7 @@
    "label": "Hébergement",
    "pos": [
     -48.01,
-    333.85,
+    333.81,
     419.59
    ],
    "building": null,
@@ -607,9 +607,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -45.9,
-    335.81,
-    326.61
+    -56.48,
+    335.47,
+    333.84
    ],
    "building": 3151,
    "source": "Overture"
@@ -620,19 +620,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -50.85,
-    334.83,
-    566.71
+    -67.79,
+    335.74,
+    554.86
    ],
    "building": 3077,
    "source": "Overture",
    "sign": {
     "pos": [
-     -51.67,
-     337.7,
-     566.07
+     -66.81,
+     338.47,
+     555.22
     ],
-    "yaw": 1.218
+    "yaw": -1.924
    }
   },
   {
@@ -642,7 +642,7 @@
    "label": "Restaurant",
    "pos": [
     -55.19,
-    336.72,
+    336.38,
     596.54
    ],
    "building": null,
@@ -654,19 +654,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    -60.01,
-    340.29,
-    646.34
+    -68.01,
+    339.69,
+    633.79
    ],
    "building": 2881,
    "source": "Overture",
    "sign": {
     "pos": [
-     -60.39,
-     343.23,
-     647.33
+     -68.54,
+     342.5,
+     634.68
     ],
-    "yaw": 2.211
+    "yaw": 2.6
    }
   },
   {
@@ -675,19 +675,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -52.7,
-    348.07,
-    753.84
+    -57.63,
+    348.37,
+    756.23
    ],
    "building": 2818,
    "source": "Overture",
    "sign": {
     "pos": [
-     -52.37,
-     350.9,
-     754.83
+     -56.67,
+     351.15,
+     756.64
     ],
-    "yaw": -2.752
+    "yaw": -1.97
    }
   },
   {
@@ -696,12 +696,20 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -296.71,
-    334.76,
-    2302.31
+    -297.6,
+    334.75,
+    2301.52
    ],
    "building": 2358,
-   "source": "Overture"
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -295.77,
+     337.56,
+     2301.01
+    ],
+    "yaw": -2.295
+   }
   },
   {
    "id": "garage_thivent_f0cc",
@@ -709,12 +717,20 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    -296.71,
-    334.76,
-    2302.31
+    -297.6,
+    334.75,
+    2301.52
    ],
    "building": 2358,
-   "source": "Overture"
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     -297.89,
+     337.56,
+     2303.41
+    ],
+    "yaw": -2.295
+   }
   },
   {
    "id": "gabert_david_c2d0",
@@ -722,9 +738,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -613.01,
-    349.88,
-    2652.5
+    -607.52,
+    349.63,
+    2651.21
    ],
    "building": 2375,
    "source": "Overture"
@@ -735,9 +751,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -576.85,
-    351.6,
-    2752.72
+    -576.35,
+    351.62,
+    2760.79
    ],
    "building": 2388,
    "source": "Overture"
@@ -748,19 +764,19 @@
    "category": "station",
    "label": "Station-service",
    "pos": [
-    -347.12,
-    360.53,
-    3245.94
+    -349.71,
+    360.28,
+    3234.06
    ],
    "building": 842,
    "source": "Overture",
    "sign": {
     "pos": [
-     -347.83,
-     363.33,
-     3245.18
+     -350.72,
+     363.09,
+     3234.33
     ],
-    "yaw": 1.049
+    "yaw": 1.835
    }
   },
   {
@@ -769,19 +785,19 @@
    "category": "station",
    "label": "Station-service",
    "pos": [
-    -333.7,
-    360.29,
-    3238.09
+    -337.68,
+    360.31,
+    3241.69
    ],
    "building": 841,
    "source": "Overture",
    "sign": {
     "pos": [
-     -334.44,
-     363.08,
-     3237.37
+     -337.69,
+     363.09,
+     3240.65
     ],
-    "yaw": 0.801
+    "yaw": 0.017
    }
   },
   {
@@ -791,7 +807,7 @@
    "label": "Service",
    "pos": [
     -362.66,
-    361.07,
+    361.01,
     3398.51
    ],
    "building": null,
@@ -803,9 +819,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -400.1,
-    361.13,
-    3322.6
+    -406.06,
+    361.19,
+    3328.69
    ],
    "building": 858,
    "source": "Overture"
@@ -816,19 +832,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -404.44,
-    361.09,
-    3311.21
+    -410.67,
+    361.14,
+    3317.33
    ],
    "building": 851,
    "source": "Overture",
    "sign": {
     "pos": [
-     -405.21,
-     363.89,
-     3310.5
+     -411.4,
+     363.93,
+     3316.59
     ],
-    "yaw": 0.778
+    "yaw": 0.777
    }
   },
   {
@@ -837,19 +853,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    4.03,
-    344.72,
-    3753.57
+    -10.71,
+    345.07,
+    3764.44
    ],
    "building": 911,
    "source": "Overture",
    "sign": {
     "pos": [
-     3.15,
-     347.55,
-     3754.26
+     -9.74,
+     347.85,
+     3764.83
     ],
-    "yaw": 1.17
+    "yaw": -1.955
    }
   },
   {
@@ -859,7 +875,7 @@
    "label": "Garage auto",
    "pos": [
     33.04,
-    346.04,
+    345.55,
     817.8
    ],
    "building": null,
@@ -871,9 +887,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    46.44,
-    338.07,
-    370.02
+    47.97,
+    337.76,
+    375.52
    ],
    "building": 3131,
    "source": "Overture"
@@ -885,7 +901,7 @@
    "label": "Restaurant",
    "pos": [
     141.97,
-    344.98,
+    344.8,
     439.57
    ],
    "building": null,
@@ -898,7 +914,7 @@
    "label": "Service",
    "pos": [
     207.55,
-    348.79,
+    348.77,
     506.03
    ],
    "building": null,
@@ -910,9 +926,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    211.81,
-    358.06,
-    321.55
+    212.08,
+    358.1,
+    321.05
    ],
    "building": 7172,
    "source": "Overture"
@@ -923,9 +939,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    263.51,
-    360.73,
-    275.47
+    262.98,
+    360.74,
+    274.93
    ],
    "building": 7133,
    "source": "Overture"
@@ -936,9 +952,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    263.51,
-    360.73,
-    275.47
+    262.98,
+    360.74,
+    274.93
    ],
    "building": 7133,
    "source": "Overture"
@@ -949,9 +965,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    334.23,
-    360.24,
-    349.75
+    335.92,
+    360.2,
+    352.74
    ],
    "building": 7206,
    "source": "Overture"
@@ -963,7 +979,7 @@
    "label": "Service",
    "pos": [
     373.26,
-    361.92,
+    361.67,
     447.39
    ],
    "building": null,
@@ -975,9 +991,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    329.52,
-    356.07,
-    581.49
+    331.05,
+    356.17,
+    580.47
    ],
    "building": 7566,
    "source": "Overture"
@@ -989,7 +1005,7 @@
    "label": "Santé",
    "pos": [
     333.3,
-    343.38,
+    343.2,
     664.5
    ],
    "building": null,
@@ -1002,7 +1018,7 @@
    "label": "Santé",
    "pos": [
     333.3,
-    343.38,
+    343.2,
     664.5
    ],
    "building": null,
@@ -1014,16 +1030,16 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    290.01,
-    342.71,
-    675.31
+    289.85,
+    342.6,
+    675.27
    ],
    "building": 7601,
    "source": "Overture",
    "sign": {
     "pos": [
      289.7,
-     344.87,
+     344.78,
      676.3
     ],
     "yaw": 2.997
@@ -1035,9 +1051,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    420.26,
-    348.33,
-    1242.01
+    419.74,
+    348.43,
+    1246.11
    ],
    "building": 8005,
    "source": "Overture"
@@ -1048,9 +1064,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    503.57,
-    351.15,
-    743.27
+    493.68,
+    350.17,
+    734.7
    ],
    "building": 7662,
    "source": "Overture"
@@ -1062,7 +1078,7 @@
    "label": "Santé",
    "pos": [
     520.76,
-    365.78,
+    365.49,
     556.56
    ],
    "building": null,
@@ -1074,9 +1090,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    566.98,
-    366.71,
-    616.27
+    565.54,
+    366.17,
+    617.59
    ],
    "building": 7537,
    "source": "Overture"
@@ -1087,9 +1103,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    618.68,
-    326.75,
-    1107.89
+    626.25,
+    326.7,
+    1110.05
    ],
    "building": 7874,
    "source": "Overture"
@@ -1100,9 +1116,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    618.68,
-    326.75,
-    1107.89
+    626.25,
+    326.7,
+    1110.05
    ],
    "building": 7874,
    "source": "Overture"
@@ -1113,9 +1129,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    686.93,
-    325.69,
-    1116.77
+    675.11,
+    325.73,
+    1113.05
    ],
    "building": 7885,
    "source": "Overture"
@@ -1126,19 +1142,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    635.25,
-    327.48,
-    1465.07
+    637.92,
+    326.3,
+    1472.26
    ],
    "building": 8111,
    "source": "Overture",
    "sign": {
     "pos": [
-     634.65,
-     330.29,
-     1465.91
+     636.89,
+     329.22,
+     1472.43
     ],
-    "yaw": 2.529
+    "yaw": 1.744
    }
   },
   {
@@ -1147,17 +1163,17 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    532.72,
-    342.63,
-    1389.0
+    532.41,
+    342.73,
+    1389.68
    ],
    "building": 7967,
    "source": "Overture",
    "sign": {
     "pos": [
-     531.73,
-     345.49,
-     1388.42
+     532.68,
+     345.5,
+     1388.67
     ],
     "yaw": -0.259
    }
@@ -1168,9 +1184,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    546.66,
-    340.95,
-    1404.69
+    534.57,
+    342.17,
+    1409.71
    ],
    "building": 8090,
    "source": "Overture"
@@ -1181,9 +1197,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    482.31,
-    344.68,
-    1447.45
+    487.27,
+    344.16,
+    1454.5
    ],
    "building": 8077,
    "source": "Overture"
@@ -1194,9 +1210,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    810.31,
-    350.52,
-    769.79
+    817.14,
+    350.63,
+    761.11
    ],
    "building": 7764,
    "source": "Overture"
@@ -1207,9 +1223,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1095.42,
-    336.05,
-    725.4
+    1089.99,
+    336.36,
+    721.13
    ],
    "building": 7784,
    "source": "Overture"
@@ -1221,7 +1237,7 @@
    "label": "Service",
    "pos": [
     1476.29,
-    342.3,
+    342.41,
     326.23
    ],
    "building": null,
@@ -1233,19 +1249,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1441.55,
-    298.64,
-    1646.61
+    1452.3,
+    298.05,
+    1611.41
    ],
    "building": 2247,
    "source": "Overture",
    "sign": {
     "pos": [
-     1441.39,
-     301.42,
-     1645.58
+     1451.73,
+     300.88,
+     1612.28
     ],
-    "yaw": 0.207
+    "yaw": 2.562
    }
   },
   {
@@ -1267,9 +1283,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1370.93,
-    325.99,
-    3712.96
+    1379.91,
+    326.07,
+    3704.51
    ],
    "building": 989,
    "source": "Overture"
@@ -1280,9 +1296,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1541.22,
+    1541.35,
     325.8,
-    3616.75
+    3616.61
    ],
    "building": 1550,
    "source": "Overture"
@@ -1293,19 +1309,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1529.17,
-    324.75,
-    3970.17
+    1528.33,
+    324.67,
+    3967.48
    ],
    "building": 1047,
    "source": "Overture",
    "sign": {
     "pos": [
-     1528.14,
-     327.42,
-     3970.39
+     1528.2,
+     327.45,
+     3968.52
     ],
-    "yaw": 1.458
+    "yaw": 3.017
    }
   },
   {
@@ -1314,19 +1330,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1706.51,
-    323.58,
-    3881.85
+    1706.69,
+    323.47,
+    3887.99
    ],
    "building": 1081,
    "source": "Overture",
    "sign": {
     "pos": [
-     1705.54,
-     326.38,
-     3882.33
+     1705.66,
+     326.27,
+     3888.09
     ],
-    "yaw": 1.193
+    "yaw": 1.675
    }
   },
   {
@@ -1335,9 +1351,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1738.14,
-    323.19,
-    3811.34
+    1738.09,
+    323.13,
+    3815.84
    ],
    "building": 1487,
    "source": "Overture"
@@ -1348,9 +1364,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1738.14,
-    323.19,
-    3811.34
+    1738.09,
+    323.13,
+    3815.84
    ],
    "building": 1487,
    "source": "Overture"
@@ -1361,9 +1377,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1604.28,
-    327.79,
-    3823.31
+    1624.93,
+    327.47,
+    3842.07
    ],
    "building": 1510,
    "source": "Overture"
@@ -1374,9 +1390,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1819.98,
-    321.48,
-    3709.43
+    1819.06,
+    321.63,
+    3704.71
    ],
    "building": 1433,
    "source": "Overture"
@@ -1387,19 +1403,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    1759.59,
-    325.98,
-    3562.69
+    1760.68,
+    326.32,
+    3551.94
    ],
    "building": 1617,
    "source": "Overture",
    "sign": {
     "pos": [
-     1759.19,
-     328.85,
-     3561.72
+     1759.67,
+     329.15,
+     3551.73
     ],
-    "yaw": 0.585
+    "yaw": 1.366
    }
   },
   {
@@ -1408,19 +1424,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1773.42,
-    329.05,
-    3464.11
+    1773.97,
+    329.11,
+    3461.52
    ],
    "building": 1655,
    "source": "Overture",
    "sign": {
     "pos": [
-     1772.64,
-     331.83,
-     3464.89
+     1773.11,
+     331.91,
+     3462.11
     ],
-    "yaw": 1.387
+    "yaw": 2.176
    }
   },
   {
@@ -1429,19 +1445,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    1903.16,
-    329.15,
-    3412.02
+    1902.02,
+    329.48,
+    3405.94
    ],
    "building": 1802,
    "source": "Overture",
    "sign": {
     "pos": [
-     1904.2,
-     331.87,
-     3411.94
+     1902.9,
+     332.17,
+     3406.49
     ],
-    "yaw": -1.328
+    "yaw": -2.134
    }
   },
   {
@@ -1450,19 +1466,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1870.94,
-    321.83,
-    3685.4
+    1861.66,
+    321.77,
+    3684.44
    ],
    "building": 1425,
    "source": "Overture",
    "sign": {
     "pos": [
-     1869.95,
-     324.63,
-     3685.71
+     1862.58,
+     324.58,
+     3684.92
     ],
-    "yaw": 1.827
+    "yaw": -2.054
    }
   },
   {
@@ -1471,19 +1487,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    1857.01,
-    321.64,
-    3702.37
+    1854.66,
+    321.66,
+    3694.01
    ],
    "building": 1432,
    "source": "Overture",
    "sign": {
     "pos": [
-     1856.0,
-     324.44,
-     3702.65
+     1854.13,
+     324.46,
+     3694.9
     ],
-    "yaw": 1.803
+    "yaw": 2.6
    }
   },
   {
@@ -1492,9 +1508,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1902.75,
-    321.66,
-    3669.09
+    1902.65,
+    321.59,
+    3669.01
    ],
    "building": 1277,
    "source": "Overture"
@@ -1505,19 +1521,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture",
    "sign": {
     "pos": [
-     1901.62,
-     323.95,
-     3741.04
+     1921.91,
+     323.7,
+     3732.03
     ],
-    "yaw": -2.758
+    "yaw": -2.675
    }
   },
   {
@@ -1526,9 +1542,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -1552,17 +1568,17 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1847.07,
+    320.9,
+    3770.32
    ],
    "building": 1370,
    "source": "Overture",
    "sign": {
     "pos": [
-     1851.7,
-     323.59,
-     3784.07
+     1848.58,
+     323.7,
+     3776.62
     ],
     "yaw": 1.968
    }
@@ -1573,17 +1589,17 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1849.64,
+    320.82,
+    3776.45
    ],
    "building": 1370,
    "source": "Overture",
    "sign": {
     "pos": [
-     1850.47,
-     323.59,
-     3781.11
+     1849.92,
+     323.62,
+     3779.81
     ],
     "yaw": 1.968
    }
@@ -1594,9 +1610,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1607,19 +1623,19 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture",
    "sign": {
     "pos": [
-     1849.23,
-     323.59,
-     3778.16
+     1833.76,
+     323.77,
+     3768.5
     ],
-    "yaw": 1.968
+    "yaw": -1.179
    }
   },
   {
@@ -1628,9 +1644,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1641,9 +1657,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1654,9 +1670,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1667,9 +1683,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1680,19 +1696,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture",
    "sign": {
     "pos": [
-     1847.99,
-     323.59,
-     3775.21
+     1834.99,
+     323.77,
+     3771.45
     ],
-    "yaw": 1.968
+    "yaw": -1.179
    }
   },
   {
@@ -1701,19 +1717,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture",
    "sign": {
     "pos": [
-     1846.75,
-     323.59,
-     3772.26
+     1836.21,
+     323.77,
+     3774.41
     ],
-    "yaw": 1.968
+    "yaw": -1.179
    }
   },
   {
@@ -1722,9 +1738,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1735,9 +1751,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1748,9 +1764,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1761,9 +1777,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    1850.25,
-    320.78,
-    3778.5
+    1832.8,
+    320.98,
+    3768.89
    ],
    "building": 1370,
    "source": "Overture"
@@ -1774,19 +1790,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    1817.93,
-    320.93,
-    3811.65
+    1812.47,
+    321.0,
+    3805.37
    ],
    "building": 1362,
    "source": "Overture",
    "sign": {
     "pos": [
-     1818.9,
-     323.73,
-     3810.71
+     1812.86,
+     323.8,
+     3806.34
     ],
-    "yaw": 2.716
+    "yaw": -2.757
    }
   },
   {
@@ -1795,9 +1811,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1817.93,
-    320.93,
-    3811.65
+    1812.47,
+    321.0,
+    3805.37
    ],
    "building": 1362,
    "source": "Overture"
@@ -1808,9 +1824,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1810.72,
-    321.37,
-    3777.38
+    1809.07,
+    321.25,
+    3778.14
    ],
    "building": 1373,
    "source": "Overture"
@@ -1821,19 +1837,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1810.72,
-    321.37,
-    3777.38
+    1809.07,
+    321.25,
+    3778.14
    ],
    "building": 1373,
    "source": "Overture",
    "sign": {
     "pos": [
-     1810.29,
-     324.21,
-     3776.43
+     1808.83,
+     324.05,
+     3777.13
     ],
-    "yaw": 0.449
+    "yaw": 0.235
    }
   },
   {
@@ -1842,9 +1858,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1810.72,
-    321.37,
-    3777.38
+    1809.07,
+    321.25,
+    3778.14
    ],
    "building": 1373,
    "source": "Overture"
@@ -1855,9 +1871,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1782.08,
-    322.21,
-    3756.09
+    1782.36,
+    322.27,
+    3756.22
    ],
    "building": 1463,
    "source": "Overture"
@@ -1868,9 +1884,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2238.87,
-    316.7,
-    3454.31
+    2253.62,
+    316.46,
+    3463.06
    ],
    "building": 1883,
    "source": "Overture"
@@ -1881,9 +1897,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2077.55,
-    317.89,
-    3641.32
+    2060.61,
+    318.83,
+    3629.61
    ],
    "building": 1308,
    "source": "Overture"
@@ -1894,19 +1910,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    1992.79,
-    318.86,
+    1992.94,
+    318.88,
     3688.0
    ],
    "building": 1328,
    "source": "Overture",
    "sign": {
     "pos": [
-     1992.35,
+     1992.69,
      321.69,
-     3687.05
+     3686.99
     ],
-    "yaw": 0.21
+    "yaw": 0.246
    }
   },
   {
@@ -1916,7 +1932,7 @@
    "label": "Service",
    "pos": [
     1978.25,
-    319.59,
+    319.27,
     3697.78
    ],
    "building": null,
@@ -1928,9 +1944,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1953.42,
-    320.23,
-    3722.9
+    1950.23,
+    320.38,
+    3724.39
    ],
    "building": 1392,
    "source": "Overture"
@@ -1941,9 +1957,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -1954,19 +1970,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture",
    "sign": {
     "pos": [
-     1898.65,
-     323.95,
-     3742.23
+     1919.05,
+     323.7,
+     3733.47
     ],
-    "yaw": -2.758
+    "yaw": -2.675
    }
   },
   {
@@ -1975,9 +1991,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -1988,9 +2004,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -2001,9 +2017,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -2014,9 +2030,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -2027,9 +2043,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -2040,9 +2056,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -2053,9 +2069,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -2066,9 +2082,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1899.75,
-    321.15,
-    3740.67
+    1920.01,
+    320.9,
+    3731.82
    ],
    "building": 1390,
    "source": "Overture"
@@ -2079,19 +2095,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    1941.89,
-    320.82,
-    3690.87
+    1942.22,
+    320.76,
+    3691.97
    ],
    "building": 1411,
    "source": "Overture",
    "sign": {
     "pos": [
-     1942.7,
-     323.59,
-     3690.17
+     1943.06,
+     323.54,
+     3691.36
     ],
-    "yaw": -1.466
+    "yaw": -0.941
    }
   },
   {
@@ -2100,9 +2116,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2191.48,
-    326.46,
-    3063.57
+    2162.75,
+    327.53,
+    3048.51
    ],
    "building": 2034,
    "source": "Overture"
@@ -2113,9 +2129,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    1687.41,
-    339.0,
-    2919.09
+    1687.25,
+    339.04,
+    2932.82
    ],
    "building": 2151,
    "source": "Overture"
@@ -2127,7 +2143,7 @@
    "label": "Coiffeur / Beauté",
    "pos": [
     1738.81,
-    317.84,
+    317.54,
     550.31
    ],
    "building": null,
@@ -2139,19 +2155,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1811.75,
-    309.04,
-    1090.02
+    1816.19,
+    308.98,
+    1085.63
    ],
    "building": 8195,
    "source": "Overture",
    "sign": {
     "pos": [
-     1811.01,
-     311.85,
-     1089.29
+     1815.45,
+     311.79,
+     1084.9
     ],
-    "yaw": 0.78
+    "yaw": 0.785
    }
   },
   {
@@ -2160,19 +2176,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    1878.12,
-    308.88,
-    1046.73
+    1892.17,
+    308.77,
+    1033.6
    ],
    "building": 8181,
    "source": "Overture",
    "sign": {
     "pos": [
-     1878.87,
-     311.68,
-     1047.45
+     1892.16,
+     311.57,
+     1034.64
     ],
-    "yaw": -2.372
+    "yaw": 3.133
    }
   },
   {
@@ -2181,9 +2197,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2153.81,
-    301.02,
-    1158.73
+    2148.45,
+    301.23,
+    1157.41
    ],
    "building": 8208,
    "source": "Overture"
@@ -2194,19 +2210,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2182.0,
-    299.81,
-    1198.92
+    2169.96,
+    300.16,
+    1205.85
    ],
    "building": 8245,
    "source": "Overture",
    "sign": {
     "pos": [
-     2181.91,
-     302.61,
-     1199.96
+     2170.98,
+     302.96,
+     1206.05
     ],
-    "yaw": 2.941
+    "yaw": -1.768
    }
   },
   {
@@ -2216,7 +2232,7 @@
    "label": "Service",
    "pos": [
     2262.06,
-    294.46,
+    294.54,
     652.58
    ],
    "building": null,
@@ -2228,9 +2244,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    2313.25,
-    294.32,
-    707.62
+    2307.58,
+    294.39,
+    687.84
    ],
    "building": 6827,
    "source": "Overture"
@@ -2241,9 +2257,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    2313.25,
-    294.32,
-    707.62
+    2310.46,
+    294.36,
+    705.18
    ],
    "building": 6827,
    "source": "Overture"
@@ -2254,9 +2270,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2313.25,
-    294.32,
-    707.62
+    2310.46,
+    294.36,
+    705.18
    ],
    "building": 6827,
    "source": "Overture"
@@ -2268,7 +2284,7 @@
    "label": "Service",
    "pos": [
     2262.9,
-    304.69,
+    304.65,
     298.8
    ],
    "building": null,
@@ -2280,9 +2296,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2346.71,
-    305.14,
-    345.85
+    2354.9,
+    305.04,
+    356.25
    ],
    "building": 6787,
    "source": "Overture"
@@ -2293,9 +2309,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2346.71,
-    305.14,
-    345.85
+    2354.9,
+    305.04,
+    356.25
    ],
    "building": 6787,
    "source": "Overture"
@@ -2306,9 +2322,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2433.77,
-    308.96,
-    383.78
+    2433.49,
+    308.98,
+    383.81
    ],
    "building": 6804,
    "source": "Overture"
@@ -2319,19 +2335,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2426.98,
-    305.37,
-    456.5
+    2424.58,
+    305.06,
+    459.2
    ],
    "building": 6795,
    "source": "Overture",
    "sign": {
     "pos": [
-     2426.73,
-     308.23,
-     455.46
+     2424.44,
+     307.93,
+     458.17
     ],
-    "yaw": 0.883
+    "yaw": 0.134
    }
   },
   {
@@ -2341,7 +2357,7 @@
    "label": "Station-service",
    "pos": [
     2551.04,
-    311.06,
+    311.09,
     341.77
    ],
    "building": null,
@@ -2353,17 +2369,17 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2524.97,
-    313.59,
-    293.41
+    2528.43,
+    313.69,
+    289.84
    ],
    "building": 6772,
    "source": "Overture",
    "sign": {
     "pos": [
-     2525.71,
-     316.37,
-     294.14
+     2529.18,
+     316.48,
+     290.56
     ],
     "yaw": -2.341
    }
@@ -2375,7 +2391,7 @@
    "label": "Service",
    "pos": [
     2517.22,
-    315.26,
+    315.3,
     255.82
    ],
    "building": null,
@@ -2388,7 +2404,7 @@
    "label": "Garage auto",
    "pos": [
     2558.85,
-    316.15,
+    316.16,
     213.56
    ],
    "building": null,
@@ -2401,7 +2417,7 @@
    "label": "Commerce",
    "pos": [
     2566.29,
-    316.64,
+    316.58,
     196.04
    ],
    "building": null,
@@ -2413,19 +2429,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2586.97,
-    315.49,
-    218.18
+    2576.73,
+    315.62,
+    218.6
    ],
    "building": 6766,
    "source": "Overture",
    "sign": {
     "pos": [
-     2586.22,
-     318.29,
-     218.9
+     2577.46,
+     318.4,
+     219.34
     ],
-    "yaw": 2.352
+    "yaw": -2.364
    }
   },
   {
@@ -2434,9 +2450,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2606.05,
-    315.04,
-    216.8
+    2595.54,
+    316.38,
+    190.41
    ],
    "building": 6765,
    "source": "Overture"
@@ -2447,9 +2463,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2606.05,
-    315.04,
-    216.8
+    2595.54,
+    316.38,
+    190.41
    ],
    "building": 6765,
    "source": "Overture"
@@ -2460,9 +2476,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2987.58,
-    319.51,
-    415.04
+    2983.2,
+    319.28,
+    471.79
    ],
    "building": 8345,
    "source": "Overture"
@@ -2474,7 +2490,7 @@
    "label": "Service",
    "pos": [
     2834.57,
-    287.52,
+    287.46,
     1240.21
    ],
    "building": null,
@@ -2486,9 +2502,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2666.41,
+    2666.32,
     315.07,
-    3012.83
+    3015.91
    ],
    "building": 2112,
    "source": "Overture"
@@ -2499,9 +2515,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    2609.29,
-    313.12,
-    3265.11
+    2611.37,
+    312.63,
+    3279.16
    ],
    "building": 1971,
    "source": "Overture"
@@ -2513,7 +2529,7 @@
    "label": "Service",
    "pos": [
     2407.02,
-    306.11,
+    306.07,
     3870.11
    ],
    "building": null,
@@ -2525,9 +2541,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2429.7,
-    304.91,
-    3836.06
+    2414.79,
+    305.7,
+    3830.11
    ],
    "building": 1162,
    "source": "Overture"
@@ -2538,9 +2554,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2382.71,
-    306.57,
-    3746.24
+    2384.45,
+    306.51,
+    3750.63
    ],
    "building": 1180,
    "source": "Overture"
@@ -2551,9 +2567,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    3491.8,
-    298.83,
-    3999.02
+    3491.73,
+    298.82,
+    3997.55
    ],
    "building": 8512,
    "source": "Overture"
@@ -2564,9 +2580,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    3472.31,
-    321.29,
-    3535.29
+    3459.63,
+    320.63,
+    3539.41
    ],
    "building": 8502,
    "source": "Overture"
@@ -2578,7 +2594,7 @@
    "label": "Service",
    "pos": [
     3280.75,
-    305.97,
+    305.92,
     2475.56
    ],
    "building": null,
@@ -2590,9 +2606,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2525.91,
-    501.74,
-    -491.83
+    -2533.72,
+    502.13,
+    -493.93
    ],
    "building": 3591,
    "source": "Overture"
@@ -2655,9 +2671,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2482.98,
-    498.83,
-    -325.99
+    -2483.52,
+    498.78,
+    -324.2
    ],
    "building": 3564,
    "source": "Overture"
@@ -2668,9 +2684,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2482.98,
-    498.83,
-    -325.99
+    -2483.52,
+    498.78,
+    -324.2
    ],
    "building": 3564,
    "source": "Overture"
@@ -2681,9 +2697,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2482.98,
-    498.83,
-    -325.99
+    -2483.52,
+    498.78,
+    -324.2
    ],
    "building": 3564,
    "source": "Overture"
@@ -2694,9 +2710,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2482.98,
-    498.83,
-    -325.99
+    -2483.52,
+    498.78,
+    -324.2
    ],
    "building": 3564,
    "source": "Overture"
@@ -2707,9 +2723,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2482.98,
-    498.83,
-    -325.99
+    -2483.52,
+    498.78,
+    -324.2
    ],
    "building": 3564,
    "source": "Overture"
@@ -2720,9 +2736,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -2482.98,
-    498.83,
-    -325.99
+    -2483.52,
+    498.78,
+    -324.2
    ],
    "building": 3564,
    "source": "Overture"
@@ -2733,19 +2749,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2486.17,
-    498.93,
-    -333.48
+    -2488.86,
+    499.08,
+    -324.8
    ],
    "building": 3565,
    "source": "Overture",
    "sign": {
     "pos": [
-     -2485.15,
-     501.68,
-     -333.27
+     -2487.98,
+     501.81,
+     -325.37
     ],
-    "yaw": -1.922
+    "yaw": -1.001
    }
   },
   {
@@ -2754,9 +2770,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2573.4,
-    504.42,
-    -151.43
+    -2576.49,
+    504.72,
+    -149.22
    ],
    "building": 322,
    "source": "Overture"
@@ -2767,9 +2783,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2573.12,
-    495.08,
-    -38.04
+    -2573.72,
+    494.21,
+    -29.5
    ],
    "building": 355,
    "source": "Overture"
@@ -2781,7 +2797,7 @@
    "label": "Service",
    "pos": [
     -2792.97,
-    545.56,
+    545.26,
     -101.88
    ],
    "building": null,
@@ -2793,9 +2809,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -1151.76,
-    393.51,
-    177.71
+    -1149.85,
+    393.47,
+    177.66
    ],
    "building": 4853,
    "source": "Overture"
@@ -2806,19 +2822,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -1037.68,
-    397.87,
-    94.24
+    -1036.4,
+    397.73,
+    94.99
    ],
    "building": 4837,
    "source": "Overture",
    "sign": {
     "pos": [
-     -1036.82,
-     400.65,
-     93.64
+     -1036.59,
+     400.61,
+     93.97
     ],
-    "yaw": -1.345
+    "yaw": 0.185
    }
   },
   {
@@ -2827,9 +2843,9 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -2017.59,
-    448.42,
-    -543.96
+    -2017.52,
+    448.44,
+    -543.93
    ],
    "building": 3649,
    "source": "Overture",
@@ -2849,7 +2865,7 @@
    "label": "Bar / Café",
    "pos": [
     -2296.74,
-    474.66,
+    474.45,
     -433.86
    ],
    "building": null,
@@ -2861,9 +2877,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2087.88,
-    453.16,
-    -536.15
+    -2093.77,
+    453.96,
+    -531.63
    ],
    "building": 3646,
    "source": "Overture"
@@ -2874,9 +2890,9 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -2344.68,
-    477.44,
-    -645.74
+    -2344.77,
+    477.47,
+    -645.51
    ],
    "building": 3678,
    "source": "Overture",
@@ -2895,9 +2911,9 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    -2344.68,
-    477.44,
-    -645.74
+    -2344.77,
+    477.47,
+    -645.51
    ],
    "building": 3678,
    "source": "Overture",
@@ -2916,9 +2932,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2344.68,
-    477.44,
-    -645.74
+    -2344.77,
+    477.47,
+    -645.51
    ],
    "building": 3678,
    "source": "Overture"
@@ -2929,9 +2945,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2344.68,
-    477.44,
-    -645.74
+    -2344.77,
+    477.47,
+    -645.51
    ],
    "building": 3678,
    "source": "Overture"
@@ -2942,9 +2958,9 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -2344.68,
-    477.44,
-    -645.74
+    -2344.77,
+    477.47,
+    -645.51
    ],
    "building": 3678,
    "source": "Overture",
@@ -2976,9 +2992,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -1143.39,
-    391.09,
-    -934.97
+    -1137.18,
+    391.45,
+    -934.68
    ],
    "building": 3842,
    "source": "Overture"
@@ -2990,7 +3006,7 @@
    "label": "Service",
    "pos": [
     -878.36,
-    403.21,
+    403.18,
     -1021.8
    ],
    "building": null,
@@ -3002,9 +3018,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -1540.1,
-    397.23,
-    -1132.15
+    -1535.72,
+    396.05,
+    -1131.12
    ],
    "building": 8589,
    "source": "Overture"
@@ -3015,9 +3031,9 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    -1484.61,
-    390.71,
-    -1147.73
+    -1485.16,
+    390.77,
+    -1147.79
    ],
    "building": 8598,
    "source": "Overture",
@@ -3036,9 +3052,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2538.22,
-    472.37,
-    -1548.17
+    -2539.73,
+    472.3,
+    -1544.94
    ],
    "building": 8757,
    "source": "Overture"
@@ -3049,19 +3065,19 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    -2571.96,
-    472.59,
-    -1553.59
+    -2576.11,
+    472.31,
+    -1551.29
    ],
    "building": 108,
    "source": "Overture",
    "sign": {
     "pos": [
-     -2571.55,
-     475.41,
-     -1554.61
+     -2575.85,
+     475.13,
+     -1552.3
     ],
-    "yaw": 0.501
+    "yaw": -0.251
    }
   },
   {
@@ -3070,9 +3086,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -2590.63,
-    472.31,
-    -1544.85
+    -2590.42,
+    472.17,
+    -1544.66
    ],
    "building": 130,
    "source": "Overture"
@@ -3083,9 +3099,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -2590.63,
-    472.31,
-    -1544.85
+    -2590.42,
+    472.17,
+    -1544.66
    ],
    "building": 130,
    "source": "Overture"
@@ -3097,7 +3113,7 @@
    "label": "Service",
    "pos": [
     -2521.09,
-    452.52,
+    452.94,
     -1395.89
    ],
    "building": null,
@@ -3109,19 +3125,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    -2473.85,
-    434.46,
-    -1244.06
+    -2475.8,
+    435.27,
+    -1251.32
    ],
    "building": 8537,
    "source": "Overture",
    "sign": {
     "pos": [
-     -2474.86,
-     437.17,
-     -1243.81
+     -2476.36,
+     438.05,
+     -1250.44
     ],
-    "yaw": 1.787
+    "yaw": 2.569
    }
   },
   {
@@ -3131,7 +3147,7 @@
    "label": "Service",
    "pos": [
     -2656.82,
-    472.01,
+    472.23,
     -1587.84
    ],
    "building": null,
@@ -3143,9 +3159,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2602.01,
-    475.95,
-    -1617.67
+    -2601.15,
+    475.89,
+    -1616.12
    ],
    "building": 98,
    "source": "Overture"
@@ -3156,9 +3172,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2549.76,
-    475.21,
-    -1623.37
+    -2546.03,
+    474.3,
+    -1606.61
    ],
    "building": 8813,
    "source": "Overture"
@@ -3169,9 +3185,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2612.51,
-    471.25,
-    -1548.64
+    -2613.11,
+    471.57,
+    -1559.18
    ],
    "building": 132,
    "source": "Overture"
@@ -3182,19 +3198,19 @@
    "category": "bar",
    "label": "Bar / Café",
    "pos": [
-    -2594.71,
-    472.54,
-    -1556.33
+    -2593.09,
+    472.27,
+    -1554.26
    ],
    "building": 110,
    "source": "Overture",
    "sign": {
     "pos": [
-     -2594.05,
-     475.32,
-     -1557.14
+     -2592.89,
+     475.08,
+     -1555.28
     ],
-    "yaw": -1.039
+    "yaw": -0.194
    }
   },
   {
@@ -3203,16 +3219,16 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    -1939.7,
-    446.22,
-    -1742.04
+    -1941.19,
+    446.34,
+    -1742.05
    ],
    "building": 8867,
    "source": "Overture",
    "sign": {
     "pos": [
      -1940.54,
-     449.04,
+     449.13,
      -1742.86
     ],
     "yaw": -0.675
@@ -3225,7 +3241,7 @@
    "label": "Service",
    "pos": [
     -1135.42,
-    461.38,
+    461.28,
     -2285.34
    ],
    "building": null,
@@ -3238,7 +3254,7 @@
    "label": "Service",
    "pos": [
     -2408.79,
-    473.93,
+    473.95,
     -2240.51
    ],
    "building": null,
@@ -3251,7 +3267,7 @@
    "label": "Service",
    "pos": [
     3089.03,
-    332.47,
+    332.54,
     -2377.88
    ],
    "building": null,
@@ -3263,9 +3279,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    3241.4,
-    342.61,
-    -2181.19
+    3230.87,
+    342.22,
+    -2168.45
    ],
    "building": 9240,
    "source": "Overture"
@@ -3277,7 +3293,7 @@
    "label": "Commerce",
    "pos": [
     3477.99,
-    342.44,
+    342.43,
     -2330.64
    ],
    "building": null,
@@ -3289,9 +3305,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    3490.09,
-    343.35,
-    -2302.04
+    3495.36,
+    343.72,
+    -2287.37
    ],
    "building": 11007,
    "source": "Overture"
@@ -3303,7 +3319,7 @@
    "label": "Service",
    "pos": [
     2976.88,
-    333.54,
+    333.6,
     -1759.92
    ],
    "building": null,
@@ -3316,7 +3332,7 @@
    "label": "Restaurant",
    "pos": [
     2753.31,
-    340.85,
+    340.6,
     -2368.23
    ],
    "building": null,
@@ -3328,9 +3344,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2538.74,
-    345.75,
-    -2369.89
+    2536.67,
+    345.82,
+    -2370.65
    ],
    "building": 9304,
    "source": "Overture"
@@ -3341,9 +3357,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    1517.58,
-    393.98,
-    -2591.26
+    1516.39,
+    393.84,
+    -2586.24
    ],
    "building": 10541,
    "source": "Overture"
@@ -3354,9 +3370,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1479.57,
-    394.05,
-    -2657.16
+    1477.11,
+    394.03,
+    -2656.6
    ],
    "building": 10391,
    "source": "Overture"
@@ -3367,9 +3383,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1509.16,
-    404.91,
-    -2907.57
+    1509.43,
+    404.93,
+    -2907.83
    ],
    "building": 10357,
    "source": "Overture"
@@ -3380,19 +3396,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    1085.53,
-    405.3,
-    -2815.74
+    1085.25,
+    404.47,
+    -2814.57
    ],
    "building": 10205,
    "source": "Overture",
    "sign": {
     "pos": [
-     1084.59,
-     408.07,
-     -2816.18
+     1084.27,
+     407.32,
+     -2814.93
     ],
-    "yaw": 1.324
+    "yaw": 1.226
    }
   },
   {
@@ -3401,9 +3417,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    1299.27,
+    1299.38,
     401.04,
-    -2759.38
+    -2759.54
    ],
    "building": 10425,
    "source": "Overture"
@@ -3427,9 +3443,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1057.92,
-    390.85,
-    -2594.53
+    1059.4,
+    390.24,
+    -2586.67
    ],
    "building": 9980,
    "source": "Overture"
@@ -3440,9 +3456,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    1054.82,
-    392.62,
-    -2629.49
+    1055.4,
+    392.46,
+    -2635.26
    ],
    "building": 10034,
    "source": "Overture"
@@ -3453,9 +3469,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1097.04,
-    396.21,
-    -2671.99
+    1101.96,
+    396.07,
+    -2671.91
    ],
    "building": 10447,
    "source": "Overture"
@@ -3466,9 +3482,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1012.36,
-    398.45,
-    -2749.3
+    1024.79,
+    398.4,
+    -2742.59
    ],
    "building": 10060,
    "source": "Overture"
@@ -3479,9 +3495,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1012.36,
-    398.45,
-    -2749.3
+    1020.34,
+    399.02,
+    -2750.02
    ],
    "building": 10060,
    "source": "Overture"
@@ -3492,9 +3508,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1012.36,
-    398.45,
-    -2749.3
+    1002.9,
+    398.15,
+    -2748.3
    ],
    "building": 10060,
    "source": "Overture"
@@ -3505,9 +3521,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1012.36,
-    398.45,
-    -2749.3
+    1002.9,
+    398.15,
+    -2748.3
    ],
    "building": 10060,
    "source": "Overture"
@@ -3518,17 +3534,17 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    1012.36,
-    398.45,
-    -2749.3
+    1002.9,
+    398.15,
+    -2748.3
    ],
    "building": 10060,
    "source": "Overture",
    "sign": {
     "pos": [
-     1012.14,
-     401.13,
-     -2748.28
+     1003.02,
+     400.81,
+     -2747.27
     ],
     "yaw": -3.031
    }
@@ -3540,7 +3556,7 @@
    "label": "Service",
    "pos": [
     955.09,
-    395.77,
+    395.23,
     -2760.91
    ],
    "building": null,
@@ -3552,9 +3568,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    943.58,
-    390.49,
-    -2615.62
+    925.01,
+    389.99,
+    -2605.32
    ],
    "building": 10029,
    "source": "Overture"
@@ -3565,9 +3581,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -369.02,
-    442.91,
-    -2577.22
+    -369.71,
+    442.87,
+    -2577.39
    ],
    "building": 10760,
    "source": "Overture"
@@ -3578,9 +3594,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -211.86,
-    457.71,
-    -2718.94
+    -225.05,
+    455.98,
+    -2714.98
    ],
    "building": 10771,
    "source": "Overture"
@@ -3592,7 +3608,7 @@
    "label": "Service",
    "pos": [
     240.65,
-    452.35,
+    451.18,
     -2870.11
    ],
    "building": null,
@@ -3604,9 +3620,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    78.89,
-    467.23,
-    -2858.93
+    81.55,
+    467.97,
+    -2868.89
    ],
    "building": 10693,
    "source": "Overture"
@@ -3618,7 +3634,7 @@
    "label": "Service",
    "pos": [
     149.79,
-    460.18,
+    459.78,
     -2827.08
    ],
    "building": null,
@@ -3630,9 +3646,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    512.11,
-    417.63,
-    -2954.04
+    512.32,
+    417.53,
+    -2954.36
    ],
    "building": 10152,
    "source": "Overture"
@@ -3643,9 +3659,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    489.1,
-    421.04,
-    -2991.82
+    489.24,
+    421.27,
+    -2996.48
    ],
    "building": 10159,
    "source": "Overture"
@@ -3657,7 +3673,7 @@
    "label": "Service",
    "pos": [
     523.63,
-    415.76,
+    415.82,
     -2877.1
    ],
    "building": null,
@@ -3669,9 +3685,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    478.94,
-    419.73,
-    -2703.04
+    485.74,
+    417.76,
+    -2665.01
    ],
    "building": 10086,
    "source": "Overture"
@@ -3682,19 +3698,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    374.42,
-    429.13,
-    -2695.39
+    375.43,
+    429.08,
+    -2698.82
    ],
    "building": 10079,
    "source": "Overture",
    "sign": {
     "pos": [
-     373.44,
-     431.97,
-     -2695.75
+     374.47,
+     431.91,
+     -2698.44
     ],
-    "yaw": 1.191
+    "yaw": 1.952
    }
   },
   {
@@ -3703,19 +3719,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    314.59,
-    431.31,
-    -2597.5
+    312.06,
+    431.67,
+    -2598.39
    ],
    "building": 10750,
    "source": "Overture",
    "sign": {
     "pos": [
-     314.5,
-     434.03,
-     -2596.46
+     312.4,
+     434.3,
+     -2597.41
     ],
-    "yaw": 2.696
+    "yaw": -2.807
    }
   },
   {
@@ -3724,9 +3740,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    903.99,
-    378.53,
-    -1883.89
+    821.2,
+    377.82,
+    -1827.8
    ],
    "building": 9655,
    "source": "Overture"
@@ -3738,7 +3754,7 @@
    "label": "Commerce",
    "pos": [
     1400.62,
-    362.81,
+    362.75,
     -1868.15
    ],
    "building": null,
@@ -3750,9 +3766,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1408.48,
-    368.54,
-    -1986.76
+    1410.56,
+    368.64,
+    -1991.66
    ],
    "building": 9531,
    "source": "Overture"
@@ -3763,9 +3779,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1289.46,
-    369.11,
-    -1970.78
+    1286.61,
+    369.28,
+    -1973.43
    ],
    "building": 9522,
    "source": "Overture"
@@ -3776,9 +3792,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    1403.64,
-    370.65,
-    -2013.78
+    1400.99,
+    370.21,
+    -2008.21
    ],
    "building": 9543,
    "source": "Overture"
@@ -3789,9 +3805,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1403.64,
-    370.65,
-    -2013.78
+    1400.99,
+    370.21,
+    -2008.21
    ],
    "building": 9543,
    "source": "Overture"
@@ -3803,7 +3819,7 @@
    "label": "Service",
    "pos": [
     1042.62,
-    379.44,
+    379.26,
     -1959.91
    ],
    "building": null,
@@ -3815,9 +3831,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    825.87,
-    384.34,
-    -1951.59
+    827.96,
+    384.73,
+    -1968.44
    ],
    "building": 9639,
    "source": "Overture"
@@ -3829,7 +3845,7 @@
    "label": "Service",
    "pos": [
     792.34,
-    384.76,
+    384.73,
     -1960.01
    ],
    "building": null,
@@ -3842,7 +3858,7 @@
    "label": "Service",
    "pos": [
     792.34,
-    384.76,
+    384.73,
     -1960.01
    ],
    "building": null,
@@ -3855,7 +3871,7 @@
    "label": "Service",
    "pos": [
     792.34,
-    384.76,
+    384.73,
     -1960.01
    ],
    "building": null,
@@ -3867,9 +3883,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    825.87,
-    384.34,
-    -1951.59
+    856.96,
+    383.91,
+    -1948.03
    ],
    "building": 9639,
    "source": "Overture"
@@ -3880,9 +3896,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    717.85,
-    387.57,
-    -1981.34
+    718.24,
+    387.09,
+    -1960.81
    ],
    "building": 9665,
    "source": "Overture"
@@ -3893,9 +3909,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    817.63,
-    385.11,
-    -1987.79
+    814.93,
+    385.12,
+    -1986.13
    ],
    "building": 9631,
    "source": "Overture"
@@ -3906,9 +3922,9 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    813.41,
+    813.53,
     386.23,
-    -2081.29
+    -2081.12
    ],
    "building": 9605,
    "source": "Overture",
@@ -3927,9 +3943,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1029.77,
-    381.01,
-    -2158.65
+    1021.78,
+    380.75,
+    -2177.48
    ],
    "building": 9726,
    "source": "Overture"
@@ -3940,9 +3956,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1029.77,
-    381.01,
-    -2158.65
+    1021.78,
+    380.75,
+    -2177.48
    ],
    "building": 9726,
    "source": "Overture"
@@ -3953,9 +3969,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1029.77,
-    381.01,
-    -2158.65
+    1021.78,
+    380.75,
+    -2177.48
    ],
    "building": 9726,
    "source": "Overture"
@@ -3966,9 +3982,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1029.77,
-    381.01,
-    -2158.65
+    1021.78,
+    380.75,
+    -2177.48
    ],
    "building": 9726,
    "source": "Overture"
@@ -3979,9 +3995,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1029.77,
-    381.01,
-    -2158.65
+    1021.78,
+    380.75,
+    -2177.48
    ],
    "building": 9726,
    "source": "Overture"
@@ -3992,9 +4008,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1029.77,
-    381.01,
-    -2158.65
+    1021.78,
+    380.75,
+    -2177.48
    ],
    "building": 9726,
    "source": "Overture"
@@ -4005,9 +4021,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    1029.77,
-    381.01,
-    -2158.65
+    1021.78,
+    380.75,
+    -2177.48
    ],
    "building": 9726,
    "source": "Overture"
@@ -4018,9 +4034,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    973.94,
-    382.46,
-    -2239.09
+    969.19,
+    382.7,
+    -2208.91
    ],
    "building": 9738,
    "source": "Overture"
@@ -4031,19 +4047,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    973.94,
-    382.46,
-    -2239.09
+    969.19,
+    382.7,
+    -2208.91
    ],
    "building": 9738,
    "source": "Overture",
    "sign": {
     "pos": [
-     975.56,
-     385.25,
-     -2238.15
+     970.12,
+     385.39,
+     -2210.58
     ],
-    "yaw": -3.078
+    "yaw": -1.508
    }
   },
   {
@@ -4052,9 +4068,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    973.94,
-    382.46,
-    -2239.09
+    969.19,
+    382.7,
+    -2208.91
    ],
    "building": 9738,
    "source": "Overture"
@@ -4065,17 +4081,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    973.94,
-    382.46,
-    -2239.09
+    982.38,
+    381.82,
+    -2239.62
    ],
    "building": 9738,
    "source": "Overture",
    "sign": {
     "pos": [
-     972.36,
-     385.25,
-     -2237.94
+     980.85,
+     384.69,
+     -2238.48
     ],
     "yaw": -3.078
    }
@@ -4086,9 +4102,9 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1005.39,
+    1005.47,
     381.04,
-    -2269.04
+    -2268.77
    ],
    "building": 9749,
    "source": "Overture",
@@ -4107,9 +4123,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    953.77,
+    384.17,
+    -2303.17
    ],
    "building": 9783,
    "source": "Overture"
@@ -4120,19 +4136,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    953.77,
+    384.17,
+    -2303.17
    ],
    "building": 9783,
    "source": "Overture",
    "sign": {
     "pos": [
-     982.61,
-     384.41,
-     -2284.18
+     956.67,
+     386.98,
+     -2304.87
     ],
-    "yaw": 0.846
+    "yaw": -2.296
    }
   },
   {
@@ -4141,9 +4157,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    953.77,
+    384.17,
+    -2303.17
    ],
    "building": 9783,
    "source": "Overture"
@@ -4154,9 +4170,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    967.38,
+    382.92,
+    -2284.03
    ],
    "building": 9783,
    "source": "Overture"
@@ -4167,9 +4183,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    967.38,
+    382.92,
+    -2284.03
    ],
    "building": 9783,
    "source": "Overture"
@@ -4180,9 +4196,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    967.38,
+    382.92,
+    -2284.03
    ],
    "building": 9783,
    "source": "Overture"
@@ -4193,19 +4209,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    953.77,
+    384.17,
+    -2303.17
    ],
    "building": 9783,
    "source": "Overture",
    "sign": {
     "pos": [
-     984.73,
-     384.41,
-     -2286.58
+     954.55,
+     386.98,
+     -2302.48
     ],
-    "yaw": 0.846
+    "yaw": -2.296
    }
   },
   {
@@ -4214,19 +4230,19 @@
    "category": "supermarche",
    "label": "Supermarché",
    "pos": [
-    984.17,
-    382.54,
-    -2321.87
+    983.28,
+    382.57,
+    -2325.1
    ],
    "building": 9797,
    "source": "Overture",
    "sign": {
     "pos": [
-     983.14,
-     385.46,
-     -2321.8
+     982.93,
+     385.39,
+     -2324.12
     ],
-    "yaw": 1.616
+    "yaw": 2.799
    }
   },
   {
@@ -4235,19 +4251,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    985.79,
-    381.58,
-    -2286.9
+    985.09,
+    381.94,
+    -2300.73
    ],
    "building": 9783,
    "source": "Overture",
    "sign": {
     "pos": [
-     986.85,
-     384.41,
-     -2288.97
+     982.79,
+     384.85,
+     -2303.18
     ],
-    "yaw": 0.846
+    "yaw": 2.012
    }
   },
   {
@@ -4256,19 +4272,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    967.92,
-    383.55,
-    -2318.8
+    983.58,
+    382.85,
+    -2335.34
    ],
    "building": 9799,
    "source": "Overture",
    "sign": {
     "pos": [
-     968.2,
-     386.38,
-     -2319.88
+     982.64,
+     385.74,
+     -2334.91
     ],
-    "yaw": 0.841
+    "yaw": 1.999
    }
   },
   {
@@ -4277,17 +4293,17 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    853.26,
+    853.36,
     390.7,
-    -2475.56
+    -2477.76
    ],
    "building": 9878,
    "source": "Overture",
    "sign": {
     "pos": [
-     852.22,
+     852.32,
      393.5,
-     -2475.64
+     -2477.81
     ],
     "yaw": 1.526
    }
@@ -4298,19 +4314,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    797.99,
-    392.64,
-    -2494.6
+    781.54,
+    393.69,
+    -2494.94
    ],
    "building": 9869,
    "source": "Overture",
    "sign": {
     "pos": [
-     797.01,
-     395.49,
-     -2494.97
+     782.58,
+     396.38,
+     -2495.04
     ],
-    "yaw": 0.881
+    "yaw": -1.475
    }
   },
   {
@@ -4319,9 +4335,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    943.69,
-    388.17,
-    -2534.71
+    943.38,
+    388.09,
+    -2532.14
    ],
    "building": 9941,
    "source": "Overture"
@@ -4332,9 +4348,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    983.33,
-    387.46,
-    -2532.45
+    973.98,
+    387.65,
+    -2535.37
    ],
    "building": 9944,
    "source": "Overture"
@@ -4345,9 +4361,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1031.83,
-    386.01,
-    -2500.06
+    1039.05,
+    386.11,
+    -2500.96
    ],
    "building": 9916,
    "source": "Overture"
@@ -4358,16 +4374,16 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    1025.54,
-    385.2,
-    -2466.45
+    1026.19,
+    385.28,
+    -2466.68
    ],
    "building": 9895,
    "source": "Overture",
    "sign": {
     "pos": [
      1027.84,
-     387.96,
+     388.01,
      -2465.73
     ],
     "yaw": -3.085
@@ -4379,9 +4395,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1025.54,
-    385.2,
-    -2466.45
+    1026.19,
+    385.28,
+    -2466.68
    ],
    "building": 9895,
    "source": "Overture"
@@ -4392,9 +4408,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1025.54,
-    385.2,
-    -2466.45
+    1026.19,
+    385.28,
+    -2466.68
    ],
    "building": 9895,
    "source": "Overture"
@@ -4405,16 +4421,16 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    1025.54,
-    385.2,
-    -2466.45
+    1026.19,
+    385.28,
+    -2466.68
    ],
    "building": 9895,
    "source": "Overture",
    "sign": {
     "pos": [
      1024.65,
-     387.96,
+     388.01,
      -2465.55
     ],
     "yaw": -3.085
@@ -4426,19 +4442,19 @@
    "category": "bar",
    "label": "Bar / Café",
    "pos": [
-    1004.59,
-    384.92,
-    -2437.69
+    1005.06,
+    385.02,
+    -2443.34
    ],
    "building": 9823,
    "source": "Overture",
    "sign": {
     "pos": [
-     1005.29,
-     387.65,
-     -2436.87
+     1005.73,
+     387.77,
+     -2442.54
     ],
-    "yaw": -1.638
+    "yaw": -2.441
    }
   },
   {
@@ -4447,9 +4463,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    967.92,
-    383.55,
-    -2318.8
+    983.58,
+    382.85,
+    -2335.34
    ],
    "building": 9799,
    "source": "Overture"
@@ -4460,19 +4476,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    984.02,
-    383.19,
-    -2344.38
+    981.33,
+    383.39,
+    -2347.66
    ],
    "building": 9795,
    "source": "Overture",
    "sign": {
     "pos": [
-     982.98,
-     386.06,
-     -2344.42
+     981.4,
+     386.16,
+     -2346.62
     ],
-    "yaw": 1.63
+    "yaw": -3.074
    }
   },
   {
@@ -4481,9 +4497,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    964.45,
-    384.8,
-    -2357.29
+    963.08,
+    385.02,
+    -2364.4
    ],
    "building": 9809,
    "source": "Overture"
@@ -4494,9 +4510,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    964.45,
-    384.8,
-    -2357.29
+    963.08,
+    385.02,
+    -2364.4
    ],
    "building": 9809,
    "source": "Overture"
@@ -4507,9 +4523,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    964.45,
-    384.8,
-    -2357.29
+    963.08,
+    385.02,
+    -2364.4
    ],
    "building": 9809,
    "source": "Overture"
@@ -4520,9 +4536,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    984.57,
-    384.26,
-    -2385.48
+    984.45,
+    384.23,
+    -2382.35
    ],
    "building": 9807,
    "source": "Overture"
@@ -4533,19 +4549,19 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    984.57,
-    384.26,
-    -2385.48
+    984.45,
+    384.23,
+    -2382.35
    ],
    "building": 9807,
    "source": "Overture",
    "sign": {
     "pos": [
-     983.53,
-     387.09,
-     -2385.51
+     983.61,
+     387.1,
+     -2382.98
     ],
-    "yaw": 1.621
+    "yaw": 0.924
    }
   },
   {
@@ -4554,19 +4570,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1086.19,
-    386.58,
-    -2484.64
+    1079.88,
+    385.62,
+    -2468.42
    ],
    "building": 9899,
    "source": "Overture",
    "sign": {
     "pos": [
-     1085.5,
-     389.32,
-     -2483.84
+     1080.32,
+     388.47,
+     -2469.36
     ],
-    "yaw": 2.001
+    "yaw": -0.436
    }
   },
   {
@@ -4575,9 +4591,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    1067.28,
-    386.64,
-    -2500.03
+    1073.69,
+    386.74,
+    -2497.98
    ],
    "building": 9905,
    "source": "Overture"
@@ -4588,9 +4604,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1086.19,
-    386.58,
-    -2484.64
+    1086.45,
+    386.57,
+    -2484.27
    ],
    "building": 9899,
    "source": "Overture"
@@ -4601,9 +4617,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1063.45,
-    388.02,
-    -2537.82
+    1065.08,
+    388.03,
+    -2540.5
    ],
    "building": 9952,
    "source": "Overture"
@@ -4615,7 +4631,7 @@
    "label": "Service",
    "pos": [
     1249.99,
-    387.66,
+    387.7,
     -2549.5
    ],
    "building": null,
@@ -4627,9 +4643,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1213.84,
-    376.65,
-    -2290.75
+    1213.49,
+    376.69,
+    -2290.99
    ],
    "building": 9370,
    "source": "Overture"
@@ -4641,7 +4657,7 @@
    "label": "Service",
    "pos": [
     1208.4,
-    375.9,
+    375.86,
     -2206.16
    ],
    "building": null,
@@ -4653,9 +4669,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1169.93,
-    376.88,
-    -2183.03
+    1169.54,
+    376.9,
+    -2180.96
    ],
    "building": 9429,
    "source": "Overture"
@@ -4666,9 +4682,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1351.36,
-    379.65,
-    -2176.59
+    1359.59,
+    379.99,
+    -2173.4
    ],
    "building": 9446,
    "source": "Overture"
@@ -4705,9 +4721,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -623.66,
-    403.48,
-    -1403.38
+    -623.84,
+    403.49,
+    -1403.25
    ],
    "building": 9072,
    "source": "Overture"
@@ -4718,9 +4734,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -100.74,
-    367.94,
-    -1087.88
+    -96.77,
+    367.65,
+    -1086.11
    ],
    "building": 9153,
    "source": "Overture"
@@ -4732,7 +4748,7 @@
    "label": "Service",
    "pos": [
     -485.6,
-    384.64,
+    384.22,
     -716.38
    ],
    "building": null,
@@ -4744,9 +4760,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -554.8,
-    386.95,
-    -728.57
+    -562.73,
+    386.9,
+    -724.87
    ],
    "building": 4034,
    "source": "Overture"
@@ -4757,19 +4773,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    -415.85,
-    381.21,
-    -729.47
+    -414.31,
+    381.16,
+    -730.42
    ],
    "building": 4174,
    "source": "Overture",
    "sign": {
     "pos": [
-     -416.92,
-     384.08,
-     -729.68
+     -415.32,
+     384.03,
+     -730.68
     ],
-    "yaw": 0.534
+    "yaw": 1.32
    }
   },
   {
@@ -4778,9 +4794,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -299.2,
-    375.35,
-    -700.73
+    -295.35,
+    375.06,
+    -706.91
    ],
    "building": 4162,
    "source": "Overture"
@@ -4791,9 +4807,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -353.15,
-    378.02,
-    -754.33
+    -359.02,
+    378.5,
+    -761.22
    ],
    "building": 4078,
    "source": "Overture"
@@ -4805,7 +4821,7 @@
    "label": "Coiffeur / Beauté",
    "pos": [
     -378.83,
-    379.53,
+    379.25,
     -734.87
    ],
    "building": null,
@@ -4817,9 +4833,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -206.6,
-    369.43,
-    -780.59
+    -157.22,
+    366.77,
+    -780.71
    ],
    "building": 4129,
    "source": "Overture"
@@ -4830,9 +4846,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -182.8,
-    368.15,
-    -787.74
+    -176.34,
+    367.8,
+    -785.76
    ],
    "building": 4128,
    "source": "Overture"
@@ -4844,7 +4860,7 @@
    "label": "Service",
    "pos": [
     -5.62,
-    361.89,
+    361.78,
     -780.75
    ],
    "building": null,
@@ -4869,19 +4885,19 @@
    "category": "pompiers",
    "label": "Pompiers",
    "pos": [
-    48.47,
-    358.81,
-    -871.8
+    45.69,
+    358.77,
+    -867.89
    ],
    "building": 4124,
    "source": "Overture",
    "sign": {
     "pos": [
-     47.75,
-     361.62,
-     -872.55
+     45.45,
+     361.58,
+     -868.91
     ],
-    "yaw": 1.018
+    "yaw": 0.234
    }
   },
   {
@@ -4891,7 +4907,7 @@
    "label": "Hébergement",
    "pos": [
     9.98,
-    360.72,
+    360.64,
     -812.96
    ],
    "building": null,
@@ -4904,7 +4920,7 @@
    "label": "Service",
    "pos": [
     539.71,
-    352.88,
+    352.82,
     -765.18
    ],
    "building": null,
@@ -4929,17 +4945,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    127.92,
-    370.74,
-    -265.51
+    128.32,
+    370.76,
+    -265.9
    ],
    "building": 6219,
    "source": "Overture",
    "sign": {
     "pos": [
-     124.93,
-     373.51,
-     -264.06
+     125.3,
+     373.52,
+     -264.42
     ],
     "yaw": 0.77
    }
@@ -4950,9 +4966,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    127.92,
-    370.74,
-    -265.51
+    129.59,
+    370.57,
+    -283.07
    ],
    "building": 6219,
    "source": "Overture"
@@ -4963,9 +4979,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    127.92,
-    370.74,
-    -265.51
+    129.59,
+    370.57,
+    -283.07
    ],
    "building": 6219,
    "source": "Overture"
@@ -4976,19 +4992,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    127.92,
-    370.74,
-    -265.51
+    129.59,
+    370.57,
+    -283.07
    ],
    "building": 6219,
    "source": "Overture",
    "sign": {
     "pos": [
-     127.23,
-     373.51,
-     -266.29
+     129.58,
+     373.38,
+     -282.03
     ],
-    "yaw": 0.77
+    "yaw": 3.126
    }
   },
   {
@@ -4997,9 +5013,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    127.92,
-    370.74,
-    -265.51
+    129.59,
+    370.57,
+    -283.07
    ],
    "building": 6219,
    "source": "Overture"
@@ -5010,19 +5026,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    127.92,
-    370.74,
-    -265.51
+    129.59,
+    370.57,
+    -283.07
    ],
    "building": 6219,
    "source": "Overture",
    "sign": {
     "pos": [
-     129.52,
-     373.51,
-     -268.52
+     126.38,
+     373.38,
+     -282.08
     ],
-    "yaw": 0.77
+    "yaw": 3.126
    }
   },
   {
@@ -5031,9 +5047,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    182.55,
-    371.07,
-    -281.48
+    188.77,
+    370.96,
+    -281.0
    ],
    "building": 6245,
    "source": "Overture"
@@ -5044,19 +5060,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    122.72,
-    370.15,
-    -311.63
+    128.35,
+    370.23,
+    -309.78
    ],
    "building": 6228,
    "source": "Overture",
    "sign": {
     "pos": [
-     123.1,
-     372.94,
-     -312.6
+     127.94,
+     373.01,
+     -310.73
     ],
-    "yaw": -0.376
+    "yaw": 0.409
    }
   },
   {
@@ -5066,7 +5082,7 @@
    "label": "Santé",
    "pos": [
     73.24,
-    370.39,
+    370.42,
     -321.34
    ],
    "building": null,
@@ -5078,9 +5094,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    55.02,
-    370.63,
-    -315.35
+    25.01,
+    371.33,
+    -313.46
    ],
    "building": 4534,
    "source": "Overture"
@@ -5091,19 +5107,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    70.39,
-    370.1,
-    -210.32
+    67.09,
+    370.16,
+    -224.04
    ],
    "building": 4541,
    "source": "Overture",
    "sign": {
     "pos": [
-     68.61,
-     372.9,
-     -210.0
+     68.96,
+     372.97,
+     -224.44
     ],
-    "yaw": 0.786
+    "yaw": -2.356
    }
   },
   {
@@ -5112,9 +5128,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    48.87,
-    370.11,
-    -223.33
+    42.31,
+    370.23,
+    -230.36
    ],
    "building": 4542,
    "source": "Overture"
@@ -5125,9 +5141,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -6.94,
-    372.03,
-    -276.47
+    -19.88,
+    372.4,
+    -289.91
    ],
    "building": 4529,
    "source": "Overture"
@@ -5138,9 +5154,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    7.07,
-    370.82,
-    -205.26
+    15.87,
+    370.64,
+    -220.6
    ],
    "building": 4544,
    "source": "Overture"
@@ -5151,9 +5167,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -64.93,
-    372.52,
-    -278.54
+    -38.39,
+    372.39,
+    -270.12
    ],
    "building": 4549,
    "source": "Overture"
@@ -5164,9 +5180,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -64.93,
-    372.52,
-    -278.54
+    -38.39,
+    372.39,
+    -270.12
    ],
    "building": 4549,
    "source": "Overture"
@@ -5178,7 +5194,7 @@
    "label": "Service",
    "pos": [
     57.07,
-    370.63,
+    370.64,
     -334.66
    ],
    "building": null,
@@ -5190,9 +5206,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    27.25,
-    361.52,
-    -687.12
+    -30.43,
+    363.96,
+    -681.9
    ],
    "building": 4137,
    "source": "Overture"
@@ -5203,9 +5219,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    107.05,
-    360.63,
-    -632.74
+    107.22,
+    360.67,
+    -632.28
    ],
    "building": 6456,
    "source": "Overture"
@@ -5216,9 +5232,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    107.05,
-    360.63,
-    -632.74
+    107.22,
+    360.67,
+    -632.28
    ],
    "building": 6456,
    "source": "Overture"
@@ -5230,7 +5246,7 @@
    "label": "Service",
    "pos": [
     -167.22,
-    374.76,
+    374.77,
     -445.44
    ],
    "building": null,
@@ -5242,9 +5258,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -193.67,
-    374.66,
-    -508.18
+    -192.0,
+    374.67,
+    -508.15
    ],
    "building": 4376,
    "source": "Overture"
@@ -5255,9 +5271,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -395.36,
-    376.91,
-    -544.58
+    -378.22,
+    376.9,
+    -540.61
    ],
    "building": 4273,
    "source": "Overture"
@@ -5268,19 +5284,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    -387.21,
-    376.42,
-    -574.74
+    -388.2,
+    376.44,
+    -574.96
    ],
    "building": 4247,
    "source": "Overture",
    "sign": {
     "pos": [
-     -387.06,
-     379.2,
-     -575.78
+     -387.97,
+     379.21,
+     -575.97
     ],
-    "yaw": 0.122
+    "yaw": -0.218
    }
   },
   {
@@ -5289,9 +5305,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -396.2,
-    378.39,
-    -664.84
+    -390.73,
+    378.21,
+    -665.66
    ],
    "building": 4164,
    "source": "Overture"
@@ -5302,9 +5318,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -356.1,
-    361.18,
-    -278.16
+    -355.86,
+    361.21,
+    -278.19
    ],
    "building": 4740,
    "source": "Overture"
@@ -5315,9 +5331,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -296.91,
+    -295.45,
     376.3,
-    -437.46
+    -434.57
    ],
    "building": 4350,
    "source": "Overture"
@@ -5328,9 +5344,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -271.76,
-    374.88,
-    -355.55
+    -249.79,
+    375.72,
+    -351.39
    ],
    "building": 4790,
    "source": "Overture"
@@ -5341,19 +5357,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -85.92,
-    372.9,
-    -419.49
+    -80.63,
+    372.78,
+    -430.35
    ],
    "building": 4362,
    "source": "Overture",
    "sign": {
     "pos": [
-     -86.86,
-     375.72,
-     -419.93
+     -81.63,
+     375.61,
+     -430.04
     ],
-    "yaw": 1.089
+    "yaw": 1.874
    }
   },
   {
@@ -5363,7 +5379,7 @@
    "label": "Service",
    "pos": [
     -126.11,
-    373.42,
+    373.39,
     -377.32
    ],
    "building": null,
@@ -5375,9 +5391,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -210.92,
-    375.33,
-    -285.93
+    -217.05,
+    374.95,
+    -282.1
    ],
    "building": 4514,
    "source": "Overture"
@@ -5388,9 +5404,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -179.63,
-    375.29,
-    -299.38
+    -171.57,
+    374.78,
+    -298.48
    ],
    "building": 4511,
    "source": "Overture"
@@ -5401,9 +5417,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -179.63,
-    375.29,
-    -299.38
+    -171.57,
+    374.78,
+    -298.48
    ],
    "building": 4511,
    "source": "Overture"
@@ -5414,9 +5430,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -177.19,
-    374.71,
-    -284.57
+    -177.86,
+    374.67,
+    -287.03
    ],
    "building": 4512,
    "source": "Overture"
@@ -5427,9 +5443,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -168.25,
-    374.45,
-    -270.38
+    -167.35,
+    374.43,
+    -268.04
    ],
    "building": 4513,
    "source": "Overture"
@@ -5440,9 +5456,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -128.97,
-    372.15,
-    -173.93
+    -128.34,
+    372.08,
+    -173.04
    ],
    "building": 4665,
    "source": "Overture"
@@ -5453,9 +5469,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -128.97,
-    372.15,
-    -173.93
+    -128.34,
+    372.08,
+    -173.04
    ],
    "building": 4665,
    "source": "Overture"
@@ -5466,9 +5482,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -128.97,
-    372.15,
-    -173.93
+    -128.34,
+    372.08,
+    -173.04
    ],
    "building": 4665,
    "source": "Overture"
@@ -5479,19 +5495,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -109.38,
-    368.66,
-    -105.67
+    -109.9,
+    368.2,
+    -102.64
    ],
    "building": 4625,
    "source": "Overture",
    "sign": {
     "pos": [
-     -110.42,
-     371.49,
-     -105.76
+     -110.61,
+     371.11,
+     -103.4
     ],
-    "yaw": 1.506
+    "yaw": 0.762
    }
   },
   {
@@ -5500,9 +5516,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -130.48,
-    365.44,
-    -99.32
+    -130.58,
+    365.07,
+    -99.35
    ],
    "building": 4643,
    "source": "Overture"
@@ -5513,19 +5529,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -106.11,
-    372.25,
-    -157.7
+    -114.12,
+    371.77,
+    -152.32
    ],
    "building": 4609,
    "source": "Overture",
    "sign": {
     "pos": [
-     -105.54,
-     375.06,
-     -156.83
+     -113.18,
+     374.57,
+     -151.86
     ],
-    "yaw": -2.567
+    "yaw": -2.026
    }
   },
   {
@@ -5534,17 +5550,17 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    -104.29,
-    370.15,
-    -120.2
+    -104.35,
+    370.01,
+    -120.37
    ],
    "building": 4623,
    "source": "Overture",
    "sign": {
     "pos": [
-     -103.27,
-     372.99,
-     -119.99
+     -103.32,
+     372.9,
+     -120.47
     ],
     "yaw": -1.472
    }
@@ -5555,9 +5571,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -86.55,
-    368.25,
-    -82.25
+    -82.71,
+    368.21,
+    -82.17
    ],
    "building": 4631,
    "source": "Overture"
@@ -5568,9 +5584,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -154.84,
-    359.92,
-    -77.16
+    -152.04,
+    359.58,
+    -76.23
    ],
    "building": 4640,
    "source": "Overture"
@@ -5581,19 +5597,19 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    -138.73,
-    362.63,
-    -81.96
+    -144.4,
+    359.9,
+    -75.67
    ],
    "building": 4949,
    "source": "Overture",
    "sign": {
     "pos": [
-     -137.58,
-     365.49,
-     -81.8
+     -143.4,
+     362.84,
+     -75.38
     ],
-    "yaw": -3.079
+    "yaw": -1.859
    }
   },
   {
@@ -5602,16 +5618,16 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    -122.37,
-    363.98,
-    -67.69
+    -121.77,
+    362.81,
+    -67.86
    ],
    "building": 4950,
    "source": "Overture",
    "sign": {
     "pos": [
      -122.3,
-     366.78,
+     365.55,
      -68.75
     ],
     "yaw": 0.538
@@ -5623,19 +5639,19 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    -124.68,
-    361.85,
-    -55.71
+    -127.46,
+    361.95,
+    -63.7
    ],
    "building": 4947,
    "source": "Overture",
    "sign": {
     "pos": [
-     -125.9,
-     364.65,
-     -54.66
+     -125.62,
+     364.95,
+     -63.2
     ],
-    "yaw": 1.376
+    "yaw": -2.826
    }
   },
   {
@@ -5644,19 +5660,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -124.68,
-    361.85,
-    -55.71
+    -127.46,
+    361.95,
+    -63.7
    ],
    "building": 4947,
    "source": "Overture",
    "sign": {
     "pos": [
-     -125.28,
-     364.65,
-     -57.8
+     -128.66,
+     364.95,
+     -62.21
     ],
-    "yaw": 1.376
+    "yaw": -2.826
    }
   },
   {
@@ -5665,9 +5681,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -117.24,
-    362.59,
-    -50.14
+    -114.75,
+    362.93,
+    -45.11
    ],
    "building": 4943,
    "source": "Overture"
@@ -5678,17 +5694,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -109.9,
-    365.5,
-    -67.28
+    -110.58,
+    364.12,
+    -67.14
    ],
    "building": 4951,
    "source": "Overture",
    "sign": {
     "pos": [
-     -109.52,
-     368.39,
-     -66.31
+     -110.36,
+     366.95,
+     -66.12
     ],
     "yaw": -2.923
    }
@@ -5699,9 +5715,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -112.99,
-    363.15,
-    -43.67
+    -109.47,
+    362.59,
+    -38.14
    ],
    "building": 4960,
    "source": "Overture"
@@ -5712,9 +5728,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -107.13,
-    363.15,
-    -34.21
+    -105.92,
+    362.13,
+    -32.05
    ],
    "building": 4963,
    "source": "Overture"
@@ -5725,9 +5741,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -107.13,
-    363.15,
-    -34.21
+    -105.92,
+    362.13,
+    -32.05
    ],
    "building": 4963,
    "source": "Overture"
@@ -5738,9 +5754,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -107.13,
-    363.15,
-    -34.21
+    -105.92,
+    362.13,
+    -32.05
    ],
    "building": 4963,
    "source": "Overture"
@@ -5751,9 +5767,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -107.13,
-    363.15,
-    -34.21
+    -105.92,
+    362.13,
+    -32.05
    ],
    "building": 4963,
    "source": "Overture"
@@ -5765,7 +5781,7 @@
    "label": "Restaurant",
    "pos": [
     -414.68,
-    346.85,
+    346.78,
     -117.85
    ],
    "building": null,
@@ -5777,9 +5793,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -312.33,
-    357.07,
-    -174.06
+    -304.36,
+    357.59,
+    -168.52
    ],
    "building": 4710,
    "source": "Overture"
@@ -5790,9 +5806,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    -303.26,
-    344.86,
-    3.45
+    -281.19,
+    344.5,
+    29.41
    ],
    "building": 4889,
    "source": "Overture"
@@ -5803,9 +5819,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -132.87,
-    354.55,
-    32.54
+    -134.55,
+    354.56,
+    30.39
    ],
    "building": 4909,
    "source": "Overture"
@@ -5816,9 +5832,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -128.97,
-    355.44,
-    24.62
+    -134.69,
+    354.69,
+    25.45
    ],
    "building": 4930,
    "source": "Overture"
@@ -5829,9 +5845,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -128.97,
-    355.44,
-    24.62
+    -134.69,
+    354.69,
+    25.45
    ],
    "building": 4930,
    "source": "Overture"
@@ -5842,19 +5858,19 @@
    "category": "bibliotheque",
    "label": "Bibliothèque",
    "pos": [
-    -102.07,
-    357.19,
-    38.18
+    -111.97,
+    354.31,
+    47.71
    ],
    "building": 4907,
    "source": "Overture",
    "sign": {
     "pos": [
-     -102.62,
-     359.98,
-     39.06
+     -111.25,
+     357.45,
+     46.96
     ],
-    "yaw": 2.577
+    "yaw": -0.758
    }
   },
   {
@@ -5876,9 +5892,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    -77.29,
-    345.56,
-    163.68
+    -78.14,
+    345.99,
+    158.97
    ],
    "building": 5206,
    "source": "Overture"
@@ -5889,16 +5905,16 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -90.48,
-    341.48,
-    248.77
+    -90.43,
+    341.4,
+    248.49
    ],
    "building": 5287,
    "source": "Overture",
    "sign": {
     "pos": [
      -91.46,
-     344.35,
+     344.29,
      248.41
     ],
     "yaw": 1.493
@@ -5910,9 +5926,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    42.79,
-    354.86,
-    138.49
+    20.91,
+    352.98,
+    150.51
    ],
    "building": 5198,
    "source": "Overture"
@@ -5923,9 +5939,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    11.3,
-    349.33,
-    186.88
+    28.17,
+    349.36,
+    194.08
    ],
    "building": 5313,
    "source": "Overture"
@@ -5936,19 +5952,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    11.3,
-    349.33,
-    186.88
+    28.17,
+    349.36,
+    194.08
    ],
    "building": 5313,
    "source": "Overture",
    "sign": {
     "pos": [
-     10.9,
-     351.93,
-     187.84
+     27.22,
+     352.09,
+     194.48
     ],
-    "yaw": 2.759
+    "yaw": 1.97
    }
   },
   {
@@ -5957,9 +5973,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    77.84,
-    354.85,
-    144.95
+    77.79,
+    354.93,
+    144.9
    ],
    "building": 5197,
    "source": "Overture"
@@ -5970,9 +5986,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    314.2,
-    362.52,
-    180.3
+    311.12,
+    362.7,
+    205.48
    ],
    "building": 5378,
    "source": "Overture"
@@ -5996,19 +6012,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    274.59,
-    364.69,
-    96.31
+    273.2,
+    364.76,
+    95.26
    ],
    "building": 5400,
    "source": "Overture",
    "sign": {
     "pos": [
-     275.38,
-     367.52,
-     95.62
+     274.19,
+     367.56,
+     94.95
     ],
-    "yaw": -0.482
+    "yaw": -1.264
    }
   },
   {
@@ -6017,9 +6033,9 @@
    "category": "patrimoine",
    "label": "Patrimoine",
    "pos": [
-    316.43,
-    363.32,
-    122.62
+    320.29,
+    365.23,
+    71.6
    ],
    "building": 5394,
    "source": "Overture"
@@ -6030,9 +6046,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    296.13,
-    365.16,
-    73.15
+    297.82,
+    365.32,
+    66.66
    ],
    "building": 5592,
    "source": "Overture"
@@ -6044,7 +6060,7 @@
    "label": "Service",
    "pos": [
     241.86,
-    365.56,
+    365.59,
     76.67
    ],
    "building": null,
@@ -6056,9 +6072,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    289.03,
+    288.57,
     366.23,
-    26.27
+    26.31
    ],
    "building": 5586,
    "source": "Overture"
@@ -6069,9 +6085,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    58.16,
+    58.12,
     359.92,
-    73.34
+    72.72
    ],
    "building": 5168,
    "source": "Overture"
@@ -6082,9 +6098,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    58.16,
+    58.12,
     359.92,
-    73.34
+    72.72
    ],
    "building": 5168,
    "source": "Overture"
@@ -6095,9 +6111,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    58.16,
+    58.12,
     359.92,
-    73.34
+    72.72
    ],
    "building": 5168,
    "source": "Overture"
@@ -6108,9 +6124,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    58.16,
+    58.12,
     359.92,
-    73.34
+    72.72
    ],
    "building": 5168,
    "source": "Overture"
@@ -6121,9 +6137,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    48.28,
-    357.62,
-    104.42
+    47.63,
+    357.64,
+    104.08
    ],
    "building": 5190,
    "source": "Overture"
@@ -6135,7 +6151,7 @@
    "label": "Service",
    "pos": [
     64.12,
-    358.94,
+    358.68,
     83.06
    ],
    "building": null,
@@ -6147,9 +6163,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    58.16,
-    359.92,
-    73.34
+    53.43,
+    358.99,
+    82.37
    ],
    "building": 5168,
    "source": "Overture"
@@ -6160,19 +6176,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -57.83,
-    355.82,
-    87.43
+    -58.85,
+    355.32,
+    88.03
    ],
    "building": 5233,
    "source": "Overture",
    "sign": {
     "pos": [
-     -57.11,
-     358.73,
-     88.2
+     -58.31,
+     358.08,
+     88.92
     ],
-    "yaw": -2.774
+    "yaw": -2.597
    }
   },
   {
@@ -6181,9 +6197,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -41.03,
-    359.7,
-    63.16
+    -47.38,
+    359.69,
+    57.78
    ],
    "building": 5156,
    "source": "Overture"
@@ -6194,19 +6210,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    13.91,
-    365.52,
-    24.98
+    21.47,
+    365.11,
+    19.14
    ],
    "building": 5101,
    "source": "Overture",
    "sign": {
     "pos": [
-     11.09,
-     368.34,
-     23.84
+     20.2,
+     367.9,
+     22.26
     ],
-    "yaw": -0.049
+    "yaw": 1.5
    }
   },
   {
@@ -6215,19 +6231,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    13.91,
-    365.52,
-    24.98
+    10.16,
+    365.24,
+    24.32
    ],
    "building": 5101,
    "source": "Overture",
    "sign": {
     "pos": [
-     14.29,
-     368.34,
-     24.0
+     10.95,
+     368.0,
+     23.65
     ],
-    "yaw": -0.049
+    "yaw": -0.871
    }
   },
   {
@@ -6236,9 +6252,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    13.91,
-    365.52,
-    24.98
+    10.16,
+    365.24,
+    24.32
    ],
    "building": 5101,
    "source": "Overture"
@@ -6249,19 +6265,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    13.91,
-    365.52,
-    24.98
+    10.16,
+    365.24,
+    24.32
    ],
    "building": 5101,
    "source": "Overture",
    "sign": {
     "pos": [
-     17.48,
-     368.34,
-     24.16
+     13.01,
+     368.0,
+     26.1
     ],
-    "yaw": -0.049
+    "yaw": -0.871
    }
   },
   {
@@ -6270,9 +6286,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -28.07,
-    365.8,
-    21.86
+    -28.08,
+    364.8,
+    21.88
    ],
    "building": 5113,
    "source": "Overture"
@@ -6283,19 +6299,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -42.81,
-    364.97,
-    20.39
+    -45.57,
+    364.05,
+    21.1
    ],
    "building": 5130,
    "source": "Overture",
    "sign": {
     "pos": [
-     -42.04,
-     367.81,
-     21.1
+     -45.38,
+     366.88,
+     22.12
     ],
-    "yaw": -2.557
+    "yaw": -2.952
    }
   },
   {
@@ -6304,19 +6320,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -21.79,
-    366.52,
-    16.46
+    -24.14,
+    365.21,
+    18.29
    ],
    "building": 5114,
    "source": "Overture",
    "sign": {
     "pos": [
-     -22.46,
-     369.24,
-     15.67
+     -24.13,
+     368.18,
+     17.25
     ],
-    "yaw": 0.78
+    "yaw": -0.01
    }
   },
   {
@@ -6325,9 +6341,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -21.79,
-    366.52,
-    16.46
+    -24.14,
+    365.21,
+    18.29
    ],
    "building": 5114,
    "source": "Overture"
@@ -6338,19 +6354,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    -24.95,
-    367.56,
-    -5.32
+    -28.75,
+    366.96,
+    -6.42
    ],
    "building": 4991,
    "source": "Overture",
    "sign": {
     "pos": [
-     -25.29,
-     370.35,
-     -4.33
+     -28.3,
+     369.79,
+     -5.48
     ],
-    "yaw": 2.793
+    "yaw": -2.696
    }
   },
   {
@@ -6359,9 +6375,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -30.29,
-    368.17,
-    -27.23
+    -19.86,
+    368.64,
+    -41.83
    ],
    "building": 5006,
    "source": "Overture"
@@ -6372,9 +6388,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -30.29,
-    368.17,
-    -27.23
+    -19.86,
+    368.64,
+    -41.83
    ],
    "building": 5006,
    "source": "Overture"
@@ -6385,19 +6401,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    -17.69,
-    368.6,
-    -40.58
+    -15.74,
+    368.53,
+    -38.7
    ],
    "building": 5005,
    "source": "Overture",
    "sign": {
     "pos": [
-     -18.33,
-     371.4,
-     -39.75
+     -16.77,
+     371.35,
+     -38.54
     ],
-    "yaw": 2.505
+    "yaw": 1.722
    }
   },
   {
@@ -6406,9 +6422,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -7.25,
-    368.07,
-    -16.97
+    -5.16,
+    368.11,
+    -29.22
    ],
    "building": 5002,
    "source": "Overture"
@@ -6419,9 +6435,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    2.1,
-    368.08,
-    -25.69
+    1.51,
+    367.98,
+    -26.93
    ],
    "building": 5062,
    "source": "Overture"
@@ -6432,9 +6448,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    2.1,
-    368.08,
-    -25.69
+    1.51,
+    367.98,
+    -26.93
    ],
    "building": 5062,
    "source": "Overture"
@@ -6445,17 +6461,17 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    2.1,
-    368.08,
-    -25.69
+    1.51,
+    367.98,
+    -26.93
    ],
    "building": 5062,
    "source": "Overture",
    "sign": {
     "pos": [
-     3.08,
-     370.91,
-     -26.03
+     2.45,
+     370.81,
+     -27.37
     ],
     "yaw": -1.127
    }
@@ -6466,9 +6482,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -8.06,
-    368.38,
-    -32.89
+    -4.31,
+    368.06,
+    -27.87
    ],
    "building": 5003,
    "source": "Overture"
@@ -6479,17 +6495,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -3.96,
-    368.34,
-    -35.25
+    -4.53,
+    368.27,
+    -35.9
    ],
    "building": 5004,
    "source": "Overture",
    "sign": {
     "pos": [
-     -5.06,
-     371.16,
-     -38.17
+     -5.78,
+     371.09,
+     -39.03
     ],
     "yaw": -0.877
    }
@@ -6500,17 +6516,17 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -3.96,
-    368.34,
-    -35.25
+    -4.02,
+    368.25,
+    -35.28
    ],
    "building": 5004,
    "source": "Overture",
    "sign": {
     "pos": [
-     -3.01,
-     371.16,
-     -35.7
+     -3.22,
+     371.08,
+     -35.95
     ],
     "yaw": -0.877
    }
@@ -6521,17 +6537,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -3.96,
-    368.34,
-    -35.25
+    -4.02,
+    368.25,
+    -35.28
    ],
    "building": 5004,
    "source": "Overture",
    "sign": {
     "pos": [
-     -0.97,
-     371.16,
-     -33.24
+     -1.17,
+     371.08,
+     -33.49
     ],
     "yaw": -0.877
    }
@@ -6542,17 +6558,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    0.21,
-    368.2,
-    -29.5
+    -0.42,
+    368.09,
+    -30.64
    ],
    "building": 5060,
    "source": "Overture",
    "sign": {
     "pos": [
-     1.06,
-     371.02,
-     -30.1
+     0.49,
+     370.91,
+     -31.14
     ],
     "yaw": -1.067
    }
@@ -6563,19 +6579,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1.86,
-    367.68,
-    -8.76
+    4.62,
+    367.6,
+    -14.05
    ],
    "building": 5072,
    "source": "Overture",
    "sign": {
     "pos": [
-     3.51,
-     370.45,
-     -9.89
+     6.5,
+     370.39,
+     -13.72
     ],
-    "yaw": -2.0
+    "yaw": -2.739
    }
   },
   {
@@ -6584,19 +6600,19 @@
    "category": "boucherie",
    "label": "Boucherie",
    "pos": [
-    18.16,
-    367.1,
-    -9.77
+    20.55,
+    366.48,
+    0.24
    ],
    "building": 5073,
    "source": "Overture",
    "sign": {
     "pos": [
-     17.9,
-     369.92,
-     -8.77
+     21.59,
+     369.27,
+     0.24
     ],
-    "yaw": 2.826
+    "yaw": -1.573
    }
   },
   {
@@ -6605,19 +6621,19 @@
    "category": "boucherie",
    "label": "Boucherie",
    "pos": [
-    1.86,
-    367.68,
-    -8.76
+    4.62,
+    367.6,
+    -14.05
    ],
    "building": 5072,
    "source": "Overture",
    "sign": {
     "pos": [
-     2.18,
-     370.45,
-     -6.98
+     3.55,
+     370.39,
+     -12.47
     ],
-    "yaw": -2.0
+    "yaw": -2.739
    }
   },
   {
@@ -6626,9 +6642,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    39.83,
-    365.64,
-    10.53
+    37.1,
+    365.79,
+    7.62
    ],
    "building": 5102,
    "source": "Overture"
@@ -6639,9 +6655,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    24.78,
-    366.05,
-    9.12
+    25.42,
+    366.47,
+    -0.63
    ],
    "building": 5103,
    "source": "Overture"
@@ -6652,19 +6668,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    39.72,
-    365.93,
-    3.8
+    49.68,
+    366.74,
+    -7.25
    ],
    "building": 5104,
    "source": "Overture",
    "sign": {
     "pos": [
-     39.44,
-     368.76,
-     1.99
+     50.07,
+     369.54,
+     -5.38
     ],
-    "yaw": -0.815
+    "yaw": 2.355
    }
   },
   {
@@ -6673,19 +6689,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    39.72,
-    365.93,
-    3.8
+    49.68,
+    366.74,
+    -7.25
    ],
    "building": 5104,
    "source": "Overture",
    "sign": {
     "pos": [
-     41.64,
-     368.76,
-     4.32
+     47.81,
+     369.54,
+     -7.65
     ],
-    "yaw": -0.815
+    "yaw": 2.355
    }
   },
   {
@@ -6694,19 +6710,19 @@
    "category": "pharmacie",
    "label": "Pharmacie",
    "pos": [
-    68.57,
-    366.76,
-    -7.64
+    73.01,
+    366.84,
+    -7.66
    ],
    "building": 5080,
    "source": "Overture",
    "sign": {
     "pos": [
-     68.56,
-     369.56,
-     -6.6
+     72.94,
+     369.64,
+     -6.63
     ],
-    "yaw": -3.137
+    "yaw": 3.079
    }
   },
   {
@@ -6715,9 +6731,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    68.57,
-    366.76,
-    -7.64
+    73.01,
+    366.84,
+    -7.66
    ],
    "building": 5080,
    "source": "Overture"
@@ -6728,19 +6744,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    97.11,
-    366.29,
-    6.5
+    97.36,
+    365.56,
+    8.66
    ],
    "building": 5517,
    "source": "Overture",
    "sign": {
     "pos": [
-     97.84,
-     369.09,
-     5.68
+     97.67,
+     368.44,
+     7.67
     ],
-    "yaw": -1.724
+    "yaw": -0.303
    }
   },
   {
@@ -6749,9 +6765,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    97.11,
-    366.29,
-    6.5
+    97.36,
+    365.56,
+    8.66
    ],
    "building": 5517,
    "source": "Overture"
@@ -6762,19 +6778,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    72.12,
-    366.81,
-    -11.08
+    79.16,
+    366.9,
+    -11.26
    ],
    "building": 5077,
    "source": "Overture",
    "sign": {
     "pos": [
-     72.09,
-     369.59,
-     -12.12
+     78.36,
+     369.7,
+     -11.93
     ],
-    "yaw": -0.04
+    "yaw": 0.874
    }
   },
   {
@@ -6783,9 +6799,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    60.12,
-    367.25,
-    -20.59
+    60.9,
+    367.31,
+    -31.12
    ],
    "building": 5076,
    "source": "Overture"
@@ -6796,9 +6812,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    60.12,
-    367.25,
-    -20.59
+    60.9,
+    367.31,
+    -31.12
    ],
    "building": 5076,
    "source": "Overture"
@@ -6809,9 +6825,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    60.12,
-    367.25,
-    -20.59
+    60.9,
+    367.31,
+    -31.12
    ],
    "building": 5076,
    "source": "Overture"
@@ -6822,9 +6838,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    57.51,
-    367.16,
-    -19.5
+    57.35,
+    366.79,
+    -15.65
    ],
    "building": 5075,
    "source": "Overture"
@@ -6835,19 +6851,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    36.48,
-    366.76,
-    -11.97
+    31.24,
+    366.81,
+    -12.29
    ],
    "building": 5069,
    "source": "Overture",
    "sign": {
     "pos": [
-     36.56,
-     369.57,
-     -13.01
+     31.89,
+     369.62,
+     -13.1
     ],
-    "yaw": -0.013
+    "yaw": -0.672
    }
   },
   {
@@ -6856,9 +6872,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    63.87,
-    367.97,
-    -55.55
+    63.27,
+    367.79,
+    -47.78
    ],
    "building": 5043,
    "source": "Overture"
@@ -6869,9 +6885,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    63.87,
-    367.97,
-    -55.55
+    63.27,
+    367.79,
+    -47.78
    ],
    "building": 5043,
    "source": "Overture"
@@ -6882,9 +6898,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    40.05,
-    368.19,
-    -77.24
+    40.58,
+    368.18,
+    -77.67
    ],
    "building": 5036,
    "source": "Overture"
@@ -6895,19 +6911,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    10.23,
-    368.51,
-    -80.45
+    18.04,
+    368.29,
+    -73.8
    ],
    "building": 4581,
    "source": "Overture",
    "sign": {
     "pos": [
-     10.92,
-     371.31,
-     -81.23
+     17.33,
+     371.12,
+     -74.57
     ],
-    "yaw": -0.821
+    "yaw": 0.739
    }
   },
   {
@@ -6916,19 +6932,19 @@
    "category": "pharmacie",
    "label": "Pharmacie",
    "pos": [
-    7.57,
-    368.49,
-    -64.71
+    2.87,
+    368.54,
+    -58.77
    ],
    "building": 5020,
    "source": "Overture",
    "sign": {
     "pos": [
-     6.73,
-     371.29,
-     -65.32
+     2.77,
+     371.34,
+     -59.8
     ],
-    "yaw": 0.957
+    "yaw": 0.091
    }
   },
   {
@@ -6937,9 +6953,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    39.94,
-    368.22,
-    -82.31
+    16.03,
+    368.33,
+    -74.7
    ],
    "building": 5035,
    "source": "Overture"
@@ -6950,9 +6966,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    8.68,
-    368.47,
-    -66.87
+    5.42,
+    368.52,
+    -61.8
    ],
    "building": 5032,
    "source": "Overture"
@@ -6963,19 +6979,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -4.61,
-    368.59,
-    -48.08
+    -20.32,
+    368.74,
+    -50.26
    ],
    "building": 5022,
    "source": "Overture",
    "sign": {
     "pos": [
-     -6.42,
-     371.39,
-     -47.4
+     -20.94,
+     371.55,
+     -52.06
     ],
-    "yaw": 0.926
+    "yaw": -0.664
    }
   },
   {
@@ -6984,19 +7000,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    -4.61,
-    368.59,
-    -48.08
+    -0.29,
+    368.56,
+    -54.29
    ],
    "building": 5022,
    "source": "Overture",
    "sign": {
     "pos": [
-     -4.5,
-     371.39,
-     -49.96
+     -1.38,
+     371.36,
+     -55.86
     ],
-    "yaw": 0.926
+    "yaw": 1.603
    }
   },
   {
@@ -7005,9 +7021,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1.68,
-    368.56,
-    -56.42
+    3.96,
+    368.54,
+    -60.06
    ],
    "building": 5021,
    "source": "Overture"
@@ -7018,19 +7034,19 @@
    "category": "bar",
    "label": "Bar / Café",
    "pos": [
-    1.68,
-    368.56,
-    -56.42
+    3.96,
+    368.54,
+    -60.06
    ],
    "building": 5021,
    "source": "Overture",
    "sign": {
     "pos": [
-     0.83,
-     371.36,
-     -57.03
+     2.92,
+     371.34,
+     -59.98
     ],
-    "yaw": 0.944
+    "yaw": 1.655
    }
   },
   {
@@ -7040,7 +7056,7 @@
    "label": "Commerce",
    "pos": [
     -30.07,
-    368.85,
+    368.83,
     -58.23
    ],
    "building": null,
@@ -7052,19 +7068,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -35.93,
-    368.09,
-    -29.79
+    -22.88,
+    368.7,
+    -43.92
    ],
    "building": 5007,
    "source": "Overture",
    "sign": {
     "pos": [
-     -35.45,
-     370.91,
-     -30.71
+     -23.9,
+     371.51,
+     -43.69
     ],
-    "yaw": -0.425
+    "yaw": 1.797
    }
   },
   {
@@ -7073,19 +7089,19 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    -33.27,
-    368.83,
-    -51.0
+    -37.53,
+    368.84,
+    -52.93
    ],
    "building": 5012,
    "source": "Overture",
    "sign": {
     "pos": [
-     -33.77,
+     -37.22,
      371.64,
-     -50.09
+     -51.94
     ],
-    "yaw": 2.637
+    "yaw": -2.847
    }
   },
   {
@@ -7094,19 +7110,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    -53.79,
-    367.41,
-    -37.93
+    -41.96,
+    368.89,
+    -55.21
    ],
    "building": 5014,
    "source": "Overture",
    "sign": {
     "pos": [
-     -53.59,
-     370.34,
-     -38.96
+     -42.94,
+     371.71,
+     -54.89
     ],
-    "yaw": -0.42
+    "yaw": 1.887
    }
   },
   {
@@ -7115,9 +7131,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -53.79,
-    367.41,
-    -37.93
+    -41.96,
+    368.89,
+    -55.21
    ],
    "building": 5014,
    "source": "Overture"
@@ -7128,9 +7144,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -65.22,
-    367.91,
-    -54.7
+    -69.67,
+    366.43,
+    -45.06
    ],
    "building": 5015,
    "source": "Overture"
@@ -7141,9 +7157,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -64.66,
-    368.33,
-    -60.87
+    -67.42,
+    368.62,
+    -65.64
    ],
    "building": 5019,
    "source": "Overture"
@@ -7154,19 +7170,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -76.65,
-    368.63,
-    -81.15
+    -66.61,
+    369.18,
+    -82.37
    ],
    "building": 4588,
    "source": "Overture",
    "sign": {
     "pos": [
-     -77.44,
-     371.59,
-     -83.45
+     -68.07,
+     371.94,
+     -81.15
     ],
-    "yaw": -0.89
+    "yaw": 1.274
    }
   },
   {
@@ -7176,7 +7192,7 @@
    "label": "Banque",
    "pos": [
     -38.15,
-    369.41,
+    369.32,
     -78.78
    ],
    "building": null,
@@ -7189,7 +7205,7 @@
    "label": "Sport",
    "pos": [
     -34.6,
-    369.43,
+    369.37,
     -88.13
    ],
    "building": null,
@@ -7201,19 +7217,19 @@
    "category": "supermarche",
    "label": "Supermarché",
    "pos": [
-    -76.65,
-    368.63,
-    -81.15
+    -69.19,
+    368.61,
+    -78.91
    ],
    "building": 4588,
    "source": "Overture",
    "sign": {
     "pos": [
-     -75.42,
-     371.59,
-     -80.96
+     -67.45,
+     371.44,
+     -79.7
     ],
-    "yaw": -0.89
+    "yaw": -0.151
    }
   },
   {
@@ -7222,17 +7238,17 @@
    "category": "supermarche",
    "label": "Supermarché",
    "pos": [
-    -68.86,
-    369.79,
-    -88.93
+    -66.73,
+    369.78,
+    -88.29
    ],
    "building": 4589,
    "source": "Overture",
    "sign": {
     "pos": [
-     -71.65,
+     -69.49,
      372.66,
-     -90.86
+     -90.21
     ],
     "yaw": -0.294
    }
@@ -7243,17 +7259,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -68.86,
-    369.79,
-    -88.93
+    -66.73,
+    369.78,
+    -88.29
    ],
    "building": 4589,
    "source": "Overture",
    "sign": {
     "pos": [
-     -68.59,
+     -66.43,
      372.66,
-     -89.94
+     -89.28
     ],
     "yaw": -0.294
    }
@@ -7264,17 +7280,17 @@
    "category": "boucherie",
    "label": "Boucherie",
    "pos": [
-    -68.86,
-    369.79,
-    -88.93
+    -66.73,
+    369.78,
+    -88.29
    ],
    "building": 4589,
    "source": "Overture",
    "sign": {
     "pos": [
-     -65.52,
+     -63.36,
      372.66,
-     -89.01
+     -88.35
     ],
     "yaw": -0.294
    }
@@ -7285,9 +7301,9 @@
    "category": "boucherie",
    "label": "Boucherie",
    "pos": [
-    -57.09,
-    370.74,
-    -113.76
+    -57.81,
+    370.79,
+    -114.51
    ],
    "building": 4591,
    "source": "Overture",
@@ -7306,9 +7322,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -53.32,
-    370.9,
-    -126.4
+    -53.33,
+    370.87,
+    -126.41
    ],
    "building": 4592,
    "source": "Overture"
@@ -7319,9 +7335,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -53.32,
-    370.9,
-    -126.4
+    -53.33,
+    370.87,
+    -126.41
    ],
    "building": 4592,
    "source": "Overture"
@@ -7332,9 +7348,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -53.32,
-    370.9,
-    -126.4
+    -53.33,
+    370.87,
+    -126.41
    ],
    "building": 4592,
    "source": "Overture"
@@ -7345,16 +7361,16 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    -53.32,
-    370.9,
-    -126.4
+    -53.33,
+    370.87,
+    -126.41
    ],
    "building": 4592,
    "source": "Overture",
    "sign": {
     "pos": [
      -54.28,
-     373.77,
+     373.75,
      -126.0
     ],
     "yaw": 1.976
@@ -7367,7 +7383,7 @@
    "label": "Commerce",
    "pos": [
     -24.97,
-    369.3,
+    369.29,
     -104.52
    ],
    "building": null,
@@ -7380,7 +7396,7 @@
    "label": "Service",
    "pos": [
     -25.73,
-    369.35,
+    369.31,
     -100.01
    ],
    "building": null,
@@ -7392,19 +7408,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    -25.41,
-    369.55,
-    -117.32
+    -9.22,
+    369.16,
+    -122.55
    ],
    "building": 4587,
    "source": "Overture",
    "sign": {
     "pos": [
-     -24.71,
-     372.37,
-     -118.09
+     -10.0,
+     371.97,
+     -121.86
     ],
-    "yaw": -0.807
+    "yaw": 2.289
    }
   },
   {
@@ -7413,9 +7429,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    7.07,
-    370.82,
-    -205.26
+    15.87,
+    370.64,
+    -220.6
    ],
    "building": 4544,
    "source": "Overture"
@@ -7426,19 +7442,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    26.13,
+    370.25,
+    -212.49
    ],
    "building": 4562,
    "source": "Overture",
    "sign": {
     "pos": [
-     13.74,
-     373.28,
-     -206.92
+     32.12,
+     373.05,
+     -210.01
     ],
-    "yaw": -1.016
+    "yaw": 2.909
    }
   },
   {
@@ -7447,19 +7463,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    26.13,
+    370.25,
+    -212.49
    ],
    "building": 4562,
    "source": "Overture",
    "sign": {
     "pos": [
-     15.42,
-     373.28,
-     -204.2
+     29.0,
+     373.05,
+     -210.74
     ],
-    "yaw": -1.016
+    "yaw": 2.909
    }
   },
   {
@@ -7468,9 +7484,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    26.13,
+    370.25,
+    -212.49
    ],
    "building": 4562,
    "source": "Overture"
@@ -7481,19 +7497,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    26.13,
+    370.25,
+    -212.49
    ],
    "building": 4562,
    "source": "Overture",
    "sign": {
     "pos": [
-     17.11,
-     373.28,
-     -201.48
+     25.89,
+     373.05,
+     -211.48
     ],
-    "yaw": -1.016
+    "yaw": 2.909
    }
   },
   {
@@ -7502,9 +7518,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    26.13,
+    370.25,
+    -212.49
    ],
    "building": 4562,
    "source": "Overture"
@@ -7515,19 +7531,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    26.13,
+    370.25,
+    -212.49
    ],
    "building": 4562,
    "source": "Overture",
    "sign": {
     "pos": [
-     18.79,
-     373.28,
-     -198.76
+     22.78,
+     373.05,
+     -212.22
     ],
-    "yaw": -1.016
+    "yaw": 2.909
    }
   },
   {
@@ -7536,19 +7552,19 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    26.13,
+    370.25,
+    -212.49
    ],
    "building": 4562,
    "source": "Overture",
    "sign": {
     "pos": [
-     20.47,
-     373.28,
-     -196.04
+     19.66,
+     373.05,
+     -212.96
     ],
-    "yaw": -1.016
+    "yaw": 2.909
    }
   },
   {
@@ -7557,9 +7573,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    16.65,
-    370.49,
-    -202.61
+    40.19,
+    369.87,
+    -197.99
    ],
    "building": 4562,
    "source": "Overture"
@@ -7570,9 +7586,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    70.39,
-    370.1,
-    -210.32
+    63.9,
+    369.92,
+    -204.31
    ],
    "building": 4541,
    "source": "Overture"
@@ -7583,19 +7599,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    70.39,
-    370.1,
-    -210.32
+    63.11,
+    369.91,
+    -204.68
    ],
    "building": 4541,
    "source": "Overture",
    "sign": {
     "pos": [
-     70.87,
-     372.9,
-     -212.27
+     65.01,
+     372.74,
+     -204.85
     ],
-    "yaw": 0.786
+    "yaw": -0.487
    }
   },
   {
@@ -7604,9 +7620,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    83.13,
-    370.25,
-    -204.8
+    90.35,
+    370.3,
+    -211.35
    ],
    "building": 6177,
    "source": "Overture"
@@ -7617,9 +7633,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    93.24,
-    370.46,
-    -214.67
+    97.56,
+    370.48,
+    -218.41
    ],
    "building": 6216,
    "source": "Overture"
@@ -7630,9 +7646,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    106.3,
-    370.13,
-    -162.69
+    107.81,
+    370.14,
+    -161.4
    ],
    "building": 6172,
    "source": "Overture"
@@ -7643,9 +7659,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    106.3,
-    370.13,
-    -162.69
+    107.81,
+    370.14,
+    -161.4
    ],
    "building": 6172,
    "source": "Overture"
@@ -7669,19 +7685,19 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    23.36,
-    369.26,
-    -146.83
+    14.37,
+    369.1,
+    -137.63
    ],
    "building": 4569,
    "source": "Overture",
    "sign": {
     "pos": [
-     24.13,
-     372.06,
-     -146.11
+     15.41,
+     371.9,
+     -137.61
     ],
-    "yaw": -2.697
+    "yaw": -1.585
    }
   },
   {
@@ -7690,9 +7706,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    45.62,
-    368.74,
-    -120.81
+    47.53,
+    368.61,
+    -116.31
    ],
    "building": 4571,
    "source": "Overture"
@@ -7703,9 +7719,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    51.71,
-    368.6,
-    -110.34
+    53.01,
+    368.53,
+    -107.77
    ],
    "building": 4573,
    "source": "Overture"
@@ -7755,9 +7771,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    141.74,
-    370.25,
-    -101.62
+    148.16,
+    370.46,
+    -98.11
    ],
    "building": 6164,
    "source": "Overture"
@@ -7769,7 +7785,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7782,7 +7798,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7795,7 +7811,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7808,7 +7824,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7821,7 +7837,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7834,7 +7850,7 @@
    "label": "Service",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7847,7 +7863,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7860,7 +7876,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7873,7 +7889,7 @@
    "label": "Santé",
    "pos": [
     129.79,
-    370.43,
+    370.28,
     -124.38
    ],
    "building": null,
@@ -7885,9 +7901,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    141.74,
-    370.25,
-    -101.62
+    148.16,
+    370.46,
+    -98.11
    ],
    "building": 6164,
    "source": "Overture"
@@ -7898,9 +7914,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -7911,9 +7927,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -7924,17 +7940,17 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture",
    "sign": {
     "pos": [
-     175.21,
-     372.93,
-     -65.16
+     175.4,
+     372.86,
+     -65.43
     ],
     "yaw": -2.198
    }
@@ -7945,9 +7961,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -7958,9 +7974,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -7971,9 +7987,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -7984,9 +8000,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -7997,9 +8013,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8010,9 +8026,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8023,9 +8039,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8036,9 +8052,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8049,9 +8065,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8062,9 +8078,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8075,9 +8091,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8088,9 +8104,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    174.42,
-    370.16,
-    -65.84
+    174.56,
+    370.03,
+    -66.04
    ],
    "building": 5544,
    "source": "Overture"
@@ -8101,19 +8117,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    163.41,
-    367.69,
-    1.12
+    163.04,
+    367.09,
+    3.2
    ],
    "building": 5490,
    "source": "Overture",
    "sign": {
     "pos": [
-     162.4,
-     370.46,
-     0.88
+     162.06,
+     369.91,
+     2.86
     ],
-    "yaw": 1.403
+    "yaw": 1.238
    }
   },
   {
@@ -8122,17 +8138,17 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    318.4,
+    317.01,
     366.07,
-    -25.44
+    -20.42
    ],
    "building": 5549,
    "source": "Overture",
    "sign": {
     "pos": [
-     319.84,
+     318.44,
      368.87,
-     -26.78
+     -21.69
     ],
     "yaw": -1.84
    }
@@ -8143,19 +8159,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    318.4,
-    366.07,
-    -25.44
+    327.75,
+    365.95,
+    -26.41
    ],
    "building": 5549,
    "source": "Overture",
    "sign": {
     "pos": [
-     318.99,
-     368.87,
-     -23.7
+     327.18,
+     368.76,
+     -28.24
     ],
-    "yaw": -1.84
+    "yaw": 1.298
    }
   },
   {
@@ -8164,9 +8180,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    432.8,
+    432.67,
     365.73,
-    -17.4
+    -17.68
    ],
    "building": 5608,
    "source": "Overture"
@@ -8177,9 +8193,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    435.43,
+    435.4,
     365.77,
-    8.4
+    8.42
    ],
    "building": 5606,
    "source": "Overture"
@@ -8191,7 +8207,7 @@
    "label": "Santé",
    "pos": [
     466.09,
-    365.26,
+    365.24,
     2.11
    ],
    "building": null,
@@ -8204,7 +8220,7 @@
    "label": "Service",
    "pos": [
     466.09,
-    365.26,
+    365.24,
     2.11
    ],
    "building": null,
@@ -8217,7 +8233,7 @@
    "label": "Santé",
    "pos": [
     466.09,
-    365.26,
+    365.24,
     2.11
    ],
    "building": null,
@@ -8230,7 +8246,7 @@
    "label": "Service",
    "pos": [
     479.12,
-    364.12,
+    364.28,
     -30.27
    ],
    "building": null,
@@ -8242,9 +8258,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    504.45,
-    363.15,
-    -35.62
+    495.96,
+    364.5,
+    -4.92
    ],
    "building": 5637,
    "source": "Overture"
@@ -8256,7 +8272,7 @@
    "label": "Supermarché",
    "pos": [
     476.51,
-    363.83,
+    363.76,
     -61.21
    ],
    "building": null,
@@ -8269,7 +8285,7 @@
    "label": "Service",
    "pos": [
     481.04,
-    363.13,
+    363.11,
     -82.88
    ],
    "building": null,
@@ -8281,19 +8297,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    448.1,
-    364.28,
-    -141.06
+    454.34,
+    363.9,
+    -138.49
    ],
    "building": 6077,
    "source": "Overture",
    "sign": {
     "pos": [
-     447.99,
-     367.04,
-     -140.02
+     453.4,
+     366.77,
+     -138.05
     ],
-    "yaw": 2.8
+    "yaw": 2.014
    }
   },
   {
@@ -8302,9 +8318,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    567.19,
-    364.67,
-    11.42
+    507.27,
+    364.77,
+    5.33
    ],
    "building": 5600,
    "source": "Overture"
@@ -8315,9 +8331,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    559.14,
+    366.58,
+    48.39
    ],
    "building": 5598,
    "source": "Overture"
@@ -8328,9 +8344,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8341,9 +8357,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8354,9 +8370,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8367,9 +8383,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8380,9 +8396,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8393,9 +8409,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8406,9 +8422,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8419,9 +8435,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    563.1,
-    365.64,
-    30.68
+    543.91,
+    365.87,
+    32.61
    ],
    "building": 5598,
    "source": "Overture"
@@ -8432,16 +8448,16 @@
    "category": "supermarche",
    "label": "Supermarché",
    "pos": [
-    504.16,
-    365.45,
-    19.16
+    504.33,
+    365.59,
+    19.63
    ],
    "building": 5599,
    "source": "Overture",
    "sign": {
     "pos": [
      505.21,
-     368.25,
+     368.37,
      19.07
     ],
     "yaw": -0.998
@@ -8453,9 +8469,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    316.43,
-    363.32,
-    122.62
+    349.14,
+    365.08,
+    81.39
    ],
    "building": 5394,
    "source": "Overture"
@@ -8466,19 +8482,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    316.43,
-    363.32,
-    122.62
+    320.29,
+    365.23,
+    71.6
    ],
    "building": 5394,
    "source": "Overture",
    "sign": {
     "pos": [
-     317.26,
-     366.15,
-     121.89
+     321.33,
+     368.03,
+     71.65
     ],
-    "yaw": -1.862
+    "yaw": -1.621
    }
   },
   {
@@ -8487,17 +8503,17 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    464.32,
-    367.2,
-    100.1
+    466.42,
+    367.17,
+    97.85
    ],
    "building": 5699,
    "source": "Overture",
    "sign": {
     "pos": [
-     465.37,
-     370.03,
-     100.29
+     467.14,
+     370.01,
+     98.6
     ],
     "yaw": -2.381
    }
@@ -8508,9 +8524,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    553.43,
-    369.47,
-    163.04
+    557.07,
+    369.67,
+    168.21
    ],
    "building": 5721,
    "source": "Overture"
@@ -8521,19 +8537,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    570.36,
-    370.12,
-    179.1
+    567.97,
+    370.05,
+    176.25
    ],
    "building": 5760,
    "source": "Overture",
    "sign": {
     "pos": [
-     571.18,
-     372.94,
-     178.46
+     569.01,
+     372.9,
+     176.24
     ],
-    "yaw": -0.779
+    "yaw": -1.566
    }
   },
   {
@@ -8543,7 +8559,7 @@
    "label": "Service",
    "pos": [
     954.76,
-    347.28,
+    347.06,
     -124.71
    ],
    "building": null,
@@ -8556,7 +8572,7 @@
    "label": "Service",
    "pos": [
     1018.96,
-    346.61,
+    346.13,
     -122.55
    ],
    "building": null,
@@ -8568,19 +8584,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    1047.62,
-    350.35,
-    -61.6
+    1046.96,
+    349.77,
+    -63.9
    ],
    "building": 5903,
    "source": "Overture",
    "sign": {
     "pos": [
-     1046.58,
-     353.15,
-     -61.54
+     1046.55,
+     352.69,
+     -62.94
     ],
-    "yaw": 1.52
+    "yaw": 2.734
    }
   },
   {
@@ -8590,7 +8606,7 @@
    "label": "Garage auto",
    "pos": [
     1055.02,
-    350.53,
+    350.51,
     -53.16
    ],
    "building": null,
@@ -8602,19 +8618,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    807.24,
-    355.28,
-    -88.25
+    796.33,
+    355.53,
+    -85.94
    ],
    "building": 5923,
    "source": "Overture",
    "sign": {
     "pos": [
-     807.47,
-     358.13,
-     -87.24
+     797.18,
+     358.33,
+     -85.34
     ],
-    "yaw": -2.964
+    "yaw": -2.184
    }
   },
   {
@@ -8624,7 +8640,7 @@
    "label": "Hébergement",
    "pos": [
     1569.49,
-    322.64,
+    322.58,
     -489.97
    ],
    "building": null,
@@ -8649,9 +8665,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2227.06,
+    2227.04,
     327.98,
-    -521.76
+    -521.79
    ],
    "building": 6547,
    "source": "Overture"
@@ -8675,9 +8691,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2238.93,
-    326.55,
-    -116.0
+    2240.7,
+    326.52,
+    -114.59
    ],
    "building": 6706,
    "source": "Overture"
@@ -8688,9 +8704,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2238.93,
-    326.55,
-    -116.0
+    2240.7,
+    326.52,
+    -114.59
    ],
    "building": 6706,
    "source": "Overture"
@@ -8701,9 +8717,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2238.46,
-    321.28,
-    -45.49
+    2234.05,
+    321.34,
+    -49.63
    ],
    "building": 6715,
    "source": "Overture"
@@ -8714,17 +8730,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2213.94,
-    322.53,
-    -77.04
+    2207.92,
+    321.61,
+    -69.54
    ],
    "building": 6705,
    "source": "Overture",
    "sign": {
     "pos": [
-     2212.92,
-     325.29,
-     -77.29
+     2207.11,
+     324.42,
+     -70.2
     ],
     "yaw": 0.885
    }
@@ -8735,19 +8751,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2501.04,
-    317.79,
-    177.91
+    2453.19,
+    317.87,
+    165.07
    ],
    "building": 6760,
    "source": "Overture",
    "sign": {
     "pos": [
-     2500.29,
-     320.61,
-     177.19
+     2454.23,
+     320.66,
+     165.14
     ],
-    "yaw": 0.725
+    "yaw": -1.644
    }
   },
   {
@@ -8757,7 +8773,7 @@
    "label": "Service",
    "pos": [
     2581.48,
-    316.64,
+    316.71,
     192.27
    ],
    "building": null,
@@ -8769,9 +8785,9 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    2675.59,
-    316.34,
-    161.58
+    2674.46,
+    316.33,
+    161.88
    ],
    "building": 6763,
    "source": "Overture",
@@ -8791,7 +8807,7 @@
    "label": "Restaurant",
    "pos": [
     2645.16,
-    316.3,
+    316.31,
     169.11
    ],
    "building": null,
@@ -8804,7 +8820,7 @@
    "label": "Service",
    "pos": [
     2610.6,
-    318.88,
+    318.61,
     111.44
    ],
    "building": null,
@@ -8816,9 +8832,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2377.77,
-    321.8,
-    11.43
+    2372.52,
+    321.7,
+    11.86
    ],
    "building": 6696,
    "source": "Overture"
@@ -8829,9 +8845,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2381.41,
-    320.99,
-    57.94
+    2357.89,
+    319.91,
+    79.15
    ],
    "building": 6754,
    "source": "Overture"
@@ -8842,19 +8858,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2381.41,
-    320.99,
-    57.94
+    2357.89,
+    319.91,
+    79.15
    ],
    "building": 6754,
    "source": "Overture",
    "sign": {
     "pos": [
-     2380.73,
-     323.78,
-     57.16
+     2358.01,
+     322.74,
+     78.12
     ],
-    "yaw": 0.747
+    "yaw": -0.112
    }
   },
   {
@@ -8863,9 +8879,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2346.9,
-    322.54,
-    -22.58
+    2353.49,
+    322.17,
+    -11.99
    ],
    "building": 6710,
    "source": "Overture"
@@ -8876,19 +8892,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2346.9,
-    322.54,
-    -22.58
+    2353.49,
+    322.17,
+    -11.99
    ],
    "building": 6710,
    "source": "Overture",
    "sign": {
     "pos": [
-     2347.48,
-     325.29,
-     -20.49
+     2355.34,
+     325.0,
+     -11.52
     ],
-    "yaw": 2.317
+    "yaw": -0.824
    }
   },
   {
@@ -8897,9 +8913,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2346.9,
-    322.54,
-    -22.58
+    2353.49,
+    322.17,
+    -11.99
    ],
    "building": 6710,
    "source": "Overture"
@@ -8910,9 +8926,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2346.9,
-    322.54,
-    -22.58
+    2353.49,
+    322.17,
+    -11.99
    ],
    "building": 6710,
    "source": "Overture"
@@ -8923,19 +8939,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    2346.9,
-    322.54,
-    -22.58
+    2341.79,
+    322.76,
+    -27.65
    ],
    "building": 6710,
    "source": "Overture",
    "sign": {
     "pos": [
-     2345.3,
-     325.29,
-     -22.84
+     2340.15,
+     325.5,
+     -26.67
     ],
-    "yaw": 2.317
+    "yaw": 3.103
    }
   },
   {
@@ -8945,7 +8961,7 @@
    "label": "Garage auto",
    "pos": [
     2355.82,
-    322.77,
+    322.78,
     -24.35
    ],
    "building": null,
@@ -8957,9 +8973,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2273.23,
-    321.12,
-    -22.43
+    2273.94,
+    321.13,
+    -22.07
    ],
    "building": 6713,
    "source": "Overture"
@@ -8970,9 +8986,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2316.12,
-    322.96,
-    -38.63
+    2309.6,
+    323.26,
+    -46.42
    ],
    "building": 6711,
    "source": "Overture"
@@ -8984,7 +9000,7 @@
    "label": "Service",
    "pos": [
     2301.1,
-    325.46,
+    325.4,
     -88.92
    ],
    "building": null,
@@ -8996,9 +9012,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2311.32,
-    327.98,
-    -132.77
+    2317.15,
+    326.89,
+    -113.8
    ],
    "building": 6708,
    "source": "Overture"
@@ -9010,7 +9026,7 @@
    "label": "Service",
    "pos": [
     2299.46,
-    325.75,
+    325.72,
     -93.23
    ],
    "building": null,
@@ -9023,7 +9039,7 @@
    "label": "Service",
    "pos": [
     2299.46,
-    325.75,
+    325.72,
     -93.23
    ],
    "building": null,
@@ -9035,9 +9051,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2283.85,
-    331.26,
-    -227.65
+    2278.54,
+    330.43,
+    -192.53
    ],
    "building": 6628,
    "source": "Overture"
@@ -9048,9 +9064,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2305.43,
-    331.41,
-    -232.62
+    2333.21,
+    330.93,
+    -228.1
    ],
    "building": 6629,
    "source": "Overture"
@@ -9062,7 +9078,7 @@
    "label": "Service",
    "pos": [
     2451.32,
-    328.08,
+    327.96,
     -242.59
    ],
    "building": null,
@@ -9074,9 +9090,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2549.81,
-    326.77,
-    -157.84
+    2550.04,
+    326.71,
+    -158.07
    ],
    "building": 6606,
    "source": "Overture"
@@ -9087,9 +9103,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2541.29,
-    326.97,
-    -195.54
+    2537.94,
+    327.09,
+    -198.48
    ],
    "building": 6611,
    "source": "Overture"
@@ -9100,9 +9116,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2578.42,
-    325.99,
-    -182.61
+    2559.49,
+    326.54,
+    -176.64
    ],
    "building": 6609,
    "source": "Overture"
@@ -9114,7 +9130,7 @@
    "label": "Supermarché",
    "pos": [
     2611.91,
-    325.09,
+    325.04,
     -76.97
    ],
    "building": null,
@@ -9127,7 +9143,7 @@
    "label": "Service",
    "pos": [
     2647.66,
-    324.43,
+    324.39,
     -96.54
    ],
    "building": null,
@@ -9139,9 +9155,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2789.23,
-    320.63,
-    -157.64
+    2782.26,
+    320.8,
+    -164.13
    ],
    "building": 8381,
    "source": "Overture"
@@ -9152,19 +9168,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    2789.23,
-    320.63,
-    -157.64
+    2782.26,
+    320.8,
+    -164.13
    ],
    "building": 8381,
    "source": "Overture",
    "sign": {
     "pos": [
-     2791.99,
-     323.43,
-     -153.42
+     2787.05,
+     323.59,
+     -163.08
     ],
-    "yaw": 2.356
+    "yaw": 3.138
    }
   },
   {
@@ -9173,9 +9189,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2821.12,
-    320.26,
-    -130.82
+    2815.85,
+    320.32,
+    -135.41
    ],
    "building": 8385,
    "source": "Overture"
@@ -9186,9 +9202,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2821.12,
-    320.26,
-    -130.82
+    2815.85,
+    320.32,
+    -135.41
    ],
    "building": 8385,
    "source": "Overture"
@@ -9199,9 +9215,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2821.12,
-    320.26,
-    -130.82
+    2815.85,
+    320.32,
+    -135.41
    ],
    "building": 8385,
    "source": "Overture"
@@ -9212,17 +9228,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2789.23,
-    320.63,
-    -157.64
+    2791.21,
+    320.59,
+    -155.67
    ],
    "building": 8381,
    "source": "Overture",
    "sign": {
     "pos": [
-     2789.73,
-     323.43,
-     -155.68
+     2791.61,
+     323.39,
+     -153.8
     ],
     "yaw": 2.356
    }
@@ -9233,9 +9249,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2789.23,
-    320.63,
-    -157.64
+    2791.21,
+    320.59,
+    -155.67
    ],
    "building": 8381,
    "source": "Overture"
@@ -9246,17 +9262,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2789.23,
-    320.63,
-    -157.64
+    2791.21,
+    320.59,
+    -155.67
    ],
    "building": 8381,
    "source": "Overture",
    "sign": {
     "pos": [
-     2787.47,
-     323.43,
-     -157.94
+     2789.34,
+     323.39,
+     -156.07
     ],
     "yaw": 2.356
    }
@@ -9267,9 +9283,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2789.23,
-    320.63,
-    -157.64
+    2791.21,
+    320.59,
+    -155.67
    ],
    "building": 8381,
    "source": "Overture"
@@ -9280,19 +9296,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2789.23,
-    320.63,
-    -157.64
+    2782.26,
+    320.8,
+    -164.13
    ],
    "building": 8381,
    "source": "Overture",
    "sign": {
     "pos": [
-     2785.21,
-     323.43,
-     -160.2
+     2777.45,
+     323.59,
+     -163.11
     ],
-    "yaw": 2.356
+    "yaw": 3.138
    }
   },
   {
@@ -9301,9 +9317,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2750.65,
-    321.22,
-    -100.37
+    2742.6,
+    321.47,
+    -92.92
    ],
    "building": 8383,
    "source": "Overture"
@@ -9314,9 +9330,9 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2664.01,
+    2664.1,
     324.36,
-    -127.48
+    -128.05
    ],
    "building": 6741,
    "source": "Overture",
@@ -9335,19 +9351,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2757.14,
-    321.71,
-    -184.83
+    2759.84,
+    321.58,
+    -181.67
    ],
    "building": 8444,
    "source": "Overture",
    "sign": {
     "pos": [
-     2757.42,
-     324.54,
-     -183.1
+     2758.81,
+     324.43,
+     -180.06
     ],
-    "yaw": 2.357
+    "yaw": 1.581
    }
   },
   {
@@ -9357,7 +9373,7 @@
    "label": "Service",
    "pos": [
     2662.41,
-    324.55,
+    324.53,
     -200.61
    ],
    "building": null,
@@ -9370,7 +9386,7 @@
    "label": "Service",
    "pos": [
     2662.41,
-    324.55,
+    324.53,
     -200.61
    ],
    "building": null,
@@ -9383,7 +9399,7 @@
    "label": "Commerce",
    "pos": [
     2662.41,
-    324.55,
+    324.53,
     -200.61
    ],
    "building": null,
@@ -9396,7 +9412,7 @@
    "label": "Service",
    "pos": [
     2675.2,
-    324.39,
+    324.38,
     -236.22
    ],
    "building": null,
@@ -9409,7 +9425,7 @@
    "label": "Commerce",
    "pos": [
     2675.2,
-    324.39,
+    324.38,
     -236.22
    ],
    "building": null,
@@ -9422,7 +9438,7 @@
    "label": "Garage auto",
    "pos": [
     2675.2,
-    324.39,
+    324.38,
     -236.22
    ],
    "building": null,
@@ -9435,7 +9451,7 @@
    "label": "Garage auto",
    "pos": [
     2675.2,
-    324.39,
+    324.38,
     -236.22
    ],
    "building": null,
@@ -9448,7 +9464,7 @@
    "label": "Garage auto",
    "pos": [
     2748.2,
-    322.74,
+    322.71,
     -244.93
    ],
    "building": null,
@@ -9461,7 +9477,7 @@
    "label": "Restaurant",
    "pos": [
     2700.99,
-    323.93,
+    323.95,
     -236.3
    ],
    "building": null,
@@ -9474,7 +9490,7 @@
    "label": "Service",
    "pos": [
     2737.93,
-    322.71,
+    322.64,
     -217.31
    ],
    "building": null,
@@ -9486,9 +9502,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9499,9 +9515,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9512,19 +9528,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture",
    "sign": {
     "pos": [
-     2796.12,
-     323.7,
-     -189.16
+     2795.93,
+     323.85,
+     -202.78
     ],
-    "yaw": -0.794
+    "yaw": 3.131
    }
   },
   {
@@ -9533,9 +9549,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9546,9 +9562,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9559,9 +9575,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9572,9 +9588,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9585,9 +9601,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9598,9 +9614,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2795.73,
-    320.9,
-    -188.18
+    2795.95,
+    321.06,
+    -203.82
    ],
    "building": 8443,
    "source": "Overture"
@@ -9612,7 +9628,7 @@
    "label": "Restaurant",
    "pos": [
     2771.25,
-    321.26,
+    321.2,
     -183.96
    ],
    "building": null,
@@ -9625,7 +9641,7 @@
    "label": "Garage auto",
    "pos": [
     2771.25,
-    321.26,
+    321.2,
     -183.96
    ],
    "building": null,
@@ -9637,19 +9653,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2757.14,
-    321.71,
-    -184.83
+    2759.84,
+    321.58,
+    -181.67
    ],
    "building": 8444,
    "source": "Overture",
    "sign": {
     "pos": [
-     2755.16,
-     324.54,
-     -185.36
+     2758.78,
+     324.43,
+     -183.26
     ],
-    "yaw": 2.357
+    "yaw": 1.581
    }
   },
   {
@@ -9659,7 +9675,7 @@
    "label": "Garage auto",
    "pos": [
     2797.66,
-    320.75,
+    320.72,
     -174.29
    ],
    "building": null,
@@ -9672,7 +9688,7 @@
    "label": "Service",
    "pos": [
     2794.95,
-    320.77,
+    320.69,
     -169.15
    ],
    "building": null,
@@ -9684,19 +9700,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    2938.66,
-    318.49,
-    -38.35
+    2926.38,
+    318.55,
+    -55.25
    ],
    "building": 8393,
    "source": "Overture",
    "sign": {
     "pos": [
-     2937.8,
-     321.31,
-     -38.94
+     2925.61,
+     321.37,
+     -54.55
     ],
-    "yaw": 0.778
+    "yaw": 2.304
    }
   },
   {
@@ -9705,9 +9721,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    3026.99,
-    317.52,
-    -55.24
+    2998.1,
+    317.75,
+    -55.35
    ],
    "building": 8392,
    "source": "Overture"
@@ -9718,9 +9734,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    3038.12,
-    318.24,
-    24.04
+    3114.92,
+    317.15,
+    -70.74
    ],
    "building": 8407,
    "source": "Overture"
@@ -9731,9 +9747,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    3038.78,
-    318.25,
-    24.32
+    3114.92,
+    317.15,
+    -70.74
    ],
    "building": 8407,
    "source": "Overture"
@@ -9744,9 +9760,9 @@
    "category": "sport",
    "label": "Sport",
    "pos": [
-    2924.42,
-    318.98,
-    -24.35
+    2926.22,
+    318.81,
+    -27.8
    ],
    "building": 8400,
    "source": "Overture"
@@ -9758,7 +9774,7 @@
    "label": "Tabac - Presse",
    "pos": [
     2845.14,
-    320.45,
+    320.41,
     -22.02
    ],
    "building": null,
@@ -9783,19 +9799,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2839.35,
-    320.53,
-    1.77
+    2832.51,
+    320.48,
+    7.99
    ],
    "building": 8376,
    "source": "Overture",
    "sign": {
     "pos": [
-     2840.08,
-     323.33,
-     2.51
+     2833.55,
+     323.29,
+     8.08
     ],
-    "yaw": -2.442
+    "yaw": -1.66
    }
   },
   {
@@ -9805,7 +9821,7 @@
    "label": "Service",
    "pos": [
     2806.48,
-    319.86,
+    319.8,
     82.88
    ],
    "building": null,
@@ -9818,7 +9834,7 @@
    "label": "Restaurant",
    "pos": [
     2830.13,
-    319.68,
+    319.71,
     97.71
    ],
    "building": null,
@@ -9830,16 +9846,16 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    2775.64,
-    318.89,
-    126.14
+    2774.66,
+    318.87,
+    126.66
    ],
    "building": 8361,
    "source": "Overture",
    "sign": {
     "pos": [
      2774.66,
-     321.72,
+     321.71,
      125.62
     ],
     "yaw": 0.006
@@ -9851,9 +9867,9 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    2675.59,
-    316.34,
-    161.58
+    2674.46,
+    316.33,
+    161.88
    ],
    "building": 6763,
    "source": "Overture",
@@ -9886,7 +9902,7 @@
    "label": "Service",
    "pos": [
     3101.42,
-    317.79,
+    317.84,
     105.84
    ],
    "building": null,
@@ -9911,9 +9927,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    3116.02,
-    317.94,
-    -4.55
+    3114.92,
+    317.15,
+    -70.74
    ],
    "building": 8407,
    "source": "Overture"
@@ -9924,9 +9940,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    3186.84,
-    316.33,
-    27.82
+    3178.94,
+    316.48,
+    35.94
    ],
    "building": 8419,
    "source": "Overture"
@@ -9938,7 +9954,7 @@
    "label": "Hébergement",
    "pos": [
     3049.79,
-    317.5,
+    317.55,
     -115.31
    ],
    "building": null,
@@ -9950,19 +9966,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    3096.51,
-    318.09,
-    -133.14
+    3150.04,
+    316.35,
+    -88.18
    ],
    "building": 8409,
    "source": "Overture",
    "sign": {
     "pos": [
-     3097.21,
-     320.86,
-     -132.37
+     3150.26,
+     319.16,
+     -89.19
     ],
-    "yaw": -2.334
+    "yaw": -0.215
    }
   },
   {
@@ -9972,7 +9988,7 @@
    "label": "Commerce",
    "pos": [
     2658.9,
-    330.44,
+    330.37,
     -528.63
    ],
    "building": null,
@@ -9984,12 +10000,20 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2718.8,
-    331.79,
-    -520.0
+    2720.95,
+    331.73,
+    -517.74
    ],
    "building": 8452,
-   "source": "Overture"
+   "source": "Overture",
+   "sign": {
+    "pos": [
+     2721.66,
+     334.5,
+     -516.98
+    ],
+    "yaw": -2.382
+   }
   },
   {
    "id": "mechanik_robert_6053",
@@ -9998,7 +10022,7 @@
    "label": "Garage auto",
    "pos": [
     2811.83,
-    322.4,
+    322.49,
     -309.51
    ],
    "building": null,
@@ -10010,9 +10034,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2643.53,
-    324.83,
-    -242.18
+    2686.18,
+    324.39,
+    -273.21
    ],
    "building": 6599,
    "source": "Overture"
@@ -10088,9 +10112,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2686.49,
-    328.16,
-    -415.16
+    2702.11,
+    328.9,
+    -437.05
    ],
    "building": 8451,
    "source": "Overture"
@@ -10102,7 +10126,7 @@
    "label": "Service",
    "pos": [
     2653.1,
-    328.5,
+    328.44,
     -421.65
    ],
    "building": null,
@@ -10115,7 +10139,7 @@
    "label": "Commerce",
    "pos": [
     2687.5,
-    329.44,
+    329.36,
     -452.83
    ],
    "building": null,
@@ -10128,7 +10152,7 @@
    "label": "Service",
    "pos": [
     2687.5,
-    329.44,
+    329.36,
     -452.83
    ],
    "building": null,
@@ -10154,7 +10178,7 @@
    "label": "Service",
    "pos": [
     2621.82,
-    327.72,
+    327.71,
     -386.76
    ],
    "building": null,
@@ -10166,17 +10190,17 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2516.62,
-    327.5,
-    -289.91
+    2516.89,
+    327.42,
+    -290.22
    ],
    "building": 6623,
    "source": "Overture",
    "sign": {
     "pos": [
-     2515.84,
-     330.35,
-     -290.6
+     2516.11,
+     330.28,
+     -290.91
     ],
     "yaw": 0.848
    }
@@ -10188,7 +10212,7 @@
    "label": "Service",
    "pos": [
     2464.9,
-    328.07,
+    328.05,
     -351.49
    ],
    "building": null,
@@ -10200,9 +10224,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2457.1,
-    328.04,
-    -361.08
+    2459.5,
+    328.0,
+    -363.81
    ],
    "building": 6578,
    "source": "Overture"
@@ -10214,7 +10238,7 @@
    "label": "Service",
    "pos": [
     2446.03,
-    328.57,
+    328.59,
     -320.05
    ],
    "building": null,
@@ -10226,9 +10250,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2444.81,
-    328.75,
-    -285.21
+    2451.31,
+    328.6,
+    -279.97
    ],
    "building": 6625,
    "source": "Overture"
@@ -10239,9 +10263,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2444.81,
-    328.75,
-    -285.21
+    2451.31,
+    328.6,
+    -279.97
    ],
    "building": 6625,
    "source": "Overture"
@@ -10252,9 +10276,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2444.81,
-    328.75,
-    -285.21
+    2451.31,
+    328.6,
+    -279.97
    ],
    "building": 6625,
    "source": "Overture"
@@ -10265,9 +10289,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2444.81,
-    328.75,
-    -285.21
+    2451.31,
+    328.6,
+    -279.97
    ],
    "building": 6625,
    "source": "Overture"
@@ -10278,9 +10302,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2456.46,
-    328.46,
-    -271.84
+    2453.27,
+    328.54,
+    -274.68
    ],
    "building": 6624,
    "source": "Overture"
@@ -10291,9 +10315,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2379.46,
-    330.47,
-    -279.56
+    2401.87,
+    329.79,
+    -294.85
    ],
    "building": 6637,
    "source": "Overture"
@@ -10304,9 +10328,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2336.38,
-    328.77,
-    -449.88
+    2346.85,
+    328.89,
+    -440.56
    ],
    "building": 6640,
    "source": "Overture"
@@ -10317,19 +10341,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2303.81,
-    326.72,
-    -546.58
+    2290.59,
+    327.1,
+    -523.65
    ],
    "building": 6548,
    "source": "Overture",
    "sign": {
     "pos": [
-     2305.66,
-     329.51,
-     -547.16
+     2290.05,
+     329.85,
+     -525.48
     ],
-    "yaw": -2.274
+    "yaw": -0.705
    }
   },
   {
@@ -10338,19 +10362,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    2303.81,
-    326.72,
-    -546.58
+    2290.59,
+    327.1,
+    -523.65
    ],
    "building": 6548,
    "source": "Overture",
    "sign": {
     "pos": [
-     2303.59,
-     329.51,
-     -544.71
+     2292.49,
+     329.85,
+     -523.4
     ],
-    "yaw": -2.274
+    "yaw": -0.705
    }
   },
   {
@@ -10359,9 +10383,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2303.81,
-    326.72,
-    -546.58
+    2290.59,
+    327.1,
+    -523.65
    ],
    "building": 6548,
    "source": "Overture"
@@ -10373,7 +10397,7 @@
    "label": "Garage auto",
    "pos": [
     2339.53,
-    326.32,
+    326.42,
     -518.47
    ],
    "building": null,
@@ -10386,7 +10410,7 @@
    "label": "Service",
    "pos": [
     2339.53,
-    326.32,
+    326.42,
     -518.47
    ],
    "building": null,
@@ -10399,7 +10423,7 @@
    "label": "Commerce",
    "pos": [
     2339.53,
-    326.32,
+    326.42,
     -518.47
    ],
    "building": null,
@@ -10412,7 +10436,7 @@
    "label": "Service",
    "pos": [
     2339.53,
-    326.32,
+    326.42,
     -518.47
    ],
    "building": null,
@@ -10424,9 +10448,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    2344.15,
-    327.19,
-    -617.37
+    2386.03,
+    326.06,
+    -581.58
    ],
    "building": 6537,
    "source": "Overture"
@@ -10464,7 +10488,7 @@
    "label": "Service",
    "pos": [
     2417.25,
-    327.45,
+    327.35,
     -609.28
    ],
    "building": null,
@@ -10477,7 +10501,7 @@
    "label": "Service",
    "pos": [
     2417.25,
-    327.45,
+    327.35,
     -609.28
    ],
    "building": null,
@@ -10489,9 +10513,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2358.82,
-    325.64,
-    -548.79
+    2364.95,
+    325.61,
+    -557.93
    ],
    "building": 6539,
    "source": "Overture"
@@ -10502,9 +10526,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2386.02,
-    325.75,
-    -545.95
+    2351.18,
+    326.7,
+    -504.37
    ],
    "building": 6551,
    "source": "Overture"
@@ -10516,7 +10540,7 @@
    "label": "Restaurant",
    "pos": [
     2490.54,
-    328.25,
+    328.24,
     -526.31
    ],
    "building": null,
@@ -10528,19 +10552,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2613.7,
-    329.91,
-    -563.07
+    2606.08,
+    329.94,
+    -573.1
    ],
    "building": 6562,
    "source": "Overture",
    "sign": {
     "pos": [
-     2612.86,
-     332.67,
-     -562.46
+     2605.91,
+     332.7,
+     -572.08
     ],
-    "yaw": 2.192
+    "yaw": 2.983
    }
   },
   {
@@ -10550,7 +10574,7 @@
    "label": "Service",
    "pos": [
     2599.0,
-    330.23,
+    330.22,
     -595.32
    ],
    "building": null,
@@ -10563,7 +10587,7 @@
    "label": "Service",
    "pos": [
     2592.73,
-    330.25,
+    330.18,
     -618.51
    ],
    "building": null,
@@ -10576,7 +10600,7 @@
    "label": "Service",
    "pos": [
     2592.73,
-    330.25,
+    330.18,
     -618.51
    ],
    "building": null,
@@ -10589,7 +10613,7 @@
    "label": "Garage auto",
    "pos": [
     2592.73,
-    330.25,
+    330.18,
     -618.51
    ],
    "building": null,
@@ -10601,17 +10625,17 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    2522.01,
-    329.54,
-    -614.07
+    2520.84,
+    329.53,
+    -613.71
    ],
    "building": 6555,
    "source": "Overture",
    "sign": {
     "pos": [
-     2521.66,
-     332.33,
-     -613.02
+     2521.46,
+     332.32,
+     -612.87
     ],
     "yaw": -2.514
    }
@@ -10622,9 +10646,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2495.01,
-    329.69,
-    -638.41
+    2499.79,
+    329.67,
+    -631.46
    ],
    "building": 6532,
    "source": "Overture"
@@ -10635,9 +10659,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2532.57,
-    329.57,
-    -616.95
+    2555.34,
+    329.94,
+    -641.51
    ],
    "building": 6559,
    "source": "Overture"

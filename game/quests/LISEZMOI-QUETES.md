@@ -83,7 +83,7 @@ C'est ce qui permet à un personnage central de dire des choses différentes à 
 | `time` | attendre une heure de la journée | `hour` (ex. `20` pour 20 h) |
 
 Actions possibles pour `social` : `saluer`, `discuter`, `complimenter`, `provoquer`, `offrir`,
-`service`, `suivre` (l'habitant accepte de te suivre), `voler` (voler sa voiture), `heurter`.
+`service`, `suivre` (l'habitant accepte de te suivre), `voler` (voler sa voiture), `heurter`, `frapper` (coup de poing), `tuer`.
 Exemple : `{"type": "social", "action": "complimenter", "role": "pharmacien", "min_affinite": 30,
 "text": "Gagner la confiance d'un pharmacien"}`.
 

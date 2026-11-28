@@ -1,0 +1,51 @@
+# Regenere la carte du jeu a partir des donnees libres officielles :
+#   - OpenStreetMap (API Overpass) : routes, sens de circulation, batiments, commerces, parcs, places, eau
+#   - IGN BD TOPO : hauteur et usage des batiments ; IGN RGE ALTI : relief
+# Ces serveurs ne sont pas joignables depuis l'environnement de Claude, mais ils le sont depuis GitHub.
+# Lancement : onglet "Actions" du depot > "Generer la carte" > "Run workflow".
+# Le resultat (game/data/world) est commite sur main : Lancer-Mornant.bat le telecharge tout seul.
+name: Generer la carte
+
+on:
+  workflow_dispatch:
+    inputs:
+      communes:
+        description: "Communes (identifiants de pipeline/config.json, separes par des espaces)"
+        default: "mornant"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carte
+  cancel-in-progress: false
+
+jobs:
+  carte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les outils Python
+        run: pip install -r pipeline/requirements.txt
+      - name: Generer la carte (OSM + IGN)
+        working-directory: pipeline
+        run: python build_world.py ${{ inputs.communes }} --source overpass --dem ign 2>&1 | tee ../carte.log
+      - name: Journal
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: journal-carte
+          path: carte.log
+      - name: Publier la carte sur main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add -A game/data/world
+          if git diff --cached --quiet; then echo "Carte inchangee"; exit 0; fi
+          git commit -m "Carte regeneree depuis OpenStreetMap + IGN (${{ inputs.communes }})"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done

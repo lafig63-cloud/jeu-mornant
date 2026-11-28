@@ -32,6 +32,11 @@ var _edge_cache_t := 0.0
 var _lanes := {}
 var _approach := {}
 var _frame := 0
+# feux tricolores : noeud -> {"groups": {troncon: 0 ou 1}, "offset": s}
+var lights := {}
+var _light_mats: Array = []        # [groupe][0 vert, 1 orange, 2 rouge]
+var _light_state := [-1, -1]
+const LIGHT_CYCLE := 26.0          # vert 10 s, orange 2.5 s, rouge des deux cotes 0.5 s, puis l'autre axe
 
 
 func setup(g: RoadGraph, p: PedestrianManager) -> void:
@@ -39,6 +44,7 @@ func setup(g: RoadGraph, p: PedestrianManager) -> void:
 	peds = p
 	_rng.randomize()
 	_build_bus_line()
+	_make_traffic_lights()
 
 
 func _focus() -> Vector3:
@@ -53,6 +59,7 @@ func _physics_process(delta: float) -> void:
 	if graph == null or Game.player == null:
 		return
 	_frame += 1
+	_update_lights()
 	var focus := _focus()
 	_spawn_t -= delta
 	if _spawn_t <= 0.0:
@@ -353,8 +360,18 @@ func _is_junction(n: int) -> bool:
 
 ## Doit-on s'arreter / ceder le passage avant le carrefour n ?
 func _must_wait(c: TrafficVehicle, n: int, rem: float, dt: float) -> bool:
+	# pietons qui traversent devant le vehicule (passage pieton pres du carrefour)
+	if not c.ignore_rule and _ped_crossing(c, n, rem):
+		return true
 	if not _is_junction(n):
 		return false
+	# feu rouge / orange : on s'arrete avant la ligne (sauf si on est deja engage)
+	if lights.has(n) and not c.ignore_rule:
+		var col := light_color(n, c.ei)
+		if col == 2 or (col == 1 and rem > c.length * 0.5 + 7.0):
+			return true
+		if col == 0:
+			return locks.get(n) != null and locks.get(n) != c and is_instance_valid(locks.get(n)) and c.wait < 6.0
 	var lk: TrafficVehicle = locks.get(n)
 	if lk != null and lk != c:
 		# verrou perime (vehicule disparu ou deja sorti du carrefour) : on le libere.
@@ -402,6 +419,144 @@ func _must_wait(c: TrafficVehicle, n: int, rem: float, dt: float) -> bool:
 				continue
 			return true
 	return false
+
+
+## Un pieton est-il sur la chaussee juste devant (dans les derniers metres avant le carrefour) ?
+func _ped_crossing(c: TrafficVehicle, n: int, rem: float) -> bool:
+	if peds == null or rem > 16.0:
+		return false
+	var e: Dictionary = graph.edges[c.ei]
+	if not e["urban"]:
+		return false
+	var L: float = e["len"]
+	var smp: Array = graph.sample(c.ei, L - minf(rem, L) * 0.3, c.dir)
+	var at: Vector3 = smp[0]
+	var half := float(e["w"]) * 0.5 + 0.4
+	for rid in peds.peds:
+		var p: Pedestrian = peds.peds[rid]
+		if not is_instance_valid(p) or p.state in ["dead", "gone"]:
+			continue
+		var rel := p.global_position - at
+		rel.y = 0.0
+		if rel.length() < half + 3.0 and p._vel.length() > 0.3:
+			return true
+	return false
+
+
+# ------------------------------------------------------------------ feux tricolores
+## 0 vert, 1 orange, 2 rouge, pour le troncon ei qui arrive au carrefour n
+func light_color(n: int, ei: int) -> int:
+	var L: Dictionary = lights[n]
+	var g: int = L["groups"].get(ei, 0)
+	var t := fmod(Time.get_ticks_msec() / 1000.0 + float(L["offset"]), LIGHT_CYCLE)
+	var half := LIGHT_CYCLE * 0.5
+	var local := t - (0.0 if g == 0 else half)
+	if local < 0.0:
+		local += LIGHT_CYCLE
+	if local < 10.0:
+		return 0
+	if local < 12.5:
+		return 1
+	return 2
+
+
+func _make_traffic_lights() -> void:
+	for gi in 2:
+		var row: Array = []
+		for col in [Color(0.1, 1.0, 0.25), Color(1.0, 0.65, 0.05), Color(1.0, 0.1, 0.05)]:
+			var m := StandardMaterial3D.new()
+			m.albedo_color = col * 0.25
+			m.emission_enabled = true
+			m.emission = col
+			m.emission_energy_multiplier = 0.0
+			row.append(m)
+		_light_mats.append(row)
+	var pole_m := VehicleModel.mat(Color(0.18, 0.2, 0.22), 0.6, 0.5)
+	var box_m := VehicleModel.mat(Color(0.08, 0.08, 0.08), 0.2, 0.6)
+	for n in graph.nodes.size():
+		var arms: Array = []
+		var big := 0
+		var urban := false
+		for ei in graph.node_edges[n]:
+			var e: Dictionary = graph.edges[ei]
+			if not e["car"] or e["kind"] == "service":
+				continue
+			arms.append(ei)
+			if int(e["rank"]) >= 5:
+				big += 1
+			urban = urban or e["urban"]
+		# feux aux grands carrefours de ville (au moins 4 branches, dont 2 rues importantes)
+		if not urban or arms.size() < 4 or big < 2:
+			continue
+		var np := graph.nodes[n]
+		var groups := {}
+		var ref := Vector3.ZERO
+		for ei in arms:
+			var d := graph.car_dir_from(ei, n)
+			var away: Vector3 = graph.sample(ei, 3.0, d if d != 0 else (1 if graph.edges[ei]["a"] == n else -1))[1]
+			if ref == Vector3.ZERO:
+				ref = away
+			groups[ei] = 0 if absf(away.dot(ref)) > 0.6 else 1
+		lights[n] = {"groups": groups, "offset": 0.0}   # tous les feux sur le meme cycle (affichage partage)
+		# un feu a droite de chaque arrivee
+		for ei in arms:
+			var e: Dictionary = graph.edges[ei]
+			var dir_in := 1 if e["b"] == n else -1
+			if e["oneway"] and dir_in != 1:
+				continue
+			var L: float = e["len"]
+			var smp: Array = graph.sample(ei, maxf(L - minf(9.0, L * 0.5), 0.0), dir_in)
+			var tan: Vector3 = smp[1]
+			var right := tan.cross(Vector3.UP).normalized()
+			var p: Vector3 = smp[0] + right * (float(e["w"]) * 0.5 + 0.7)
+			var root := Node3D.new()
+			root.name = "Feu"
+			add_child(root)
+			root.global_transform = Transform3D(Basis.looking_at(tan, Vector3.UP), p)
+			var pole := MeshInstance3D.new()
+			var cyl := CylinderMesh.new()
+			cyl.top_radius = 0.06
+			cyl.bottom_radius = 0.07
+			cyl.height = 3.0
+			pole.mesh = cyl
+			pole.material_override = pole_m
+			pole.position = Vector3(0, 1.5, 0)
+			root.add_child(pole)
+			var bx := MeshInstance3D.new()
+			var bm := BoxMesh.new()
+			bm.size = Vector3(0.32, 0.9, 0.22)
+			bx.mesh = bm
+			bx.material_override = box_m
+			bx.position = Vector3(0, 2.75, 0)
+			root.add_child(bx)
+			var g: int = groups[ei]
+			for k in 3:
+				var lamp := MeshInstance3D.new()
+				var sm := SphereMesh.new()
+				sm.radius = 0.1
+				sm.height = 0.2
+				lamp.mesh = sm
+				lamp.material_override = _light_mats[g][2 - k]
+				lamp.position = Vector3(0, 2.75 + 0.27 - k * 0.27, 0.12)
+				root.add_child(lamp)
+			root.set_meta("node", n)
+
+
+func _update_lights() -> void:
+	if lights.is_empty():
+		return
+	for gi in 2:
+		var col := 0
+		var t := fmod(Time.get_ticks_msec() / 1000.0, LIGHT_CYCLE)
+		var local := t - (0.0 if gi == 0 else LIGHT_CYCLE * 0.5)
+		if local < 0.0:
+			local += LIGHT_CYCLE
+		col = 0 if local < 10.0 else (1 if local < 12.5 else 2)
+		if col == _light_state[gi]:
+			continue
+		_light_state[gi] = col
+		for k in 3:
+			(_light_mats[gi][k] as StandardMaterial3D).emission_energy_multiplier = 3.0 if k == col else 0.0
 
 
 func _choose_next(c: TrafficVehicle) -> void:

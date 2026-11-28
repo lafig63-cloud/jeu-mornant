@@ -41,18 +41,39 @@ class Terrain:
         return i0, i1, j0, j1
 
     # ------------------------------------------------------------------
+    def _sample_mix(self, x, z, W, R):
+        """Altitude du terrain en cours de terrassement (H0 melange avec les routes deja posees)."""
+        g = self.g
+        fx = (np.asarray(x, np.float64) - g.x0) / g.s
+        fz = (np.asarray(z, np.float64) - g.z0) / g.s
+        i = np.clip(np.floor(fx).astype(int), 0, g.nx - 2)
+        j = np.clip(np.floor(fz).astype(int), 0, g.nz - 2)
+        u = np.clip(fx - i, 0, 1)
+        v = np.clip(fz - j, 0, 1)
+
+        def at(jj, ii):
+            w = W[jj, ii]
+            return self.H[jj, ii] * (1 - w) + R[jj, ii] * w
+        a, b, c, d = at(j, i), at(j, i + 1), at(j + 1, i), at(j + 1, i + 1)
+        lower = (u + v) <= 1
+        return np.where(lower, a + (b - a) * u + (c - a) * v, d + (c - d) * (1 - u) + (b - d) * (1 - v))
+
     def flatten_roads(self, roads, blend=7.0):
-        """Rend la chaussee plate en travers et lisse en long, comme une vraie route."""
+        """Rend la chaussee plate en travers et lisse en long, comme une vraie route.
+        Les routes sont posees de la plus importante a la plus petite : chaque route part du
+        terrain deja terrasse par les precedentes, donc les raccords aux carrefours tombent juste."""
         g = self.g
         W = np.zeros_like(self.H)        # poids de la route la plus forte
         R = np.zeros_like(self.H)        # altitude de cette route
         P = np.full(self.H.shape, -1)    # rang
         todo = [r for r in roads if not (r["bridge"] or r["tunnel"])]
-        for road in todo:   # profils calcules sur le relief d'origine
-            road["profile"] = road_profile(self, road["xz"])
-        for road in sorted(todo, key=lambda r: ROAD_STYLE[r["kind"]][1]):
-            pts, hs = road["profile"]
-            half = road["w"] / 2 + road.get("flat_extra", 0.0)
+        todo.sort(key=lambda r: (-ROAD_STYLE[r["kind"]][1], -r["xz"].length))
+        S = g.s
+        for road in todo:
+            pts, hs = road_profile(self, road["xz"], sampler=lambda x, z: self._sample_mix(x, z, W, R))
+            road["profile"] = (pts, hs)
+            # rubans pleins jusqu'au bord + une maille : pas de bosse du terrain sous la chaussee
+            half = road["w"] / 2 + max(road.get("flat_extra", 0.0), 1.5)
             rank = ROAD_STYLE[road["kind"]][1]
             for k in range(len(pts) - 1):
                 p, q = pts[k], pts[k + 1]
@@ -65,8 +86,8 @@ class Terrain:
                                                 max(p[0], q[0]) + r, max(p[1], q[1]) + r)
                 if i1 < i0 or j1 < j0:
                     continue
-                xs = g.x0 + np.arange(i0, i1 + 1) * g.s
-                zs = g.z0 + np.arange(j0, j1 + 1) * g.s
+                xs = g.x0 + np.arange(i0, i1 + 1) * S
+                zs = g.z0 + np.arange(j0, j1 + 1) * S
                 X, Z = np.meshgrid(xs, zs)
                 t = np.clip(((X - p[0]) * d[0] + (Z - p[1]) * d[1]) / L2, 0, 1)
                 dist = np.hypot(X - (p[0] + t * d[0]), Z - (p[1] + t * d[1]))
@@ -74,12 +95,41 @@ class Terrain:
                 w = np.clip(1 - (dist - half - 1.0) / blend, 0, 1)
                 w = w * w * (3 - 2 * w)
                 sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
-                better = (w > W[sl]) | ((w >= 0.999) & (rank > P[sl]))
+                better = (w > W[sl] + 1e-6) | ((w >= 0.999) & (W[sl] < 0.999))
                 better &= w > 0
                 W[sl] = np.where(better, w, W[sl])
                 R[sl] = np.where(better, hr, R[sl])
                 P[sl] = np.where(better, rank, P[sl])
         self.H = self.H * (1 - W) + R * W
+        self._seat_roads(todo)
+
+    def _seat_roads(self, roads):
+        """Aucun point du terrain ne doit depasser de la chaussee (sinon : "trous" d'herbe dans
+        la route et bosses pour les voitures). On abaisse le terrain sous chaque route et une
+        maille autour, juste sous la surface de la chaussee."""
+        g = self.g
+        for road in roads:
+            pts, hs = road["profile"]
+            top = hs + 0.05 + ROAD_STYLE[road["kind"]][1] * 0.01 - 0.04
+            reach = road["w"] / 2 + g.s * 1.05
+            for k in range(len(pts) - 1):
+                p, q = pts[k], pts[k + 1]
+                d = q - p
+                L2 = float(d @ d)
+                if L2 < 1e-6:
+                    continue
+                i0, i1, j0, j1 = self._cells_in(min(p[0], q[0]) - reach, min(p[1], q[1]) - reach,
+                                                max(p[0], q[0]) + reach, max(p[1], q[1]) + reach)
+                if i1 < i0 or j1 < j0:
+                    continue
+                xs = g.x0 + np.arange(i0, i1 + 1) * g.s
+                zs = g.z0 + np.arange(j0, j1 + 1) * g.s
+                X, Z = np.meshgrid(xs, zs)
+                t = np.clip(((X - p[0]) * d[0] + (Z - p[1]) * d[1]) / L2, 0, 1)
+                dist = np.hypot(X - (p[0] + t * d[0]), Z - (p[1] + t * d[1]))
+                lim = top[k] + (top[k + 1] - top[k]) * t
+                sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
+                self.H[sl] = np.where(dist < reach, np.minimum(self.H[sl], lim), self.H[sl])
 
     def normals(self):
         s = self.g.s
@@ -90,20 +140,22 @@ class Terrain:
         return n / np.linalg.norm(n, axis=-1, keepdims=True)
 
 
-def road_profile(terrain, line, step=4.0, window=24.0):
-    """Points de la route tous les `step` m + altitude lissee le long de la route."""
+def road_profile(terrain, line, step=4.0, window=24.0, sampler=None):
+    """Points de la route tous les `step` m + altitude lissee le long de la route.
+    Les extremites gardent exactement l'altitude du terrain (raccords aux carrefours)."""
     L = line.length
     n = max(int(np.ceil(L / step)), 1)
     pts = np.array([line.interpolate(L * k / n).coords[0] for k in range(n + 1)])
-    h = terrain.sample(pts[:, 0], pts[:, 1])
+    h = (sampler or terrain.sample)(pts[:, 0], pts[:, 1])
     k = max(int(window / (L / n) / 2), 1) if n > 2 else 0
     if k > 0:
-        # moyenne glissante qui garde les extremites (raccords aux carrefours)
         pad = np.concatenate([np.full(k, h[0]), h, np.full(k, h[-1])])
         ker = np.ones(2 * k + 1) / (2 * k + 1)
         hs = np.convolve(pad, ker, mode="valid")
+        tt = np.linspace(0.0, 1.0, len(hs))
+        hs = hs + (h[0] - hs[0]) * (1 - tt) + (h[-1] - hs[-1]) * tt
     else:
-        hs = h
+        hs = h.copy()
     return pts, hs
 
 

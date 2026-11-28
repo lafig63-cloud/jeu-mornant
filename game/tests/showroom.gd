@@ -72,10 +72,14 @@ func _ready() -> void:
 		px += 1.1
 	cam = Camera3D.new()
 	w.add_child(cam)
-	shots = [
-		["vehicules_1.png", Vector3(14, 4.5, 13), Vector3(14, 0.8, 0)],
-		["vehicules_2.png", Vector3(44, 4.5, 13), Vector3(44, 0.8, 0)],
-		["vehicules_3.png", Vector3(66, 5.5, 16), Vector3(66, 1.0, 0)],
+	shots = []
+	var vx := 10.0
+	var vi := 1
+	while vx < x:
+		shots.append(["vehicules_%d.png" % vi, Vector3(vx, 4.5, 14), Vector3(vx, 0.8, 0)])
+		vx += 22.0
+		vi += 1
+	shots += [
 		["habitants.png", Vector3(11, 1.8, 6.5), Vector3(11, 1.0, 14)],
 		["habitants_proche.png", Vector3(4, 1.6, 10.5), Vector3(4, 1.1, 14)],
 		["habitants_dos.png", Vector3(16, 1.7, 19.5), Vector3(16, 1.0, 14)],

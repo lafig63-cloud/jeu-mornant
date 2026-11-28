@@ -20,6 +20,25 @@ var npcs := {}          # id -> NPC
 var money := 50.0       # porte-monnaie du joueur (euros)
 var items := {}         # objets du joueur : nom -> quantite
 var waypoint := Vector3.INF   # destination indiquee par un habitant ("demander le chemin")
+# survie (voir scripts/life/survival.gd)
+var health := 100.0
+var max_health := 100.0
+var stamina := 100.0
+var max_stamina := 100.0      # augmente en courant et a la salle de sport (jusqu'a 200)
+var hunger := 80.0            # 100 = rassasie, 0 = affame (on perd de la vie)
+var strength := 1.0           # force des coups (salle de sport, jusqu'a 2.0)
+
+
+func stats_dict() -> Dictionary:
+	return {"health": health, "stamina": stamina, "max_stamina": max_stamina, "hunger": hunger, "strength": strength}
+
+
+func load_stats(d: Dictionary) -> void:
+	health = clampf(float(d.get("health", health)), 1.0, max_health)
+	max_stamina = clampf(float(d.get("max_stamina", max_stamina)), 100.0, 200.0)
+	stamina = clampf(float(d.get("stamina", stamina)), 0.0, max_stamina)
+	hunger = clampf(float(d.get("hunger", hunger)), 0.0, 100.0)
+	strength = clampf(float(d.get("strength", strength)), 1.0, 2.0)
 
 signal item_added(item: String)
 

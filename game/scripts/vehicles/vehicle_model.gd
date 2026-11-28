@@ -27,6 +27,21 @@ const SHAPES := {
 		"cab": [[.39, .62], [.58, .98], [.72, 1], [.95, .665]], "haut": 0.7},
 	"supercar": {"bas": [[0, .2], [0, .38], [.06, .47], [.35, .58], [.95, .66], [1, .6], [1, .2]],
 		"cab": [[.32, .58], [.5, .97], [.62, 1], [.9, .665]], "haut": 0.64},
+	"monospace": {"bas": [[0, .2], [0, .5], [.07, .6], [.2, .64], [.98, .64], [1, .56], [1, .2]],
+		"cab": [[.2, .64], [.36, .97], [.9, 1], [.985, .64]], "haut": 0.82},
+	"microcar": {"bas": [[0, .22], [0, .5], [.05, .58], [.22, .6], [.97, .62], [1, .56], [1, .22]],
+		"cab": [[.23, .6], [.36, .98], [.88, 1], [.96, .62]], "haut": 0.84},
+	"4x4": {"bas": [[0, .3], [0, .56], [.03, .6], [.22, .62], [.99, .62], [1, .58], [1, .3]],
+		"cab": [[.23, .62], [.3, .98], [.97, 1], [.99, .62]], "haut": 0.86, "roue_secours": true},
+	"cabriolet": {"bas": [[0, .22], [0, .5], [.05, .62], [.36, .68], [.97, .7], [1, .62], [1, .22]],
+		"cab": [[.37, .68], [.47, .98], [.5, .98], [.45, .68]], "haut": 0.75, "cabrio": true},
+	"compacte_sport": {"bas": [[0, .18], [0, .45], [.06, .56], [.33, .62], [.97, .64], [1, .55], [1, .18]],
+		"cab": [[.34, .62], [.54, .96], [.84, 1], [.96, .64]], "haut": 0.74, "aileron": true},
+	"muscle": {"bas": [[0, .2], [0, .5], [.04, .6], [.42, .64], [.97, .66], [1, .58], [1, .2]],
+		"cab": [[.43, .64], [.58, .97], [.76, 1], [.97, .665]], "haut": 0.72, "aileron": true},
+	"camion": {"bas": [[0, .14], [0, .34], [.04, .4], [1, .4], [1, .14]],
+		"cab": [[.02, .4], [.06, .78], [.2, .8], [.21, .4]],
+		"caisse": [[.22, .38], [.22, 1], [1, 1], [1, .38]], "haut": 0.92},
 	"bus": {"bas": [[0, .1], [0, .36], [1, .36], [1, .1]],
 		"cab": [[0, .36], [.004, .86], [1, .86], [1, .36]],
 		"caisse": [[0, .86], [.012, 1], [.99, 1], [1, .86]], "haut": 0.99},
@@ -93,7 +108,9 @@ func _build_car() -> void:
 	_add_mesh(_prism(_profile(shp["bas"], L, H), W * 0.5, W * 0.49), paint)
 	_add_mesh(_prism(_profile(shp["cab"], L, H), W * 0.47, W * 0.5 * top), glass)
 	if shp.has("caisse"):
-		_add_mesh(_prism(_profile(shp["caisse"], L, H), W * 0.495, W * 0.5 * top), paint)
+		_add_mesh(_prism(_profile(shp["caisse"], L, H), W * 0.495, W * 0.5 * top), paint if livery != "pompiers" else mat(Color(0.75, 0.05, 0.05), 0.3, 0.4))
+	elif shp.get("cabrio", false):
+		pass   # decapotable : pas de toit
 	else:
 		# toit peint par-dessus la vitre
 		var cab: Array = shp["cab"]
@@ -105,6 +122,21 @@ func _build_car() -> void:
 			var u0 := float(roof_pts[0][0]) + 0.01
 			var u1 := float(roof_pts[-1][0]) - 0.01
 			_box(Vector3(W * top * 0.98, 0.05, (u1 - u0) * L), Vector3(0, H * 0.995, -L * 0.5 + (u0 + u1) * 0.5 * L), paint)
+	if shp.get("aileron", false):
+		_box(Vector3(W * 0.86, 0.04, 0.3), Vector3(0, float(shp["bas"][-2][1]) * H + 0.14, L * 0.5 - 0.2), dark)
+		for sx in [-1.0, 1.0]:
+			_box(Vector3(0.04, 0.12, 0.08), Vector3(sx * W * 0.36, float(shp["bas"][-2][1]) * H + 0.07, L * 0.5 - 0.2), dark)
+	if shp.get("cabrio", false):
+		# interieur visible : sieges et tableau de bord
+		var seat := mat(Color(0.35, 0.18, 0.1), 0.0, 0.7)
+		for sx in [-1.0, 1.0]:
+			_box(Vector3(W * 0.3, 0.5, 0.12), Vector3(sx * W * 0.2, 0.7 * H + 0.2, -L * 0.5 + 0.62 * L), seat)
+	if shp.get("roue_secours", false):
+		var sp := CylinderMesh.new()
+		sp.top_radius = r * 0.95
+		sp.bottom_radius = r * 0.95
+		sp.height = 0.22
+		_mi(sp, dark, lean_node).transform = Transform3D(Basis(Vector3.RIGHT, PI * 0.5), Vector3(0, H * 0.55, L * 0.5 + 0.12))
 	if shp.get("benne", false):
 		var z0 := -L * 0.5 + 0.61 * L
 		var bl := 0.39 * L
@@ -172,17 +204,32 @@ func _build_car() -> void:
 			# passage de roue sombre
 			_box(Vector3(0.05, r * 0.9, r * 2.3), Vector3(sx * (W * 0.5 + 0.005), r * 1.35, z), dark)
 			wheels.append(pivot)
-	if livery == "gendarmerie":
+	if livery == "taxi":
+		_box(Vector3(0.6, 0.16, 0.22), Vector3(0, H + 0.1, -L * 0.5 + 0.55 * L), mat(Color(0.95, 0.95, 0.9), 0.0, 0.5, 0.6))
+		var tl := Label3D.new()
+		tl.text = "TAXI"
+		tl.font_size = 40
+		tl.pixel_size = 0.004
+		tl.modulate = Color(0.1, 0.1, 0.1)
+		tl.outline_size = 0
+		tl.billboard = BaseMaterial3D.BILLBOARD_FIXED_Y
+		tl.position = Vector3(0, H + 0.1, -L * 0.5 + 0.55 * L)
+		tl.visibility_range_end = 50.0
+		lean_node.add_child(tl)
+	if livery in ["gendarmerie", "ambulance", "pompiers"]:
 		var white := mat(Color(0.95, 0.95, 0.95), 0.2, 0.4)
+		var band_col := {"gendarmerie": Color(0.95, 0.95, 0.95), "ambulance": Color(0.95, 0.35, 0.05),
+			"pompiers": Color(0.95, 0.95, 0.95)}[livery] as Color
+		white = mat(band_col, 0.2, 0.4)
 		for sx in [-1.0, 1.0]:
-			_box(Vector3(0.02, 0.11, L * 0.72), Vector3(sx * (W * 0.5 + 0.01), H * 0.46, 0.05), white)
+			_box(Vector3(0.02, 0.11 if livery == "gendarmerie" else 0.2, L * 0.72), Vector3(sx * (W * 0.5 + 0.01), H * 0.46, 0.05), white)
 			var lbl := Label3D.new()
-			lbl.text = "GENDARMERIE"
+			lbl.text = {"gendarmerie": "GENDARMERIE", "ambulance": "AMBULANCE", "pompiers": "SAPEURS-POMPIERS"}[livery]
 			lbl.font_size = 64
 			lbl.pixel_size = 0.0045
-			lbl.modulate = Color(0.96, 0.96, 0.96)
+			lbl.modulate = Color(0.96, 0.96, 0.96) if livery != "ambulance" else Color(0.1, 0.25, 0.7)
 			lbl.outline_size = 0
-			lbl.position = Vector3(sx * (W * 0.5 + 0.03), H * 0.36, 0.1)
+			lbl.position = Vector3(sx * (W * 0.5 + 0.03), H * 0.36 if livery == "gendarmerie" else H * 0.62, 0.1)
 			lbl.rotation.y = sx * PI * 0.5
 			lbl.visibility_range_end = 45.0
 			lean_node.add_child(lbl)
@@ -240,14 +287,23 @@ func _prism(poly: PackedVector2Array, hw_bot: float, hw_top: float) -> ArrayMesh
 	if area < 0.0:
 		poly.reverse()
 	var tris := Geometry2D.triangulate_polygon(poly)
+	# Godot affiche la face dont les sommets tournent dans le sens horaire vu de face :
+	# on verifie chaque triangle contre la normale voulue (sinon un flanc devient invisible)
+	var emit := func(a: Vector3, b: Vector3, c: Vector3, n: Vector3) -> void:
+		if (b - a).cross(c - a).dot(n) > 0.0:
+			var tmp := b
+			b = c
+			c = tmp
+		st.add_vertex(a)
+		st.add_vertex(b)
+		st.add_vertex(c)
 	for side in [-1.0, 1.0]:
 		for t in range(0, tris.size(), 3):
-			var ids := [tris[t], tris[t + 1], tris[t + 2]]
-			if side > 0.0:
-				ids = [tris[t], tris[t + 2], tris[t + 1]]
-			for k in ids:
+			var v: Array[Vector3] = []
+			for k in [tris[t], tris[t + 1], tris[t + 2]]:
 				var p := poly[k]
-				st.add_vertex(Vector3(side * hw.call(p.y), p.y, p.x))
+				v.append(Vector3(side * hw.call(p.y), p.y, p.x))
+			emit.call(v[0], v[1], v[2], Vector3(side, 0, 0))
 	for i in poly.size():
 		var a := poly[i]
 		var b := poly[(i + 1) % poly.size()]
@@ -255,8 +311,10 @@ func _prism(poly: PackedVector2Array, hw_bot: float, hw_top: float) -> ArrayMesh
 		var ra := Vector3(hw.call(a.y), a.y, a.x)
 		var lb := Vector3(-hw.call(b.y), b.y, b.x)
 		var rb := Vector3(hw.call(b.y), b.y, b.x)
-		for v in [la, ra, rb, la, rb, lb]:
-			st.add_vertex(v)
+		var d := b - a
+		var n := Vector3(0, -d.x, d.y)   # profil dans le sens trigo : normale exterieure
+		emit.call(la, ra, rb, n)
+		emit.call(la, rb, lb, n)
 	st.generate_normals()
 	return st.commit()
 

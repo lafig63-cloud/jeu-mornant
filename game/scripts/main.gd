@@ -34,6 +34,7 @@ var graph := RoadGraph.new()
 var peds: PedestrianManager
 var traffic: TrafficManager
 var interaction: InteractionMenu
+var survival: Survival
 var last_car: Car
 var _parked := {}            # emplacement de stationnement -> Car
 var _parked_t := 0.0
@@ -45,7 +46,8 @@ var _crash_cd := 0.0
 
 ## vehicules gares au depart : un de chaque gamme pour essayer
 const START_FLEET := ["scooter", "citadine", "trail", "compacte", "tacot", "suv", "coupe", "fourgon", "break",
-	"vipere", "fusee", "berline", "pickup", "citadine", "compacte", "suv", "tacot", "break"]
+	"vipere", "fusee", "berline", "pickup", "gti", "cabriolet", "muscle", "tout_terrain", "monospace",
+	"voiturette", "roadster", "limousine", "camion", "taxi", "ambulance"]
 const PARKED_BY_LEVEL := [8, 20, 32, 48]
 
 
@@ -127,10 +129,16 @@ func _on_world_ready() -> void:
 		rig.yaw = atan2(-to.x, -to.z)
 	hud.setup(world.get_minimap_texture(), world.meta["landcover_rect"], world.meta["attribution"])
 	hud.set_pois(Game.pois)
+	if not graph.edges.is_empty():
+		hud.minimap.set_graph(graph)
+		hud.bigmap.set_graph(graph)
 	_spawn_npcs()
 	_make_signs()
 	_make_storefronts()
 	_make_beacon()
+	survival = Survival.new(self)
+	survival.name = "Survie"
+	add_child(survival)
 	interaction = InteractionMenu.new(hud)
 	interaction.name = "Discussion"
 	add_child(interaction)
@@ -371,6 +379,11 @@ func _setup_inputs() -> void:
 	_bind("toggle_help", [KEY_F1], [])
 	_bind("quality", [KEY_F2], [])
 	_bind("pause", [KEY_ESCAPE], [JOY_BUTTON_START])
+	_bind("attack", [KEY_C], [])
+	_bind("eat", [KEY_G], [])
+	var mb := InputEventMouseButton.new()
+	mb.button_index = MOUSE_BUTTON_LEFT
+	InputMap.action_add_event("attack", mb)
 	# gachettes de la manette pour accelerer / freiner
 	_bind("move_forward", [], [], [JOY_AXIS_TRIGGER_RIGHT, 1.0])
 	_bind("move_back", [], [], [JOY_AXIS_TRIGGER_LEFT, 1.0])
@@ -634,6 +647,7 @@ func _process(delta: float) -> void:
 	if focus_node == player:
 		heading = player.heading()
 	var spd := current_car.speed_kmh if current_car else 0.0
+	hud.minimap.cam_yaw = rig.yaw
 	hud.update_state(pos, heading, _town, _street, spd, current_car != null)
 	# indication "monter en voiture"
 	var hint := ""

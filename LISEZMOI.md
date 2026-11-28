@@ -48,6 +48,8 @@ Vos sauvegardes et réglages ne sont jamais effacés par une mise à jour.
 | Sauter / frein à main | Espace | A |
 | Parler à un habitant, entrer dans un lieu, monter / descendre, voler un véhicule | E ou F | Y |
 | Choisir une réponse pendant une discussion | 1 à 7 (ou pavé numérique) | |
+| Coup de poing | clic gauche ou C | |
+| Manger (pain, repas, courses...) | G | |
 | Remettre la voiture sur ses roues | R | Select |
 | Grande carte | Tab | X |
 | Aide à l'écran | F1 | |
@@ -63,6 +65,29 @@ Vos sauvegardes et réglages ne sont jamais effacés par une mise à jour.
 - Voitures, motos et bus roulent en respectant (presque tous) le code de la route.
   Chaque véhicule a une gamme de 1 à 5 étoiles : plus c'est rare, plus c'est rapide.
 - Pour tout recommencer à zéro : supprimez le fichier `monde.json` (voir game/quests/LISEZMOI-QUETES.md).
+
+### Survie
+
+- Sous la mini-carte : **vie** (vert), **endurance** (bleu) et **faim** (orange).
+- Courir vide l'endurance. Plus vous courez souvent, plus elle augmente (jusqu'au double).
+  À la **salle de sport** (lieu « Sport », touche E devant), une séance coûte 8 € et augmente
+  l'endurance et la force des coups.
+- La faim baisse avec le temps : achetez à manger (baguette, repas au restaurant...) puis touche **G**.
+  À zéro, vous perdez de la vie.
+- Chutes, accidents, voitures et bagarres font perdre de la vie. À zéro : vous vous réveillez à
+  l'hôpital (ou à la pharmacie la plus proche), avec des frais médicaux.
+- Frapper ou tuer un habitant a des conséquences : il peut riposter ou fuir, sa famille vous en veut,
+  et si un témoin ou un gendarme vous voit, vous êtes **recherché** (étoiles en haut à droite).
+  Les gendarmes vous poursuivent ; s'ils vous attrapent, c'est l'amende. Cachez-vous un moment
+  pour qu'ils perdent votre trace.
+- La mini-carte tourne avec la caméra ; les lieux proches portent une lettre, expliquée à droite.
+
+### Mettre à jour la carte avec les données officielles (OpenStreetMap + IGN)
+
+Sur la page GitHub du dépôt : onglet **Actions** > **Générer la carte** > **Run workflow**.
+GitHub télécharge OpenStreetMap (routes, sens uniques, bâtiments, commerces, parcs, places, lacs)
+et l'IGN (hauteur des bâtiments, relief), refait la carte (environ 10 minutes) et la publie :
+il suffit ensuite de relancer **Lancer-Mornant.bat**.
 
 ### Si le jeu est lent
 

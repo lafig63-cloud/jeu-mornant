@@ -14,7 +14,7 @@ extends Node3D
 signal initial_load_done
 
 const DATA_DIR := "res://data/world/"
-const COLLIDE_LAYERS := ["terrain", "buildings", "bridges", "sidewalks", "fences", "props_solid"]
+const COLLIDE_LAYERS := ["terrain", "roads", "buildings", "bridges", "sidewalks", "fences", "props_solid"]
 const NO_SHADOW_LAYERS := ["roads", "water", "bridges", "sidewalks"]
 
 var load_radius := 800.0

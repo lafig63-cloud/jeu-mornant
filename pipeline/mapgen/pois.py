@@ -5,6 +5,8 @@ import unicodedata
 import numpy as np
 from shapely.geometry import Point
 from shapely.strtree import STRtree
+from .features import ROAD_STYLE
+from shapely.ops import nearest_points
 
 # (mots-cles dans la categorie source, identifiant de categorie, libelle affiche)
 CATEGORIES = [
@@ -99,18 +101,31 @@ def export(places, terrain, buildings, network, rect):
             if hits:
                 bidx = min(hits, key=lambda j: bpolys[j].distance(pt))
                 ring = bpolys[bidx].exterior
-                # porte : point du batiment le plus proche de la route
-                if rtree is not None:
-                    near = rtree.query_nearest(bpolys[bidx].centroid, max_distance=60.0)
-                    if len(near):
-                        road = road_lines[int(near[0])]
-                        q = road.interpolate(road.project(bpolys[bidx].centroid))
-                        d = ring.interpolate(ring.project(q))
-                        frame = _facade_frame(ring, q, bpolys[bidx])
-                        c = bpolys[bidx].centroid
-                        v = np.array([d.x - c.x, d.y - c.y])
-                        v = v / (np.linalg.norm(v) + 1e-9)
-                        door = (d.x + v[0] * 1.2, d.y + v[1] * 1.2)
+                # porte : sur la facade qui donne sur la rue principale du batiment
+                # (une vraie rue nommee plutot qu'une allee de service ou un chemin derriere)
+                bp = bpolys[bidx]
+                q = None
+                if not bp.contains(pt) and bp.exterior.distance(pt) < 6.0:
+                    q = pt     # point OSM pose devant l'entree : on le suit
+                elif rtree is not None:
+                    best, best_score = None, 1e9
+                    for j in rtree.query(bp.buffer(45.0)):
+                        r = network.veh[int(j)]
+                        dist = r["xz"].distance(bp)
+                        if dist > 45.0:
+                            continue
+                        minor = r["kind"] in ("service", "track", "footway", "path", "cycleway", "steps")
+                        score = dist + (25.0 if minor else 0.0) - (6.0 if r.get("name") else 0.0) \
+                            - ROAD_STYLE[r["kind"]][1] * 0.8
+                        if score < best_score:
+                            best, best_score = r["xz"], score
+                    if best is not None:
+                        q = nearest_points(best, bp)[0]
+                if q is not None:
+                    d = ring.interpolate(ring.project(q))
+                    frame = _facade_frame(ring, q, bp)
+                    n = frame[2]
+                    door = (d.x + n[0] * 1.2, d.y + n[1] * 1.2)
         y = float(terrain.sample(door[0], door[1]))
         uid = _slug(p["name"]) + "_" + hashlib.md5(f"{p['name']}{x:.0f}{z:.0f}".encode()).hexdigest()[:4]
         item = {"id": uid, "name": p["name"], "category": cid, "label": label,

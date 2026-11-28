@@ -85,7 +85,7 @@ func _ready() -> void:
 	_exclude = [get_rid()]
 	# collisions : bas de caisse + habitacle
 	var g := -_ride
-	var clear := _radius * 0.55
+	var clear := _radius * 0.9   # bas de caisse haut : on peut monter sur un trottoir
 	var belt := H * 0.62
 	_add_shape(Vector3(W * 0.95 if not is_moto else 0.5, belt - clear, L * 0.98), Vector3(0, g + (clear + belt) * 0.5, 0))
 	if not is_moto:

@@ -145,11 +145,19 @@ def build_roads(network, roads, terrain, add_to_chunk):
             hc = h0 + (h1 - h0) * S / max(L, 1e-6) + lift
             hl = hr = hc
         else:
-            Lp = pts - right * half
-            Rp = pts + right * half
-            hcen = terrain.sample(pts[:, 0], pts[:, 1]) + lift
-            hl = np.maximum(terrain.sample(Lp[:, 0], Lp[:, 1]) + lift, hcen)
-            hr = np.maximum(terrain.sample(Rp[:, 0], Rp[:, 1]) + lift, hcen)
+            prof = road.get("profile")
+            if prof is not None:
+                # chaussee lisse : altitude du profil en long, plate en travers
+                ppts, phs = prof
+                pal = np.concatenate([[0.0], np.cumsum(np.linalg.norm(np.diff(ppts, axis=0), axis=1))])
+                hcen = np.interp(S * (pal[-1] / max(L, 1e-6)), pal, phs) + lift
+                hl = hr = hcen
+            else:
+                Lp = pts - right * half
+                Rp = pts + right * half
+                hcen = terrain.sample(pts[:, 0], pts[:, 1]) + lift
+                hl = np.maximum(terrain.sample(Lp[:, 0], Lp[:, 1]) + lift, hcen)
+                hr = np.maximum(terrain.sample(Rp[:, 0], Rp[:, 1]) + lift, hcen)
         layer = "bridges" if road["bridge"] else "roads"
         for a, b in split_pieces(pts):
             P = pts[a:b + 1]
@@ -157,6 +165,12 @@ def build_roads(network, roads, terrain, add_to_chunk):
             c = np.repeat(col[a:b + 1], 2, axis=0)
             mid = P[len(P) // 2]
             add_to_chunk(mid[0], mid[1], layer, mat, pos, nrm, uv, c, idx)
+            if not road["bridge"] and road.get("profile") is not None:
+                # bas-cotes : petite bande qui descend sous le terrain (pas de vide sous le bord)
+                for side, hh in ((-1, hl), (1, hr)):
+                    E = P + right[a:b + 1] * half * side
+                    yy = hh[a:b + 1]
+                    _skirt(add_to_chunk, E, yy - 0.7, yy - 0.005, side, right[a:b + 1], mid)
             if road["bridge"]:
                 pos2 = pos.copy()
                 pos2[:, 1] -= 0.6
@@ -187,6 +201,29 @@ def build_roads(network, roads, terrain, add_to_chunk):
         uv = P.copy()
         c = np.tile([0.0, 0.0, 0.0, 0.3], (len(P), 1))
         add_to_chunk(jn["pos"][0], jn["pos"][1], "roads", mat, pos, nrm, uv, c, np.arange(len(P)))
+
+
+UV_RECT = None   # (x0, z0, largeur, profondeur) de la texture du sol, fixe par build_world
+
+
+def _skirt(add_to_chunk, E, y0, y1, side, right, mid):
+    """Bas-cote : bande qui descend du bord de la chaussee sous le terrain, habillee comme le
+    sol (meme texture, normale vers le haut) pour boucher le vide sans se voir."""
+    n = len(E)
+    if n < 2 or UV_RECT is None:
+        return
+    pos = np.empty((2 * n, 3))
+    pos[0::2] = np.stack([E[:, 0], y0, E[:, 1]], axis=1)
+    pos[1::2] = np.stack([E[:, 0], y1, E[:, 1]], axis=1)
+    nn = np.stack([right[:, 0] * side, np.zeros(n), right[:, 1] * side], axis=1)
+    up = np.tile([0.0, 1.0, 0.0], (2 * n, 1))
+    ux0, uz0, uw, ud = UV_RECT
+    uv = np.stack([(pos[:, 0] - ux0) / uw, (pos[:, 2] - uz0) / ud], axis=1)
+    k = np.arange(n - 1)
+    a, b, c_, dd = 2 * k, 2 * k + 1, 2 * k + 2, 2 * k + 3
+    idx = np.stack([a, c_, b, b, c_, dd], axis=1).ravel()
+    col = np.zeros((2 * n, 4), np.float32)
+    add_to_chunk(mid[0], mid[1], "roads", "terrain", pos, up, uv, col, _orient(pos, idx, np.repeat(nn, 2, axis=0)))
 
 
 def wall_strip(add_to_chunk, pts, y0, y1, material, layer, color, thickness=0.0):

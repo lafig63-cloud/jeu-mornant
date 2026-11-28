@@ -27,6 +27,7 @@ var data := {}
 var jobs := {}                    # id -> definition
 var residents: Array = []         # Dictionary par habitant (index = rid)
 var by_job := {}                  # metier -> Array[int]
+var dead_list: Array = []         # habitants morts (rid)
 var memory := {}                  # "rid" -> {aff, met, last, n}
 var graph: RoadGraph
 var ready_ok := false
@@ -94,6 +95,9 @@ func setup(g: RoadGraph, homes_path: String) -> void:
 			_poi_by_cat[c] = []
 		_poi_by_cat[c].append(i)
 	_generate(homes)
+	for rid in dead_list:
+		if rid < residents.size():
+			residents[rid]["dead"] = true
 	ready_ok = true
 
 
@@ -606,7 +610,8 @@ func state_at(r: Dictionary, t := -1.0) -> Dictionary:
 	var dest: Vector3 = cur["p"]
 	var dist := prev.distance_to(dest)
 	var dur := _travel(prev, dest)
-	var st := {"act": cur, "idx": d * 100 + i, "pos": dest, "moving": false, "car": false, "dest": dest, "from": prev}
+	var st := {"act": cur, "idx": d * 100 + i, "pos": dest, "moving": false, "car": false, "dest": dest, "from": prev,
+		"dead": r.get("dead", false)}
 	if dist > 15.0 and m < float(cur["t"]) + dur:
 		var f := clampf((m - float(cur["t"])) / maxf(dur, 0.01), 0.0, 1.0)
 		st["pos"] = prev.lerp(dest, f)
@@ -617,7 +622,7 @@ func state_at(r: Dictionary, t := -1.0) -> Dictionary:
 
 ## Visible dehors : en train de marcher, ou a une activite exterieure (devant la boutique, parc...)
 func is_outside(st: Dictionary) -> bool:
-	if st["car"]:
+	if st.get("dead", false) or st["car"]:
 		return false
 	if st["moving"]:
 		return true
@@ -715,10 +720,28 @@ func nearest_with_job(job: String, pos: Vector3) -> int:
 
 
 # ------------------------------------------------------------------ sauvegarde
+## Un habitant meurt : il ne reapparaitra plus (memorise dans la sauvegarde)
+func kill(rid: int) -> void:
+	if rid < 0 or rid >= residents.size():
+		return
+	residents[rid]["dead"] = true
+	if not dead_list.has(rid):
+		dead_list.append(rid)
+	for o in residents[rid]["rel"]:
+		var kind: String = residents[rid]["rel"][o]
+		if kind == "famille" or kind == "ami":
+			change_affinity(int(o), -60.0)
+
+
+func is_dead(rid: int) -> bool:
+	return bool(residents[rid].get("dead", false))
+
+
 func save() -> void:
 	var f := FileAccess.open(SAVE_FILE, FileAccess.WRITE)
 	if f:
-		f.store_string(JSON.stringify({"time": time_min, "memory": memory, "money": Game.money, "items": Game.items}))
+		f.store_string(JSON.stringify({"time": time_min, "memory": memory, "money": Game.money, "items": Game.items,
+			"stats": Game.stats_dict(), "dead": dead_list}))
 
 
 func _load_save() -> void:
@@ -731,6 +754,9 @@ func _load_save() -> void:
 	memory = d.get("memory", {})
 	Game.money = float(d.get("money", Game.money))
 	Game.items = d.get("items", {})
+	Game.load_stats(d.get("stats", {}))
+	for rid in d.get("dead", []):
+		dead_list.append(int(rid))
 
 
 func _exit_tree() -> void:

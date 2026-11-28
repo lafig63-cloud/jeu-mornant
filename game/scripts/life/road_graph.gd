@@ -208,3 +208,42 @@ func random_point_near(p: Vector3, radius: float, rng: RandomNumberGenerator) ->
 		if n >= 0:
 			return nodes[n]
 	return p
+
+
+## Point du trottoir le plus proche de p (cote de la rue ou se trouve p).
+## Sert a ne jamais faire apparaitre un pieton au milieu d'une maison ou sur un toit.
+func snap_sidewalk(p: Vector3, max_d := 120.0) -> Vector3:
+	var c := _cell(p)
+	var best := Vector3.INF
+	var best_d := max_d * max_d
+	var seen := {}
+	for dz in range(-1, 2):
+		for dx in range(-1, 2):
+			for n in _grid.get(c + Vector2i(dx, dz), []):
+				for ei in node_edges[n]:
+					if seen.has(ei):
+						continue
+					seen[ei] = true
+					var e: Dictionary = edges[ei]
+					var k: String = e["kind"]
+					if k == "motorway" or k == "trunk":
+						continue
+					var pts: PackedVector3Array = e["pts"]
+					for i in range(pts.size() - 1):
+						var a := pts[i]
+						var b := pts[i + 1]
+						var ab := Vector2(b.x - a.x, b.z - a.z)
+						var ap := Vector2(p.x - a.x, p.z - a.z)
+						var t := clampf(ap.dot(ab) / maxf(ab.length_squared(), 0.0001), 0.0, 1.0)
+						var q := a.lerp(b, t)
+						var d := Vector2(p.x - q.x, p.z - q.z).length_squared()
+						if d < best_d:
+							best_d = d
+							var off := 0.0
+							if e["car"]:
+								off = float(e["w"]) * 0.5 + 1.0
+							var side := Vector2(ab.y, -ab.x).normalized()
+							if side.dot(ap) < 0.0:
+								side = -side
+							best = q + Vector3(side.x, 0, side.y) * off
+	return best if best != Vector3.INF else p

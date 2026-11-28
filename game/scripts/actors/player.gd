@@ -8,6 +8,7 @@ extends CharacterBody3D
 
 var camera_yaw := 0.0     # fourni par la camera, pour se deplacer "vers l'avant de l'ecran"
 var active := true
+var can_sprint := true    # faux quand on est a bout de souffle (voir survival.gd)
 var model: Humanoid
 
 var _gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity", 9.8)
@@ -27,7 +28,7 @@ func _ready() -> void:
 	cs.position.y = 0.9
 	add_child(cs)
 	_shape = cs
-	model = Humanoid.new()
+	model = Humanoid.new({"sex": "h", "age": 28, "top": "tshirt", "top_col": Color(0.15, 0.35, 0.8), "bottom": "jean", "bottom_col": Color(0.1, 0.12, 0.25)})
 	add_child(model)
 
 
@@ -36,7 +37,7 @@ func _physics_process(delta: float) -> void:
 		return
 	var input := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var dir := Basis(Vector3.UP, camera_yaw) * Vector3(input.x, 0, input.y)
-	var speed := run_speed if Input.is_action_pressed("sprint") else walk_speed
+	var speed := run_speed if Input.is_action_pressed("sprint") and can_sprint else walk_speed
 	var target := dir * speed
 	var accel := 12.0 if is_on_floor() else 3.0
 	velocity.x = move_toward(velocity.x, target.x, accel * speed * delta)
