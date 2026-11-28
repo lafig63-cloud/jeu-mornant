@@ -63,4 +63,12 @@ jobs:
           git add -A game/data/world
           if git diff --cached --quiet; then echo "Carte inchangee"; exit 0; fi
           git commit -m "Carte regeneree depuis OpenStreetMap + IGN (${{ inputs.communes }})"
-          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          # -X theirs : en cas de conflit avec une carte publiee entre-temps, la carte qu'on vient
+          # de generer gagne (sinon la publication echouait sans bruit)
+          ok=0
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          [ "$ok" = 1 ] || { echo "Publication impossible"; exit 1; }
