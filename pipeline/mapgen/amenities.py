@@ -1,4 +1,6 @@
 """Remplit les grands espaces qui etaient vides : cimetieres (mur d'enceinte, allees de tombes),
+# NB : tombes et fontaines vont dans la couche "buildings" (toujours affichee) : la couche
+# props_solid est masquee selon la distance au centre de la tuile, les tombes disparaissaient.
 parkings (places peintes + emplacements pour des voitures garees), places (fontaine, arbres,
 bancs, lampadaires)."""
 import math
@@ -78,11 +80,11 @@ def cemeteries(add, landuse, terrain, carriage, blds):
             cs = [(x, z) for (x, z), _ in its]
             ys = terrain.sample(np.array([c[0] for c in cs]), np.array([c[1] for c in cs]))
             # dalle
-            boxes(add, cs, [(0.95, 0.28, 2.0)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "props_solid",
+            boxes(add, cs, [(0.95, 0.28, 2.0)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "buildings",
                   (0.62, 0.62, 0.6, 0.0), where=cs[0])
             # stele a la tete de la tombe
             hc = [(c[0] + v[0] * -0.9, c[1] + v[1] * -0.9) for c in cs]
-            boxes(add, hc, [(0.8, 0.95, 0.14)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "props_solid",
+            boxes(add, hc, [(0.8, 0.95, 0.14)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "buildings",
                   (0.5, 0.5, 0.5, 0.0), where=cs[0])
             n_graves += len(cs)
     return n_graves
@@ -145,8 +147,8 @@ def plazas(add, props, landuse, terrain, blocked_union):
                 ang = k * math.pi / 4
                 seg.append((c.x + math.cos(ang) * 2.3, c.y + math.sin(ang) * 2.3))
             boxes(add, seg, [(1.9, 0.6, 0.35)] * 8, [-(k * math.pi / 4 + math.pi / 2) for k in range(8)], [y] * 8,
-                  "stone", "props_solid", (0.75, 0.72, 0.66, 0.0), where=(c.x, c.y))
-            boxes(add, [(c.x, c.y)], [(0.6, 1.8, 0.6)], [0.0], [y], "stone", "props_solid", (0.7, 0.68, 0.62, 0.0),
+                  "stone", "buildings", (0.75, 0.72, 0.66, 0.0), where=(c.x, c.y))
+            boxes(add, [(c.x, c.y)], [(0.6, 1.8, 0.6)], [0.0], [y], "stone", "buildings", (0.7, 0.68, 0.62, 0.0),
                   where=(c.x, c.y))
             boxes(add, [(c.x, c.y)], [(4.2, 0.05, 4.2)], [math.pi / 8], [y + 0.35], "pool", "water", (1, 1, 1, 0.0),
                   where=(c.x, c.y))
