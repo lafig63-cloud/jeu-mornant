@@ -6,6 +6,9 @@ render_mode diffuse_burley;
 // couleur du sol (2 m / pixel) et classes de sol (R = classe, G = orientation des rangs, B = variante)
 uniform sampler2D landcover : source_color, filter_linear_mipmap_anisotropic, repeat_disable;
 uniform sampler2D classes : filter_nearest, repeat_disable;
+// photos aeriennes IGN (1 m / pixel), meme rectangle que landcover
+uniform sampler2D ortho : source_color, filter_linear_mipmap_anisotropic, repeat_disable;
+uniform bool use_ortho = false;
 
 varying vec3 world_pos;
 varying vec3 world_normal;
@@ -76,9 +79,21 @@ void fragment() {
 	} else if (cls == 11) {    // terre nue
 		col = mix(col, vec3(0.48, 0.40, 0.30), 0.5) * (0.85 + 0.3 * n);
 	}
-	// pentes fortes : terre / roche
 	float slope = 1.0 - world_normal.y;
-	col = mix(col, vec3(0.42, 0.37, 0.30) * (0.8 + 0.4 * n), smoothstep(0.32, 0.58, slope));
+	if (use_ortho) {
+		// la vraie couleur vient de la photo ; le dessin ne garde que le grain de pres (rangs, gravier...)
+		vec3 lw = vec3(0.299, 0.587, 0.114);
+		vec3 o = texture(ortho, UV).rgb;
+		float lo = dot(o, lw);
+		o = mix(vec3(lo), o, 1.2) * vec3(1.04, 1.01, 0.94);
+		float grain = clamp(dot(col, lw) / max(dot(base, lw), 0.04), 0.8, 1.2);
+		float near = 1.0 - smoothstep(30.0, 120.0, length(world_pos - CAMERA_POSITION_WORLD));
+		col = o * mix(1.0, grain, near * 0.7) * (0.94 + 0.12 * n);
+		rough = 0.95;
+	} else {
+		// pentes fortes : terre / roche
+		col = mix(col, vec3(0.42, 0.37, 0.30) * (0.8 + 0.4 * n), smoothstep(0.32, 0.58, slope));
+	}
 	ALBEDO = col;
 	ROUGHNESS = rough;
 	SPECULAR = 0.2;

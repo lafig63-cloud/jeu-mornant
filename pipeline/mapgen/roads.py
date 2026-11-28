@@ -1,5 +1,6 @@
 """Maillages des routes, voies ferrees et cours d'eau (rubans poses sur le terrain)."""
 import numpy as np
+from shapely.geometry import LineString, Point
 import shapely
 
 from .features import ROAD_STYLE, CENTER_LINE
@@ -150,7 +151,12 @@ def build_roads(network, roads, terrain, add_to_chunk):
                 # chaussee lisse : altitude du profil en long, plate en travers
                 ppts, phs = prof
                 pal = np.concatenate([[0.0], np.cumsum(np.linalg.norm(np.diff(ppts, axis=0), axis=1))])
-                hcen = np.interp(S * (pal[-1] / max(L, 1e-6)), pal, phs) + lift
+                # position de chaque point sur le profil par projection (le troncon dessine peut
+                # etre raccourci aux carrefours : un simple etirement decalait l'altitude de
+                # plusieurs cm et le terrain (cale sur le profil) depassait de la chaussee)
+                pline = LineString(ppts)
+                sp = np.array([pline.project(Point(float(q[0]), float(q[1]))) for q in pts])
+                hcen = np.interp(sp, pal, phs) + lift
                 hl = hr = hcen
             else:
                 Lp = pts - right * half

@@ -34,6 +34,7 @@ from mapgen import bdtopo                                       # noqa: E402
 from mapgen import roadgraph, connect, amenities                                    # noqa: E402
 from mapgen.meshutil import triangulate                        # noqa: E402
 from mapgen import landcover                                   # noqa: E402
+from mapgen import ortho, lidar                                # noqa: E402
 from mapgen.network import Network, SIDEWALK_W, CURB_H         # noqa: E402
 from mapgen.water import Water                                 # noqa: E402
 from mapgen.parcels import Parcels                             # noqa: E402
@@ -281,8 +282,33 @@ def main():
     write_texture_import(os.path.join(out, "landcover.png"), mipmaps=True)
     write_texture_import(os.path.join(out, "minimap.png"), mipmaps=False)
     write_texture_import(os.path.join(out, "classes.png"), mipmaps=False)
+    ortho_file = None
+    if args.dem == "ign":
+        try:
+            oimg = ortho.fetch(R.x0, R.z0, R.x1, R.z1, frame, os.path.join(cache, "ortho"),
+                               px=cfg.get("ortho_px_m", 1.0), log=log)
+            oimg.save(os.path.join(out, "ortho.jpg"), quality=82)
+            write_texture_import(os.path.join(out, "ortho.jpg"), mipmaps=True)
+            ortho_file = "ortho.jpg"
+            sources_used.add("IGN BD ORTHO")
+        except Exception as e:
+            log(f"  !! photos aeriennes IGN indisponibles ({e}) : sol dessine")
     props = Props(terrain)
-    props.trees(landcover.tree_points(R, tcls, data, frame))
+    tree_rows = landcover.tree_points(R, tcls, data, frame)
+    if args.dem == "ign":
+        # vrais arbres mesures par le LiDAR HD de l'IGN (position + hauteur) ; on garde seulement
+        # les vergers et les arbres OSM semes autrement (petits arbres que le LiDAR peut manquer)
+        try:
+            chm, ref = lidar.canopy(R.x0, R.z0, R.x1, R.z1, frame, os.path.join(cache, "lidar"), log=log)
+            real = lidar.trees(chm, ref, data["buildings"], net.carriage)
+            kept = [t for t in tree_rows if t[3] <= 0.5]
+            log(f"  LiDAR HD : {len(real)} vrais arbres (au lieu de {len(tree_rows) - len(kept)} semes au hasard)")
+            tree_rows = kept + real
+            sources_used.add("IGN LiDAR HD")
+            del chm
+        except Exception as e:
+            log(f"  !! LiDAR HD indisponible ({e}) : arbres semes")
+    props.trees(tree_rows)
     props.street_furniture(net, sidewalks, parcels.all_blds, water_union)
     props.gardens(parcels)
     props.vineyards(data["landuse"])
@@ -341,6 +367,7 @@ def main():
         "chunk_size": C,
         "bounds": [gx0, gz0, gx1, gz1],
         "landcover_rect": list(uv_rect),
+        "ortho": ortho_file,
         "towns": [{"id": t["id"], "name": t["name"],
                    "boundary": [[round(x, 1), round(z, 1)] for x, z in
                                 frame.geom_to_xz(t["boundary"]).simplify(8).exterior.coords]} for t in towns],
@@ -444,6 +471,10 @@ def attribution(map_sources, dem):
         lines.append("Donnees reorganisees par Overture Maps Foundation (overturemaps.org), licence ODbL / CDLA")
     if any("BD TOPO" in s for s in map_sources):
         lines.append("Batiments : IGN BD TOPO, Licence Ouverte Etalab 2.0")
+    if any("LiDAR" in s for s in map_sources):
+        lines.append("Arbres : IGN LiDAR HD, Licence Ouverte Etalab 2.0")
+    if any("BD ORTHO" in s for s in map_sources):
+        lines.append("Photos aeriennes : IGN BD ORTHO, Licence Ouverte Etalab 2.0")
     if "IGN" in dem:
         lines.append("Relief : IGN RGE ALTI, Licence Ouverte Etalab 2.0")
     else:

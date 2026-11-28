@@ -62,7 +62,7 @@ def cemeteries(add, landuse, terrain, carriage, blds):
                 strip(add, np.asarray(w.coords), terrain, 1.9, 0.4, "wall_low", "fences", (0.78, 0.74, 0.66, 0.0))
         # tombes en rangees le long du grand axe, avec des allees
         u, v, ctr, R = _axes(poly)
-        inner = prep(poly.buffer(-2.0))
+        inner = prep(poly.buffer(-3.0))
         yaw = math.atan2(v[0], v[1])     # longueur des tombes (axe z local) le long de v
         items = []
         rng = np.random.default_rng(int(abs(ctr[0] * 7 + ctr[1])) % 100000)
@@ -80,11 +80,11 @@ def cemeteries(add, landuse, terrain, carriage, blds):
             cs = [(x, z) for (x, z), _ in its]
             ys = terrain.sample(np.array([c[0] for c in cs]), np.array([c[1] for c in cs]))
             # dalle
-            boxes(add, cs, [(0.95, 0.28, 2.0)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "buildings",
+            boxes(add, cs, [(0.8, 0.18, 1.8)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "buildings",
                   (0.62, 0.62, 0.6, 0.0), where=cs[0])
             # stele a la tete de la tombe
-            hc = [(c[0] + v[0] * -0.9, c[1] + v[1] * -0.9) for c in cs]
-            boxes(add, hc, [(0.8, 0.95, 0.14)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "buildings",
+            hc = [(c[0] + v[0] * -0.8, c[1] + v[1] * -0.8) for c in cs]
+            boxes(add, hc, [(0.6, 0.65, 0.12)] * len(cs), [yaw] * len(cs), list(ys - 0.05), "stone", "buildings",
                   (0.5, 0.5, 0.5, 0.0), where=cs[0])
             n_graves += len(cs)
     return n_graves

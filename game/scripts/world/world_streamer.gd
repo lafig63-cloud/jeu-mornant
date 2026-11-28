@@ -38,6 +38,7 @@ var _far_material: ShaderMaterial
 var _timer := 0.0
 var _initial_done := false
 var _landcover: Texture2D
+var _ortho: Texture2D        # photos aeriennes IGN (si la carte a ete generee avec)
 var _shapes_cache := {}
 var _mask_img: Image
 var _mask_tex: ImageTexture
@@ -63,6 +64,9 @@ func load_world() -> bool:
 	for c in meta["chunks"]:
 		_chunks[Vector2i(int(c["key"][0]), int(c["key"][1]))] = c
 	_landcover = load(DATA_DIR + "landcover.png")
+	var of: Variant = meta.get("ortho")
+	if of is String and ResourceLoader.exists(DATA_DIR + String(of)):
+		_ortho = load(DATA_DIR + String(of))
 	_make_materials()
 	PropLibrary.meshes()     # construit les modeles ici (fil principal) avant les fils separes
 	apply_quality()
@@ -117,6 +121,9 @@ func _shader(path: String, params := {}) -> ShaderMaterial:
 func _make_materials() -> void:
 	_materials["terrain"] = _shader("res://shaders/terrain.gdshader", {
 		"landcover": _landcover, "classes": load(DATA_DIR + "classes.png")})
+	if _ortho:
+		_materials["terrain"].set_shader_parameter("ortho", _ortho)
+		_materials["terrain"].set_shader_parameter("use_ortho", true)
 	_materials["road"] = _shader("res://shaders/road.gdshader", {"surface": 0})
 	_materials["paved"] = _shader("res://shaders/road.gdshader", {"surface": 1})
 	_materials["track"] = _shader("res://shaders/road.gdshader", {"surface": 2})
@@ -148,7 +155,7 @@ func _make_materials() -> void:
 	marking.albedo_color = Color(0.92, 0.92, 0.88)
 	marking.roughness = 0.6
 	_materials["marking"] = marking
-	_far_material = _shader("res://shaders/far_terrain.gdshader", {"landcover": _landcover})
+	_far_material = _shader("res://shaders/far_terrain.gdshader", {"landcover": _ortho if _ortho else _landcover})
 
 
 func _apply_materials(mi: MeshInstance3D) -> void:

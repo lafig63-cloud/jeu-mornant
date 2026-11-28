@@ -110,12 +110,16 @@ class Terrain:
         voisine plus basse ne doit pas creuser le terrain sous le bord d'une autre route."""
         g = self.g
         NEG = -1e9
-        core = np.full(self.H.shape, NEG)   # sous une chaussee
+        POS = 1e9
+        core = np.full(self.H.shape, POS)   # sous une chaussee (la plus BASSE : le terrain ne doit
+                                            # jamais depasser d'aucune chaussee, les bas-cotes
+                                            # descendent 1,6 m sous le bord et cachent le reste)
+        shoulder = np.full(self.H.shape, NEG)  # bord immediat d'une chaussee (la plus haute)
         near = np.full(self.H.shape, NEG)   # a moins d'une maille d'une chaussee
         fill = np.full(self.H.shape, NEG)   # bas-cotes a remblayer
         for road in roads:
             pts, hs = road["profile"]
-            top = hs + 0.05 + ROAD_STYLE[road["kind"]][1] * 0.01 - 0.04
+            top = hs + 0.05 + ROAD_STYLE[road["kind"]][1] * 0.01 - 0.06
             half = road["w"] / 2
             reach = half + g.s * 1.05
             for k in range(len(pts) - 1):
@@ -135,10 +139,11 @@ class Terrain:
                 dist = np.hypot(X - (p[0] + t * d[0]), Z - (p[1] + t * d[1]))
                 lim = top[k] + (top[k + 1] - top[k]) * t
                 sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
-                core[sl] = np.where(dist < half + 0.6, np.maximum(core[sl], lim), core[sl])
+                core[sl] = np.where(dist < half, np.minimum(core[sl], lim), core[sl])
+                shoulder[sl] = np.where(dist < half + 0.6, np.maximum(shoulder[sl], lim), shoulder[sl])
                 near[sl] = np.where(dist < reach, np.maximum(near[sl], lim), near[sl])
                 fill[sl] = np.where(dist < half + 3.0, np.maximum(fill[sl], lim - 0.3), fill[sl])
-        cap = np.where(core > NEG, core, near)
+        cap = np.where(core < POS, core, np.where(shoulder > NEG, shoulder, near))
         H = np.maximum(self.H, fill)                    # pas de fosse au bord de la route
         self.H = np.where(cap > NEG, np.minimum(H, cap), H)
 
