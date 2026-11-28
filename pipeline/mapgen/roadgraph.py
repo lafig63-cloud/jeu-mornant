@@ -55,6 +55,26 @@ def build(network, terrain, all_roads):
                     s = L.project(pt)
                     if 1.0 < s < L.length - 1.0:
                         cuts[j].append(s)
+    # carrefours en X : deux routes qui partagent un point au milieu de chacune (meme noeud OSM)
+    # -> on coupe les deux, sinon la circulation ne peut pas tourner a ce croisement
+    for i, r in enumerate(roads):
+        if r.get("bridge"):
+            continue
+        vi = {(round(x, 1), round(z, 1)) for x, z in lines[i].coords[1:-1]}
+        if not vi:
+            continue
+        for j in tree.query(lines[i]):
+            j = int(j)
+            if j <= i or roads[j].get("bridge"):
+                continue
+            for x, z in lines[j].coords[1:-1]:
+                if (round(x, 1), round(z, 1)) in vi:
+                    pt = Point(x, z)
+                    si, sj = lines[i].project(pt), lines[j].project(pt)
+                    if 1.0 < si < lines[i].length - 1.0:
+                        cuts[i].append(si)
+                    if 1.0 < sj < lines[j].length - 1.0:
+                        cuts[j].append(sj)
     # noeuds : extremites accrochees sur une grille de 1 m
     node_id, nodes = {}, []
 

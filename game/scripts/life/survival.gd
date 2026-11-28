@@ -234,10 +234,7 @@ func _on_poi(poi: Dictionary) -> void:
 func punch() -> void:
 	_punch_cd = 0.55
 	var pl := _player()
-	pl.model.gesture = "dispute"
-	get_tree().create_timer(0.4).timeout.connect(func() -> void:
-		if is_instance_valid(pl):
-			pl.model.gesture = "")
+	pl.model.punch()
 	if main.peds == null:
 		return
 	var fwd := Vector3(-sin(pl.heading()), 0, -cos(pl.heading()))
@@ -255,8 +252,20 @@ func punch() -> void:
 			best = p
 	if best == null:
 		return
-	var dmg := 22.0 * Game.strength * _rng.randf_range(0.8, 1.2)
-	hit_ped(best, dmg, pl.global_position)
+	# on se tourne vers celui qu'on frappe, le coup porte au moment ou le bras est tendu
+	var to := best.global_position - pl.global_position
+	pl.model.rotation.y = atan2(-to.x, -to.z)
+	var target := best
+	get_tree().create_timer(0.14).timeout.connect(func() -> void:
+		if not is_instance_valid(target) or target.state in ["dead", "gone"]:
+			return
+		if target.model:
+			target.model.hit_react()
+		var push := target.global_position - pl.global_position
+		push.y = 0.0
+		target.global_position += push.normalized() * 0.35
+		var dmg := 22.0 * Game.strength * _rng.randf_range(0.8, 1.2)
+		hit_ped(target, dmg, pl.global_position))
 
 
 ## Un habitant recoit un coup (du joueur)

@@ -14,26 +14,32 @@ CATEGORIES = [
     (("bakery", "boulangerie", "pastry"), "boulangerie", "Boulangerie"),
     (("pharmacy", "pharmacie"), "pharmacie", "Pharmacie"),
     (("butcher",), "boucherie", "Boucherie"),
-    (("supermarket", "grocery", "convenience", "hypermarket"), "supermarche", "Supermarché"),
-    (("pizza", "restaurant", "fast_food", "brasserie", "kebab", "burger", "eatery"), "restaurant", "Restaurant"),
+    (("supermarket", "grocery", "convenience", "hypermarket", "greengrocer", "deli", "cheese", "farm", "organic",
+      "marketplace", "seafood", "wine", "beverages", "alcohol", "frozen_food", "health_food"), "supermarche", "Alimentation"),
+    (("pizza", "restaurant", "fast_food", "brasserie", "kebab", "burger", "eatery", "ice_cream", "food_court", "pastry_shop"), "restaurant", "Restaurant"),
     (("bar", "pub", "cafe", "coffee"), "bar", "Bar / Café"),
     (("tobacco", "newsagent", "kiosk", "tabac"), "tabac", "Tabac - Presse"),
     (("post_office", "post"), "poste", "La Poste"),
     (("bank", "atm"), "banque", "Banque"),
     (("church", "place_of_worship", "worship", "chapel", "religious"), "eglise", "Église"),
     (("school", "college", "kindergarten", "education"), "ecole", "École"),
-    (("doctor", "dentist", "hospital", "clinic", "medical", "physiotherap", "physiotherapist", "health", "nurse", "medicine", "dental", "surgery"), "sante", "Santé"),
+    (("doctor", "doctors", "dentist", "hospital", "clinic", "medical", "veterinary", "optometrist", "physiotherap", "physiotherapist", "health", "nurse", "medicine", "dental", "surgery"), "sante", "Santé"),
     (("hair", "barber", "beauty", "salon"), "coiffeur", "Coiffeur / Beauté"),
-    (("car_repair", "auto", "automotive", "car_dealer", "garage", "tire"), "garage", "Garage auto"),
+    (("car_repair", "auto", "automotive", "car_dealer", "garage", "tire", "tyres", "car", "car_parts", "motorcycle", "car_wash"), "garage", "Garage auto"),
     (("fuel", "gas_station", "petrol"), "station", "Station-service"),
     (("police", "gendarmerie", "police_station"), "gendarmerie", "Gendarmerie"),
     (("fire_station", "pompiers"), "pompiers", "Pompiers"),
     (("library",), "bibliotheque", "Bibliothèque"),
     (("museum", "gallery", "attraction", "monument", "historic"), "patrimoine", "Patrimoine"),
     (("hotel", "guest_house", "bed_and_breakfast", "camp", "campground", "lodging"), "hebergement", "Hébergement"),
-    (("sport", "stadium", "gym", "fitness", "swimming", "tennis", "football"), "sport", "Sport"),
+    (("sport", "sports", "stadium", "gym", "fitness", "fitness_centre", "sports_centre", "sports_hall", "swimming",
+      "swimming_pool", "tennis", "football", "dojo", "dance"), "sport", "Sport"),
     (("park", "playground", "garden"), "parc", "Parc"),
-    (("florist", "clothing", "shoe", "store", "shop", "boutique", "optician", "jewel", "hardware", "shopping"), "commerce", "Commerce"),
+    (("florist", "clothing", "clothes", "shoe", "shoes", "store", "shop", "boutique", "optician", "jewel", "jewelry", "hardware",
+      "shopping", "doityourself", "furniture", "electronics", "bicycle", "books", "gift", "variety_store", "mall",
+      "department_store", "pet", "toys", "interior_decoration", "garden_centre", "computer", "mobile_phone", "copyshop",
+      "stationery", "chocolate", "confectionery", "tea", "kitchen", "houseware", "second_hand", "charity", "cosmetics",
+      "perfumery", "photo", "music", "art", "craft", "fabric", "bed", "paint", "trade", "agrarian"), "commerce", "Commerce"),
 ]
 
 
@@ -74,6 +80,38 @@ def _facade_frame(ring, q, poly):
     if poly.contains(Point(d.x + n[0] * 0.3, d.y + n[1] * 0.3)):
         n = -n
     return np.array([d.x, d.y]), t, n
+
+
+def _free_facade_point(ring, q, poly, bpolys, btree, self_idx):
+    """Point de facade le plus proche de q qui donne vraiment sur l'exterieur : pas un mur
+    mitoyen colle au voisin (sinon l'enseigne se retrouvait dans la maison d'a cote), et un
+    pan de mur assez long pour la devanture."""
+    best, best_d = None, 1e9
+    L = ring.length
+    s = 0.0
+    while s < L:
+        p = ring.interpolate(s)
+        c, t, n = _facade_frame(ring, p, poly)
+        ok = True
+        for off in (1.0, 2.5):
+            out = Point(c[0] + n[0] * off, c[1] + n[1] * off)
+            for j in btree.query(out):
+                j = int(j)
+                if j != self_idx and bpolys[j].contains(out):
+                    ok = False
+                    break
+            if not ok:
+                break
+        if ok:
+            # pan de mur droit d'au moins 3 m autour du point
+            a = ring.interpolate(max(s - 1.5, 0.0))
+            b = ring.interpolate(min(s + 1.5, L))
+            straight = abs((b.x - a.x) * n[0] + (b.y - a.y) * n[1]) < 0.5
+            d = p.distance(q) + (0.0 if straight else 4.0)
+            if d < best_d:
+                best, best_d = p, d
+        s += 1.0
+    return best if best is not None else q
 
 
 def export(places, terrain, buildings, network, rect):
@@ -122,6 +160,7 @@ def export(places, terrain, buildings, network, rect):
                     if best is not None:
                         q = nearest_points(best, bp)[0]
                 if q is not None:
+                    q = _free_facade_point(ring, q, bp, bpolys, btree, bidx)
                     d = ring.interpolate(ring.project(q))
                     frame = _facade_frame(ring, q, bp)
                     n = frame[2]
@@ -141,10 +180,14 @@ def export(places, terrain, buildings, network, rect):
         if "_frame" in it:
             by_b.setdefault(it["building"], []).append(it)
     for group in by_b.values():
-        m = len(group)
+        # plusieurs lieux dans le meme batiment : on ne decale que ceux poses au meme endroit
+        frames = [it.pop("_frame") for it in group]
         for k, it in enumerate(group):
-            c, t, n = it.pop("_frame")
-            pos = c + t * (k - (m - 1) / 2) * 3.2 + n * 0.16
+            c, t, n = frames[k]
+            same = [j for j in range(len(group)) if np.linalg.norm(frames[j][0] - c) < 3.5]
+            m = len(same)
+            rank = same.index(k)
+            pos = c + t * (rank - (m - 1) / 2) * 3.4 + n * 0.16
             gy = float(terrain.sample(c[0], c[1]))
             it["sign"] = {"pos": [round(pos[0], 2), round(gy + 2.8, 2), round(pos[1], 2)],
                           "yaw": round(float(np.arctan2(n[0], n[1])), 3)}

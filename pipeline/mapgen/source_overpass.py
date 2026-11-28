@@ -2,6 +2,7 @@
 
 (c) les contributeurs d'OpenStreetMap, licence ODbL.
 """
+import hashlib
 import json
 import os
 import time
@@ -112,6 +113,9 @@ def _query(b):
   way["railway"="rail"]({b});
   node["natural"="tree"]({b});
   node["name"]["amenity"]({b}); node["name"]["shop"]({b}); node["name"]["tourism"]({b}); node["name"]["office"]({b});
+  node["name"]["leisure"~"fitness_centre|sports_centre|sports_hall|swimming_pool|stadium|dance"]({b});
+  way["name"]["leisure"~"fitness_centre|sports_centre|sports_hall|swimming_pool|stadium"]({b});
+  node["name"]["craft"]({b}); node["name"]["healthcare"]({b});
   way["name"]["amenity"]({b}); way["name"]["shop"]({b}); way["name"]["tourism"]({b});
 );
 out geom;"""
@@ -130,7 +134,9 @@ def fetch(bbox, cache_dir, tiles=3):
             y0 = ymin + (ymax - ymin) * j / tiles
             y1 = ymin + (ymax - ymin) * (j + 1) / tiles
             b = f"{y0},{x0},{y1},{x1}"
-            part = _run(_query(b), os.path.join(cache_dir, f"overpass_features_{tiles}_{i}_{j}.json"))
+            q = _query(b)
+            qh = hashlib.md5(q.encode()).hexdigest()[:8]   # requete modifiee -> nouveau telechargement
+            part = _run(q, os.path.join(cache_dir, f"overpass_features_{tiles}_{i}_{j}_{qh}.json"))
             for el in part.get("elements", []):
                 key = (el["type"], el["id"])
                 if key not in seen:
@@ -142,7 +148,7 @@ def fetch(bbox, cache_dir, tiles=3):
     for el in js.get("elements", []):
         t = el.get("tags", {})
         typ = el["type"]
-        poi_cat = " ".join(t.get(k, "") for k in ("amenity", "shop", "tourism", "office", "leisure")).strip()
+        poi_cat = " ".join(t.get(k, "") for k in ("amenity", "shop", "tourism", "leisure", "healthcare", "craft", "office")).strip()
         if t.get("name") and poi_cat and typ in ("node", "way"):
             if typ == "node":
                 pt = Point(el["lon"], el["lat"])

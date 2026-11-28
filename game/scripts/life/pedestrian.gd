@@ -114,7 +114,7 @@ func stand(t := 0.0) -> void:
 
 
 func busy() -> bool:
-	return state in ["talk", "fallen", "player_talk", "angry", "flee", "angry_run", "follow", "fight", "chase", "dead"]
+	return state in ["talk", "fallen", "player_talk", "angry", "flee", "angry_run", "follow", "fight", "chase", "dead", "approach"]
 
 
 func _physics_process(delta: float) -> void:
@@ -173,6 +173,19 @@ func _physics_process(delta: float) -> void:
 			if Life.time_min > follow_until:
 				say(Life.line("suivre_fin"))
 				stand(1.0)
+		"approach":
+			# vient aborder le joueur de lui-meme (voir conversation.gd)
+			_timer -= delta
+			if Game.player and is_instance_valid(Game.player):
+				var to := Game.player.global_position - global_position
+				to.y = 0.0
+				if to.length() > 1.7:
+					move = to.normalized()
+					spd = speed * 1.25
+				else:
+					face(Game.player.global_position)
+			if _timer <= 0.0:
+				stand(2.0)
 		"fight", "chase":
 			# bagarre (il riposte) ou gendarme qui poursuit le joueur
 			_timer -= delta
@@ -190,7 +203,9 @@ func _physics_process(delta: float) -> void:
 				face(tgt)
 				if state == "fight" and _hit_t <= 0.0 and Game.player is Player and (Game.player as Player).active:
 					_hit_t = 1.1
-					model.gesture = "dispute"
+					model.gesture = ""
+					model.punch()
+					(Game.player as Player).model.hit_react()
 					_push_player()
 					var sv: Node = main.get("survival") if main else null
 					if sv:

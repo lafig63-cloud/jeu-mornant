@@ -24,6 +24,7 @@ var collide_radius := 450.0
 var meta: Dictionary = {}
 var chunk_size := 500.0
 var focus := Vector3.ZERO
+var ahead := Vector3.ZERO     # decalage vers l'avant (vitesse du joueur) : on charge d'abord ce qui est devant
 
 var _chunks := {}        # Vector2i -> entree de world.json
 var _loaded := {}        # Vector2i -> {node, faces, props, details, mmis, col_state...}
@@ -207,7 +208,7 @@ func _push_result(r: Dictionary) -> void:
 static func _parse_glb(path: String, collide: Array) -> Dictionary:
 	## Lit un .glb : renvoie la scene (noeuds pas encore dans l'arbre) et, pour les couches
 	## solides, la liste des triangles (calculee ici, hors du fil principal).
-	var out := {"scene": null, "faces": []}
+	var out := {"scene": null, "faces": [], "fnames": []}
 	var bytes := FileAccess.get_file_as_bytes(path)
 	if bytes.is_empty():
 		return out
@@ -242,6 +243,7 @@ static func _parse_glb(path: String, collide: Array) -> Dictionary:
 						faces[base + i] = verts[idx[i]]
 			if not faces.is_empty():
 				out["faces"].append(faces)
+				out["fnames"].append(lname)
 	var scene := doc.generate_scene(state)
 	# selon la version de Godot, les maillages peuvent sortir en ImporterMeshInstance3D
 	for imi in scene.find_children("*", "ImporterMeshInstance3D", true, false):
@@ -263,11 +265,12 @@ func _load_far_task(path: String) -> void:
 
 
 func _load_chunk_task(key: Vector2i, glb: String, props: String) -> void:
-	var r := {"kind": "chunk", "key": key, "scene": null, "faces": [], "props": []}
+	var r := {"kind": "chunk", "key": key, "scene": null, "faces": [], "fnames": [], "props": []}
 	if glb != "":
 		var g := _parse_glb(data_path(glb), COLLIDE_LAYERS)
 		r["scene"] = g["scene"]
 		r["faces"] = g["faces"]
+		r["fnames"] = g["fnames"]
 	if props != "":
 		r["props"] = _parse_props(data_path(props))
 	_push_result(r)
@@ -410,16 +413,25 @@ func _dist(key: Vector2i) -> float:
 	return Vector2(cc.x - focus.x, cc.z - focus.z).length()
 
 
+## Distance "utile" : la plus petite entre la distance au joueur et la distance au point ou il
+## sera dans quelques secondes. Ce qui est devant se charge (et devient solide) en premier.
+func _dist_eff(key: Vector2i) -> float:
+	var cc := _chunk_center(key)
+	var d := Vector2(cc.x - focus.x, cc.z - focus.z).length()
+	var f := focus + ahead
+	return minf(d, Vector2(cc.x - f.x, cc.z - f.z).length())
+
+
 func _update_wanted() -> void:
 	var c := Vector2i(floori(focus.x / chunk_size), floori(focus.z / chunk_size))
-	var r := ceili(load_radius / chunk_size) + 1
+	var r := ceili((load_radius + ahead.length()) / chunk_size) + 1
 	var wanted: Array = []
 	for dz in range(-r, r + 1):
 		for dx in range(-r, r + 1):
 			var key := c + Vector2i(dx, dz)
 			if not _chunks.has(key) or _loaded.has(key) or _pending.has(key):
 				continue
-			var d := _dist(key)
+			var d := _dist_eff(key)
 			if d < load_radius:
 				wanted.append([d, key])
 	# les plus proches d'abord, et au plus 2 lectures en meme temps (memoire et processeur)
@@ -452,7 +464,7 @@ func _build_chunk(r: Dictionary) -> void:
 		return
 	var node := Node3D.new()
 	node.name = "chunk_%d_%d" % [key.x, key.y]
-	var c := {"node": node, "faces": r["faces"], "props": [], "details": [], "mmis": [],
+	var c := {"node": node, "faces": r["faces"], "fnames": r.get("fnames", []), "props": [], "details": [], "mmis": [],
 		"col_state": 0, "col_gen": 0, "col_nodes": []}
 	var scene: Node = r["scene"]
 	if scene:
@@ -489,10 +501,13 @@ func _build_chunk(r: Dictionary) -> void:
 
 # ------------------------------------------------------------------ collisions (pres du joueur)
 func _update_collisions() -> void:
-	for key in _loaded:
+	# les tuiles devant le joueur d'abord (en voiture rapide, le sol doit etre solide avant d'y arriver)
+	var keys := _loaded.keys()
+	keys.sort_custom(func(a: Vector2i, b: Vector2i) -> bool: return _dist_eff(a) < _dist_eff(b))
+	for key in keys:
 		var c: Dictionary = _loaded[key]
 		var d := _dist(key)
-		if d < collide_radius and c["col_state"] == 0:
+		if _dist_eff(key) < collide_radius and c["col_state"] == 0:
 			_queue_collisions(c)
 		elif d > collide_radius + 200.0 and c["col_state"] != 0:
 			# trop loin : on libere les collisions (elles seront recreees au retour)

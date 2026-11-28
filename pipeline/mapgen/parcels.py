@@ -49,6 +49,7 @@ class Parcels:
         if not sidewalks.is_empty:
             road_zone = road_zone.union(sidewalks.buffer(0.3))
         self.road_zone = road_zone
+        self.carriage = network.carriage
         lines = [r["xz"] for r in network.veh if not r["bridge"]] + [rect.exterior]
         faces = list(polygonize(unary_union(lines)))
         blocks = [f.difference(road_zone) for f in faces]
@@ -151,9 +152,20 @@ class Parcels:
                     segs.append({"line": extra, "front": True, "indus": False})
                 target = b["xz"].exterior.interpolate(b["xz"].exterior.project(gate))
                 self.driveways.append(LineString([gate.coords[0], target.coords[0]]))
+        # pas de muret / haie colle a la chaussee (sans trottoir) : les voitures s'y arretaient net
+        keep_off = self.carriage.buffer(2.0)
+        shapely.prepare(keep_off)
         for s in segs:
             if s["line"] is None or s["line"].length < 0.8:
                 continue
+            if s["line"].intersects(keep_off):
+                g = s["line"].difference(keep_off)
+                parts = [p for p in _lines(g) if p.length >= 1.5]
+                if not parts:
+                    continue
+                s["line"] = parts[0]
+                for extra in parts[1:]:
+                    segs.append({"line": extra, "front": s["front"], "indus": s["indus"]})
             # seulement les limites cote rue (muret ou haie) : les grillages inventes au fond
             # des jardins et autour des zones industrielles genaient plus qu'autre chose
             if s["indus"] or not s["front"]:

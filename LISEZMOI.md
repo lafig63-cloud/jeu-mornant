@@ -46,12 +46,12 @@ Vos sauvegardes et réglages ne sont jamais effacés par une mise à jour.
 | Caméra | souris (molette = zoom) | stick droit |
 | Courir | Maj | clic stick gauche |
 | Sauter / frein à main | Espace | A |
-| Parler à un habitant, entrer dans un lieu, monter / descendre, voler un véhicule | E ou F | Y |
-| Choisir une réponse pendant une discussion | 1 à 7 (ou pavé numérique) | |
+| Parler à un habitant, entrer / acheter dans un lieu, monter / descendre, voler un véhicule | E ou F | Y |
+| Discussion : passer une réplique / choisir (accepter, refuser, acheter) | E ou Espace / 1, 2 | |
 | Coup de poing | clic gauche ou C | |
 | Manger (pain, repas, courses...) | G | |
 | Remettre la voiture sur ses roues | R | Select |
-| Grande carte | Tab | X |
+| Grande carte (molette = zoom, clic-glisser = déplacer, Espace = recentrer) | Tab | X |
 | Aide à l'écran | F1 | |
 | Pause et crédits | Échap | Start |
 
@@ -61,7 +61,12 @@ Vos sauvegardes et réglages ne sont jamais effacés par une mise à jour.
   un métier, un caractère et un emploi du temps (travail, courses, bar le soir, messe le dimanche).
 - L'horloge du jeu tourne (1 minute du jeu = 2 secondes) : en haut à droite, l'heure et votre argent.
   La nuit, les fenêtres et les lampadaires s'allument.
-- Parlez à un habitant (E), puis choisissez avec 1 à 7. Il se souvient de vous (les cœurs = son affinité).
+- Parlez à un habitant (E) : la caméra passe en plans de cinéma (bandes noires, sous-titres).
+  Chaque discussion apporte quelque chose : un vrai lieu utile du coin (marqué sur la carte),
+  un conseil, une anecdote sur la commune, une rumeur... ou une **quête secondaire** payée
+  (faire une course, déposer un colis à la poste, porter une lettre, retrouver un objet perdu).
+  Les habitants viennent parfois vous aborder eux-mêmes. Ils se souviennent de vous.
+- Devant un commerce (boulangerie, tabac, pharmacie, bar...), touche E pour acheter.
 - Voitures, motos et bus roulent en respectant (presque tous) le code de la route.
   Chaque véhicule a une gamme de 1 à 5 étoiles : plus c'est rare, plus c'est rapide.
 - Pour tout recommencer à zéro : supprimez le fichier `monde.json` (voir game/quests/LISEZMOI-QUETES.md).

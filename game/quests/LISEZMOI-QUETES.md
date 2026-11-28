@@ -133,12 +133,14 @@ Ce qu'on peut modifier dans `vie.json` :
 | `dialogues` | toutes les répliques ; `{prenom}`, `{metier}`, `{rue}`, `{autre}`… sont remplacés |
 | `services` | ce que chaque métier propose (prix, objet donné, réponse) |
 
-**Discuter avec un habitant** : approche-toi et appuie sur **E**, puis choisis avec les touches
-**1 à 7** : saluer, discuter, complimenter, provoquer, service (selon son métier : acheter une
-baguette, un café, demander son chemin…), offrir 5 €, « suis-moi ». Chaque choix fait monter ou
-baisser son **affinité** avec toi (les cœurs), dont il se souvient (sauvegardé). Ses proches en
-entendent parler. Un habitant colérique provoqué peut te bousculer, un timide s'enfuit, un
-gendarme peut te mettre une amende.
+**Discuter avec un habitant** : approche-toi et appuie sur **E**. La discussion se joue toute
+seule en plans cinématiques (E ou Espace pour passer une réplique) ; les choix (touches **1**, **2**)
+n'apparaissent que pour une vraie décision : accepter / refuser une quête, acheter ce que vend un
+commerçant à son travail. Le contenu est tiré du monde réel : lieux de pois.json les plus proches
+(avec le nom de la rue), quêtes secondaires générées (`course`, `colis`, `lettre`, `perdu`, voir
+scripts/life/conversation.gd), rumeurs sur ses proches. Chaque discussion fait évoluer son
+**affinité** (sauvegardée). Les quêtes envoient le signal `resident_interacted` avec l'action
+`quete_secondaire` quand elles se terminent.
 
 ## 4. Les véhicules (`vehicules.json`)
 

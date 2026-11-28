@@ -28,17 +28,25 @@ var dialogue_text: RichTextLabel
 var clock_label: Label
 var money_label: Label
 var _toast_time := 0.0
+# mode cinematique (discussions) : bandes noires, sous-titres, choix
+var cine_top: ColorRect
+var cine_bottom: ColorRect
+var subtitle: RichTextLabel
+var choices_label: RichTextLabel
+var cinematic := false
+var _cine_k := 0.0
+var _hidden_by_cine: Array = []
 var credits_text := ""
 
 const HELP := """[b]Commandes[/b]  (clavier AZERTY ou QWERTY)
 Z Q S D / fleches : se deplacer / conduire
 Souris : tourner la camera   Molette : zoom
 Maj : courir      Espace : sauter / frein a main
-E ou F : parler a un habitant, entrer dans un lieu, monter / descendre, voler un vehicule
-1 a 7 : choix pendant une discussion (saluer, discuter, complimenter, provoquer...)
+E ou F : parler a un habitant, entrer / acheter dans un lieu, monter / descendre, voler un vehicule
+Discussion : E ou Espace pour passer une replique, 1 / 2 pour choisir (accepter, refuser...)
 Clic gauche ou C : coup de poing      G : manger (pain, repas...)
 R : remettre le vehicule sur ses roues
-Tab : grande carte      F1 : afficher/masquer l'aide
+Tab : grande carte (molette : zoom)      F1 : afficher/masquer l'aide
 F2 : qualite graphique (Sans echec / Basse / Moyenne / Haute)
 Echap : pause et credits"""
 
@@ -134,6 +142,7 @@ func _ready() -> void:
 	bigmap.offset_top = 60
 	bigmap.offset_bottom = -60
 	bigmap.visible = false
+	bigmap.process_mode = Node.PROCESS_MODE_ALWAYS
 	root.add_child(bigmap)
 
 	town_label = _label(root, 26, Vector2(24, 18))
@@ -245,6 +254,56 @@ func _ready() -> void:
 	dialogue_panel.visible = false
 	root.add_child(dialogue_panel)
 
+	cine_top = ColorRect.new()
+	cine_top.color = Color.BLACK
+	cine_top.set_anchors_preset(Control.PRESET_TOP_WIDE)
+	cine_top.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	root.add_child(cine_top)
+	cine_bottom = ColorRect.new()
+	cine_bottom.color = Color.BLACK
+	cine_bottom.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	cine_bottom.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	root.add_child(cine_bottom)
+	cine_top.visible = false
+	cine_bottom.visible = false
+	subtitle = RichTextLabel.new()
+	subtitle.bbcode_enabled = true
+	subtitle.fit_content = true
+	subtitle.scroll_active = false
+	subtitle.anchor_left = 0.5
+	subtitle.anchor_right = 0.5
+	subtitle.anchor_top = 1.0
+	subtitle.anchor_bottom = 1.0
+	subtitle.offset_left = -560
+	subtitle.offset_right = 560
+	subtitle.offset_top = -190
+	subtitle.offset_bottom = -110
+	subtitle.add_theme_font_size_override("normal_font_size", 24)
+	subtitle.add_theme_font_size_override("bold_font_size", 24)
+	subtitle.add_theme_color_override("font_outline_color", Color(0, 0, 0))
+	subtitle.add_theme_constant_override("outline_size", 7)
+	subtitle.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	subtitle.visible = false
+	root.add_child(subtitle)
+	choices_label = RichTextLabel.new()
+	choices_label.bbcode_enabled = true
+	choices_label.fit_content = true
+	choices_label.scroll_active = false
+	choices_label.anchor_left = 0.5
+	choices_label.anchor_right = 0.5
+	choices_label.anchor_top = 1.0
+	choices_label.anchor_bottom = 1.0
+	choices_label.offset_left = -560
+	choices_label.offset_right = 560
+	choices_label.offset_top = -95
+	choices_label.offset_bottom = -20
+	choices_label.add_theme_font_size_override("normal_font_size", 20)
+	choices_label.add_theme_color_override("font_outline_color", Color(0, 0, 0))
+	choices_label.add_theme_constant_override("outline_size", 6)
+	choices_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	choices_label.visible = false
+	root.add_child(choices_label)
+
 	Game.message.connect(show_toast)
 
 	loading_label = _label(root, 30, Vector2.ZERO)
@@ -354,6 +413,15 @@ func hide_dialogue() -> void:
 
 
 func _process(delta: float) -> void:
+	# bandes noires du mode cinematique (glissent depuis les bords)
+	var want := 1.0 if cinematic else 0.0
+	if _cine_k != want:
+		_cine_k = move_toward(_cine_k, want, delta * 2.5)
+		var h := get_viewport().get_visible_rect().size.y * 0.11 * (_cine_k * _cine_k * (3.0 - 2.0 * _cine_k))
+		cine_top.offset_bottom = h
+		cine_bottom.offset_top = -h
+		cine_top.visible = _cine_k > 0.0
+		cine_bottom.visible = _cine_k > 0.0
 	if _toast_time > 0.0:
 		_toast_time -= delta
 		toast_label.modulate.a = clampf(_toast_time, 0.0, 1.0)
@@ -362,15 +430,60 @@ func _process(delta: float) -> void:
 		damage_rect.color.a = _damage_a
 
 
+## Mode cinematique : bandes noires, interface masquee (mini-carte, barres, aide...)
+func set_cinematic(on: bool) -> void:
+	if on == cinematic:
+		return
+	cinematic = on
+	if on:
+		_hidden_by_cine.clear()
+		for c: CanvasItem in [minimap, legend_label, stat_bars, help_panel, hint_label, objective_label, street_label,
+				town_label, speed_label, wanted_label, dialogue_panel]:
+			if c and c.visible:
+				_hidden_by_cine.append(c)
+				c.visible = false
+	else:
+		for c: CanvasItem in _hidden_by_cine:
+			if is_instance_valid(c):
+				c.visible = true
+		_hidden_by_cine.clear()
+		subtitle.visible = false
+		choices_label.visible = false
+
+
+## Sous-titre facon film : nom du personnage en couleur, puis sa replique
+func show_subtitle(speaker: String, text: String, col := Color(1.0, 0.86, 0.3)) -> void:
+	subtitle.visible = true
+	subtitle.text = "[center][color=#%s][b]%s[/b][/color]  %s[/center]" % [col.to_html(false), speaker, text]
+
+
+func show_choices(opts: Array) -> void:
+	if opts.is_empty():
+		choices_label.visible = false
+		return
+	var line := ""
+	for i in opts.size():
+		line += "[color=#ffd84a][b]%d[/b][/color] %s      " % [i + 1, opts[i]]
+	choices_label.text = "[center]" + line + "[/center]"
+	choices_label.visible = true
+
+
 func toggle_help() -> void:
 	help_panel.visible = not help_panel.visible
 
 
 func toggle_map() -> void:
 	bigmap.visible = not bigmap.visible
+	if bigmap.visible:
+		bigmap.full_center = Vector2.INF
+		bigmap.player_pos = minimap.player_pos
+		bigmap.heading = minimap.heading
+		bigmap.queue_redraw()
 	minimap.visible = not bigmap.visible
 	legend_label.visible = not bigmap.visible
 	stat_bars.visible = not bigmap.visible
+	if bigmap.visible:
+		help_panel.visible = false
 
 
 func set_paused(on: bool) -> void:

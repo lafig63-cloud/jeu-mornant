@@ -25,6 +25,12 @@ var _phase := 0.0
 var _g_phase := 0.0
 var _fall := 0.0
 var _scale := 1.0
+var _punch_t := 0.0          # coup de poing en cours (s restantes)
+var _punch_side := 0
+var _hit_t := 0.0            # recoit un coup (s restantes)
+var _torso_x := 0.0
+const PUNCH_TIME := 0.38
+const HIT_TIME := 0.45
 
 static var _mats := {}
 static var _meshes := {}
@@ -149,6 +155,7 @@ func _ready() -> void:
 	_torso.position = Vector3(0, 0.92, 0)
 	if age >= 72:
 		_torso.rotation.x = -0.14
+		_torso_x = -0.14
 	_body.add_child(_torso)
 	var chest := _part(_caps_mesh(0.2 + (b - 1.0) * 0.05, 0.76), Vector3(0, 0.34, 0), m_top, _torso)
 	chest.scale = Vector3((sh + 0.02) / 0.22, 1.0, 0.72)
@@ -296,6 +303,17 @@ func _apply_pose() -> void:
 			_body.position.y = -0.45 * _scale if pose == "assis" else -0.6 * _scale
 
 
+## Coup de poing : le bras part vers l'avant, le buste tourne avec (alterne gauche / droite)
+func punch() -> void:
+	_punch_t = PUNCH_TIME
+	_punch_side = 1 - _punch_side
+
+
+## Recoit un coup : la tete et le buste partent en arriere
+func hit_react() -> void:
+	_hit_t = HIT_TIME
+
+
 ## speed en m/s ; airborne = en l'air
 func animate(delta: float, speed: float, airborne := false) -> void:
 	if _legs.is_empty() or pose != "stand":
@@ -319,7 +337,7 @@ func animate(delta: float, speed: float, airborne := false) -> void:
 	var a1 := swing * 0.8
 	var z0 := 0.0
 	var z1 := 0.0
-	if gesture != "" and speed < 0.5:
+	if gesture != "" and speed < 0.5 and _punch_t <= 0.0:
 		_g_phase += delta
 		match gesture:
 			"parler":
@@ -336,7 +354,39 @@ func animate(delta: float, speed: float, airborne := false) -> void:
 			"peur":
 				a0 = 2.4
 				a1 = 2.4
-	_arms[0].rotation.x = lerpf(_arms[0].rotation.x, a0, 1.0 - exp(-delta * 12.0))
-	_arms[1].rotation.x = lerpf(_arms[1].rotation.x, a1, 1.0 - exp(-delta * 12.0))
+	var twist := 0.0
+	var lean := 0.0
+	var arm_rate := 12.0
+	if _punch_t > 0.0:
+		_punch_t = maxf(_punch_t - delta, 0.0)
+		# 0 -> 1 : armer (bras plie), frapper (bras tendu a l'horizontale), revenir
+		var u := 1.0 - _punch_t / PUNCH_TIME
+		var ext := sin(clampf((u - 0.15) / 0.55, 0.0, 1.0) * PI)
+		var guard := 1.1
+		var hit_a := guard + ext * 0.55
+		if _punch_side == 0:
+			a0 = hit_a
+			a1 = guard
+			twist = ext * 0.45
+		else:
+			a1 = hit_a
+			a0 = guard
+			twist = -ext * 0.45
+		z0 = -0.15
+		z1 = 0.15
+		lean = ext * 0.12
+		arm_rate = 30.0
+	if _hit_t > 0.0:
+		_hit_t = maxf(_hit_t - delta, 0.0)
+		var h := sin(_hit_t / HIT_TIME * PI)
+		lean = -h * 0.35
+		twist += h * 0.25
+		a0 = maxf(a0, 0.6 * h)
+		a1 = maxf(a1, 0.6 * h)
+	if _torso:
+		_torso.rotation.y = lerpf(_torso.rotation.y, twist, 1.0 - exp(-delta * 25.0))
+		_torso.rotation.x = lerpf(_torso.rotation.x, _torso_x + lean, 1.0 - exp(-delta * 20.0))
+	_arms[0].rotation.x = lerpf(_arms[0].rotation.x, a0, 1.0 - exp(-delta * arm_rate))
+	_arms[1].rotation.x = lerpf(_arms[1].rotation.x, a1, 1.0 - exp(-delta * arm_rate))
 	_arms[0].rotation.z = lerpf(_arms[0].rotation.z, z0, 1.0 - exp(-delta * 10.0))
 	_arms[1].rotation.z = lerpf(_arms[1].rotation.z, z1, 1.0 - exp(-delta * 10.0))

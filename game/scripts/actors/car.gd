@@ -21,6 +21,7 @@ var is_bus := false
 
 var driven := false
 var steer := 0.0
+var _steer_cmd := 0.0
 var speed_kmh := 0.0
 var model: VehicleModel
 var owner_id := -1               # habitant proprietaire (-1 : personne)
@@ -134,7 +135,15 @@ func _physics_process(delta: float) -> void:
 	speed_kmh = absf(v_long) * 3.6
 	var speed_factor := clampf(absf(v_long) / 30.0, 0.0, 1.0)
 	var max_steer := deg_to_rad(lerpf(max_steer_deg, 9.0 if not is_bus else 14.0, speed_factor))
-	steer = move_toward(steer, steer_in * max_steer, delta * 2.8)
+	# volant progressif (2e ordre) : on tourne le volant petit a petit, puis les roues suivent en
+	# douceur -> trajectoire arrondie meme au clavier ; plus lent a haute vitesse, retour au centre
+	# un peu plus rapide
+	var want := steer_in * max_steer
+	var rate := lerpf(2.6, 0.9, speed_factor)
+	if absf(want) < absf(_steer_cmd) or signf(want) != signf(_steer_cmd):
+		rate *= 1.8
+	_steer_cmd = move_toward(_steer_cmd, want, delta * rate)
+	steer = lerpf(steer, _steer_cmd, 1.0 - exp(-delta * 9.0))
 
 	var drive := 0.0
 	var braking := false

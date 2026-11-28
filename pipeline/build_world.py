@@ -31,7 +31,7 @@ from mapgen.glb import MeshBuilder, write_glb                  # noqa: E402
 from mapgen.roads import build_roads, build_lines, road_material  # noqa: E402
 from mapgen.buildings import build_buildings                   # noqa: E402
 from mapgen import bdtopo                                       # noqa: E402
-from mapgen import roadgraph                                    # noqa: E402
+from mapgen import roadgraph, connect                                    # noqa: E402
 from mapgen.meshutil import triangulate                        # noqa: E402
 from mapgen import landcover                                   # noqa: E402
 from mapgen.network import Network, SIDEWALK_W, CURB_H         # noqa: E402
@@ -48,6 +48,35 @@ LAYERS = ["terrain", "roads", "bridges", "sidewalks", "water", "fences", "props_
 
 def log(msg):
     print(msg, flush=True)
+
+
+def write_map_shapes(path, data, rect):
+    """Contours (batiments, eau, parcs) pour la grande carte du jeu, dessinee en vectoriel."""
+    def flat(poly, tol):
+        g = poly.simplify(tol, preserve_topology=True)
+        if g.is_empty or not hasattr(g, "exterior"):
+            return None
+        c = list(g.exterior.coords)[:-1]
+        if len(c) < 3:
+            return None
+        return [round(v, 1) for xz in c for v in xz]
+    out = {"buildings": [], "water": [], "green": []}
+    for b in data["buildings"]:
+        if rect.intersects(b["xz"]):
+            f = flat(b["xz"], 0.5)
+            if f:
+                out["buildings"].append(f)
+    for w in data["water"]:
+        for g in getattr(w["xz"], "geoms", [w["xz"]]):
+            f = flat(g, 1.5)
+            if f:
+                out["water"].append(f)
+    for lu in data["landuse"]:
+        if lu.get("kind") in ("park", "pitch", "grass", "cemetery", "playground", "forest", "plaza"):
+            f = flat(lu["xz"], 1.5)
+            if f:
+                out["green"].append([lu["kind"]] + f)
+    json.dump(out, open(path, "w"), separators=(",", ":"))
 
 
 def main():
@@ -143,6 +172,7 @@ def main():
         if n:
             sources_used.add("IGN BD TOPO")
             log(f"  IGN BD TOPO : hauteur, materiaux et usage pour {n} batiments")
+    data["roads"] = connect.fix(data["roads"], data["buildings"], data["water"], log)
     log(f"  {len(data['roads'])} troncons de route, {len(data['buildings'])} batiments, "
         f"{len(data['landuse'])} zones, {len(data['water'])} plans d'eau")
 
@@ -283,6 +313,8 @@ def main():
     far = grid_mesh(FH, fN, fgrid.x0, fgrid.z0, FS, uv_rect, material="far_terrain", y_offset=-1.5)
     write_glb(os.path.join(out, "chunks", "far_terrain.glb"), [("far_terrain", [far])])
     json.dump({"pois": pois}, open(os.path.join(out, "pois.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+    write_map_shapes(os.path.join(out, "map_shapes.json"), data, rect)
 
     spawn, cars = pick_spawns(towns[0], data, terrain, frame)
     streets = street_index(data)

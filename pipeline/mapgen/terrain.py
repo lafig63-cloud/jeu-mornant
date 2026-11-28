@@ -58,7 +58,7 @@ class Terrain:
         lower = (u + v) <= 1
         return np.where(lower, a + (b - a) * u + (c - a) * v, d + (c - d) * (1 - u) + (b - d) * (1 - v))
 
-    def flatten_roads(self, roads, blend=7.0):
+    def flatten_roads(self, roads, blend=10.0):
         """Rend la chaussee plate en travers et lisse en long, comme une vraie route.
         Les routes sont posees de la plus importante a la plus petite : chaque route part du
         terrain deja terrasse par les precedentes, donc les raccords aux carrefours tombent juste."""

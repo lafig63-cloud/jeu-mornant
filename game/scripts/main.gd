@@ -33,11 +33,12 @@ var _beacon: MeshInstance3D
 var graph := RoadGraph.new()
 var peds: PedestrianManager
 var traffic: TrafficManager
-var interaction: InteractionMenu
+var interaction: Conversation
 var survival: Survival
 var last_car: Car
 var _parked := {}            # emplacement de stationnement -> Car
 var _parked_t := 0.0
+var _taken_slots := {}       # places dont la voiture a ete prise : elles restent vides
 var _sky_mat: ProceduralSkyMaterial
 var _sun: DirectionalLight3D
 var _env: Environment
@@ -139,7 +140,7 @@ func _on_world_ready() -> void:
 	survival = Survival.new(self)
 	survival.name = "Survie"
 	add_child(survival)
-	interaction = InteractionMenu.new(hud)
+	interaction = Conversation.new(hud, self)
 	interaction.name = "Discussion"
 	add_child(interaction)
 	if Life.ready_ok:
@@ -263,17 +264,25 @@ func _start_dialogue(npc: NPC) -> void:
 	player.set_active(false)
 	player.visible = true
 	Game.npc_talked.emit(npc.npc_id)
-	hud.show_dialogue(npc.display_name, str(_dialogue_lines[0]))
+	var to := npc.global_position - player.global_position
+	player.model.rotation.y = atan2(-to.x, -to.z)
+	hud.set_cinematic(true)
+	rig.start_cine(player, npc)
+	rig.set_shot(1)
+	hud.show_subtitle(npc.display_name, str(_dialogue_lines[0]) + "  [color=#999999][font_size=15](E)[/font_size][/color]")
 
 
 func _next_line() -> void:
 	_dialogue_i += 1
 	if _dialogue_i < _dialogue_lines.size():
-		hud.show_dialogue(_dialogue_npc.display_name, str(_dialogue_lines[_dialogue_i]))
+		rig.set_shot([1, 3, 0][_dialogue_i % 3])
+		hud.show_subtitle(_dialogue_npc.display_name, str(_dialogue_lines[_dialogue_i]) + "  [color=#999999][font_size=15](E)[/font_size][/color]")
 		return
 	var id := _dialogue_npc.npc_id
 	_dialogue_npc = null
 	hud.hide_dialogue()
+	rig.stop_cine()
+	hud.set_cinematic(false)
 	player.set_active(true)
 	Game.dialogue_finished.emit(id)
 
@@ -303,6 +312,9 @@ func _make_beacon() -> void:
 func _update_quest_ui() -> void:
 	var tp := Quests.target_position()
 	var txt := Quests.objective_text()
+	if tp == Vector3.INF and interaction and not interaction.side.is_empty():
+		tp = interaction.side_target()
+		txt = interaction.side_text()
 	if tp == Vector3.INF and Game.waypoint != Vector3.INF:
 		tp = Game.waypoint
 		txt = "Aller au lieu indique"
@@ -416,12 +428,20 @@ func _bind(action: String, keys: Array, buttons: Array, axis := []) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed("pause"):
-		_set_paused(not get_tree().paused)
-	elif event is InputEventMouseButton and event.pressed and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and _started:
-		_set_paused(false)
-	elif event.is_action_pressed("toggle_map") and _started:
+	if event.is_action_pressed("pause") and hud.bigmap.visible:
 		hud.toggle_map()
+		get_tree().paused = false
+		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	elif event.is_action_pressed("pause"):
+		_set_paused(not get_tree().paused)
+	elif event is InputEventMouseButton and event.pressed and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED and _started \
+			and not hud.bigmap.visible:
+		_set_paused(false)
+	elif event.is_action_pressed("toggle_map") and _started and (not get_tree().paused or hud.bigmap.visible):
+		# grande carte : le jeu se met en pause et la souris sert a deplacer / zoomer la carte
+		hud.toggle_map()
+		get_tree().paused = hud.bigmap.visible
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if hud.bigmap.visible else Input.MOUSE_MODE_CAPTURED
 	elif event.is_action_pressed("quality"):
 		Settings.cycle()
 		Game.say("Qualite graphique : " + Settings.level_name())
@@ -433,12 +453,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		var k: int = (event as InputEventKey).physical_keycode
 		if k >= KEY_1 and k <= KEY_7:
 			interaction.choose(k - KEY_1)
-			if not interaction.active:
-				player.set_active(true)
 		elif k >= KEY_KP_1 and k <= KEY_KP_7:
 			interaction.choose(k - KEY_KP_1)
-			if not interaction.active:
-				player.set_active(true)
+		elif k == KEY_SPACE or k == KEY_ENTER:
+			interaction.skip()
 
 
 func _set_paused(on: bool) -> void:
@@ -453,8 +471,7 @@ func _set_paused(on: bool) -> void:
 ## vehicule proche > voler un vehicule de la circulation > lieu proche
 func _interact() -> void:
 	if interaction and interaction.active:
-		interaction.close()
-		player.set_active(true)
+		interaction.skip()
 		return
 	if _dialogue_npc:
 		_next_line()
@@ -614,6 +631,10 @@ func _process(delta: float) -> void:
 	var focus_node: Node3D = current_car if current_car else player
 	var pos := focus_node.global_position
 	world.focus = pos
+	# chargement oriente vers l'avant : on prepare ce qui est devant (jusqu'a ~500 m en voiture)
+	var vel := current_car.linear_velocity if current_car else player.velocity
+	vel.y = 0.0
+	world.ahead = world.ahead.lerp((vel * 7.0).limit_length(500.0), 0.05)
 	player.camera_yaw = rig.yaw
 	# chute hors du monde : on revient sur la route la plus proche du depart
 	if pos.y < -200.0 or not world.is_inside(pos):
@@ -630,9 +651,8 @@ func _process(delta: float) -> void:
 		_freeze_far_cars(pos)
 		_update_quest_ui()
 		if interaction and interaction.active and (interaction.ped == null or not is_instance_valid(interaction.ped)
-				or interaction.ped.global_position.distance_to(player.global_position) > 5.0):
+				or interaction.ped.state in ["dead", "flee", "fight", "gone"]):
 			interaction.close()
-			player.set_active(true)
 	_parked_t -= delta
 	if _parked_t <= 0.0:
 		_parked_t = 0.6
@@ -767,7 +787,7 @@ func _update_parked(focus: Vector3) -> void:
 				if side < 0 and e["oneway"] and float(e["w"]) < 7.0:
 					continue
 				var key := _slot_key(ei, k, side)
-				if _parked.has(key):
+				if _parked.has(key) or _taken_slots.has(key):
 					continue
 				rng.seed = hash(key)
 				if rng.randf() > 0.2:
@@ -797,6 +817,8 @@ func _update_parked(focus: Vector3) -> void:
 func _free_parking_slot(c: Car) -> void:
 	if c.has_meta("slot"):
 		_parked.erase(c.get_meta("slot"))
+		# sinon la meme voiture (meme graine) reapparait a sa place : la "copie" du vehicule vole
+		_taken_slots[c.get_meta("slot")] = true
 		c.remove_meta("slot")
 
 
