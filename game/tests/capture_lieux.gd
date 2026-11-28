@@ -11,6 +11,9 @@ var views := [
 	["parking", Vector3(-160, 0, 33), Vector3(-22, 18, -10)],
 	["place", Vector3(-34, 0, -93), Vector3(18, 14, 18)],
 	["jardins", Vector3(-325, 0, -120), Vector3(30, 30, 25)],
+	["vieux_bourg", Vector3(-90, 0, 60), Vector3(25, 35, 25)],
+	["rue", Vector3(-90, 0, 60), Vector3(6, 2.5, 3)],
+	["parking_sol", Vector3(-160, 0, 33), Vector3(-9, 2.5, -4)],
 ]
 var i := 0
 var t := 0
