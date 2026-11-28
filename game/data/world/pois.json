@@ -3,15 +3,23 @@
   {
    "id": "marche_biologique_des_clarines_88f2",
    "name": "Marché biologique des Clarines",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
-    -1894.39,
-    391.67,
-    2964.8
+    -1894.88,
+    391.66,
+    2964.76
    ],
    "building": 366,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     -1894.96,
+     394.48,
+     2965.8
+    ],
+    "yaw": 3.068
+   }
   },
   {
    "id": "font_mathieu_50eb",
@@ -32,9 +40,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2428.71,
-    431.05,
-    3635.44
+    -2426.4,
+    431.04,
+    3635.85
    ],
    "building": 47,
    "source": "OSM"
@@ -42,15 +50,23 @@
   {
    "id": "ferme_des_clarines_35d5",
    "name": "Ferme des Clarines",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
-    -1888.89,
-    391.89,
-    2965.57
+    -1889.31,
+    391.86,
+    2965.33
    ],
    "building": 366,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     -1889.89,
+     394.67,
+     2966.19
+    ],
+    "yaw": 2.548
+   }
   },
   {
    "id": "garage_thivent_47d7",
@@ -58,19 +74,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    -358.2,
-    359.72,
-    3221.67
+    -357.99,
+    359.7,
+    3221.11
    ],
    "building": 493,
    "source": "OSM",
    "sign": {
     "pos": [
-     -358.97,
-     362.57,
-     3220.97
+     -358.95,
+     362.54,
+     3220.71
     ],
-    "yaw": 0.834
+    "yaw": 1.175
    }
   },
   {
@@ -79,17 +95,17 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    1920.01,
-    315.19,
-    3731.82
+    1920.19,
+    315.18,
+    3731.73
    ],
    "building": 893,
    "source": "OSM",
    "sign": {
     "pos": [
-     1923.34,
+     1923.69,
      317.99,
-     3731.31
+     3731.13
     ],
     "yaw": -2.675
    }
@@ -100,19 +116,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    1832.8,
-    317.78,
-    3767.99
+    1832.78,
+    317.79,
+    3768.37
    ],
    "building": 1038,
    "source": "OSM",
    "sign": {
     "pos": [
-     1833.76,
+     1833.81,
      320.59,
-     3768.37
+     3768.54
     ],
-    "yaw": -1.954
+    "yaw": -1.734
    }
   },
   {
@@ -121,17 +137,17 @@
    "category": "poste",
    "label": "La Poste",
    "pos": [
-    1920.01,
-    315.19,
-    3731.82
+    1920.19,
+    315.18,
+    3731.73
    ],
    "building": 893,
    "source": "OSM",
    "sign": {
     "pos": [
-     1920.48,
+     1920.65,
      317.99,
-     3732.75
+     3732.66
     ],
     "yaw": -2.675
    }
@@ -142,19 +158,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    1874.53,
-    320.83,
-    3620.94
+    1874.6,
+    320.84,
+    3618.62
    ],
    "building": 1660,
    "source": "OSM",
    "sign": {
     "pos": [
-     1873.71,
-     323.77,
-     3620.3
+     1873.57,
+     323.67,
+     3618.75
     ],
-    "yaw": 0.906
+    "yaw": 1.695
    }
   },
   {
@@ -163,30 +179,30 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    1841.29,
-    321.57,
-    3626.68
+    1838.91,
+    321.52,
+    3627.03
    ],
    "building": 1661,
    "source": "OSM",
    "sign": {
     "pos": [
-     1840.56,
-     324.48,
-     3625.94
+     1838.91,
+     324.51,
+     3625.99
     ],
-    "yaw": 0.78
+    "yaw": 0.0
    }
   },
   {
    "id": "cart_regal_virginie_0c7a",
    "name": "CART-REGAL Virginie",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM"
@@ -194,12 +210,12 @@
   {
    "id": "virieux_bertrand_a139",
    "name": "VIRIEUX Bertrand",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM"
@@ -207,12 +223,12 @@
   {
    "id": "duplay_fabienne_ff3a",
    "name": "DUPLAY Fabienne",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM"
@@ -220,12 +236,12 @@
   {
    "id": "potacsek_dubreuil_vanessa_85f7",
    "name": "POTACSEK DUBREUIL Vanessa",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM"
@@ -233,12 +249,12 @@
   {
    "id": "boyer_floriane_f8ad",
    "name": "BOYER Floriane",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM"
@@ -249,9 +265,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM"
@@ -262,19 +278,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM",
    "sign": {
     "pos": [
-     1950.67,
-     317.38,
-     3725.33
+     1950.3,
+     317.41,
+     3725.51
     ],
-    "yaw": -2.701
+    "yaw": -2.697
    }
   },
   {
@@ -283,9 +299,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1950.23,
-    314.58,
-    3724.39
+    1949.85,
+    314.6,
+    3724.57
    ],
    "building": 1358,
    "source": "OSM"
@@ -309,9 +325,9 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    1920.01,
-    315.19,
-    3731.82
+    1920.19,
+    315.18,
+    3731.73
    ],
    "building": 893,
    "source": "OSM",
@@ -330,9 +346,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    1888.97,
-    318.68,
-    3712.64
+    1888.54,
+    318.76,
+    3712.78
    ],
    "building": 889,
    "source": "OSM"
@@ -343,9 +359,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1911.93,
-    317.0,
-    3700.19
+    1911.12,
+    317.08,
+    3700.92
    ],
    "building": 1386,
    "source": "OSM"
@@ -369,19 +385,19 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    -2559.72,
-    501.0,
-    -163.38
+    -2559.95,
+    501.02,
+    -162.81
    ],
    "building": 1776,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2558.83,
-     503.79,
-     -162.83
+     -2558.99,
+     503.81,
+     -162.41
     ],
-    "yaw": -2.118
+    "yaw": -1.967
    }
   },
   {
@@ -391,7 +407,7 @@
    "label": "Service",
    "pos": [
     -2572.04,
-    505.16,
+    504.89,
     -278.66
    ],
    "building": null,
@@ -404,7 +420,7 @@
    "label": "Service",
    "pos": [
     -2904.12,
-    518.47,
+    518.48,
     -586.2
    ],
    "building": null,
@@ -417,7 +433,7 @@
    "label": "Service",
    "pos": [
     -1713.29,
-    401.52,
+    401.51,
     1225.16
    ],
    "building": null,
@@ -430,7 +446,7 @@
    "label": "Service",
    "pos": [
     -2194.13,
-    390.13,
+    390.17,
     1099.72
    ],
    "building": null,
@@ -442,9 +458,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    -2894.86,
+    -2894.66,
     495.5,
-    205.53
+    205.54
    ],
    "building": 1956,
    "source": "OSM"
@@ -456,7 +472,7 @@
    "label": "Service",
    "pos": [
     -2894.0,
-    503.38,
+    503.76,
     170.68
    ],
    "building": null,
@@ -468,9 +484,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    -2542.64,
-    499.85,
-    -182.2
+    -2543.24,
+    499.92,
+    -182.29
    ],
    "building": 1824,
    "source": "OSM"
@@ -481,17 +497,17 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2643.02,
-    507.3,
-    -119.47
+    -2642.98,
+    507.0,
+    -119.54
    ],
    "building": 2083,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2643.92,
-     510.5,
-     -120.0
+     -2643.87,
+     510.39,
+     -120.07
     ],
     "yaw": 1.035
    }
@@ -503,7 +519,7 @@
    "label": "Église",
    "pos": [
     -2895.93,
-    501.77,
+    502.45,
     175.21
    ],
    "building": null,
@@ -515,9 +531,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    320.67,
-    362.57,
-    70.78
+    320.2,
+    362.59,
+    73.29
    ],
    "building": 3762,
    "source": "OSM"
@@ -528,19 +544,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    452.22,
-    362.84,
-    -78.89
+    452.25,
+    362.85,
+    -78.75
    ],
    "building": 4485,
    "source": "OSM",
    "sign": {
     "pos": [
-     451.29,
+     451.28,
      365.7,
-     -78.42
+     -78.36
     ],
-    "yaw": 2.041
+    "yaw": 1.957
    }
   },
   {
@@ -549,19 +565,19 @@
    "category": "pharmacie",
    "label": "Pharmacie",
    "pos": [
-    2.87,
-    363.74,
-    -58.77
+    2.95,
+    363.72,
+    -58.8
    ],
    "building": 2564,
    "source": "OSM",
    "sign": {
     "pos": [
-     2.77,
-     366.52,
-     -59.8
+     2.8,
+     366.5,
+     -59.83
     ],
-    "yaw": 0.091
+    "yaw": 0.148
    }
   },
   {
@@ -570,19 +586,19 @@
    "category": "pharmacie",
    "label": "Pharmacie",
    "pos": [
-    73.01,
-    361.55,
+    72.73,
+    361.53,
     -7.66
    ],
    "building": 2830,
    "source": "OSM",
    "sign": {
     "pos": [
-     72.94,
-     364.38,
-     -6.63
+     72.69,
+     364.36,
+     -6.62
     ],
-    "yaw": 3.079
+    "yaw": 3.107
    }
   },
   {
@@ -591,19 +607,19 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    796.33,
-    354.29,
-    -85.94
+    813.44,
+    353.75,
+    -89.37
    ],
    "building": 3211,
    "source": "OSM",
    "sign": {
     "pos": [
-     797.18,
-     357.09,
-     -85.34
+     813.62,
+     356.67,
+     -88.34
     ],
-    "yaw": -2.184
+    "yaw": -2.964
    }
   },
   {
@@ -612,19 +628,19 @@
    "category": "poste",
    "label": "La Poste",
    "pos": [
-    25.47,
-    365.25,
-    -125.68
+    25.18,
+    365.27,
+    -125.98
    ],
    "building": 2776,
    "source": "OSM",
    "sign": {
     "pos": [
-     26.22,
-     368.12,
-     -126.41
+     25.92,
+     368.11,
+     -126.71
     ],
-    "yaw": -0.798
+    "yaw": -0.797
    }
   },
   {
@@ -633,19 +649,19 @@
    "category": "bar",
    "label": "Bar / Café",
    "pos": [
-    3.96,
-    363.7,
-    -60.06
+    -0.16,
+    363.82,
+    -53.96
    ],
    "building": 4187,
    "source": "OSM",
    "sign": {
     "pos": [
-     2.92,
-     366.52,
-     -59.98
+     -0.95,
+     366.62,
+     -54.63
     ],
-    "yaw": 1.655
+    "yaw": 0.87
    }
   },
   {
@@ -654,19 +670,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    -36.03,
-    364.68,
-    -52.15
+    -38.14,
+    364.82,
+    -53.63
    ],
    "building": 4112,
    "source": "OSM",
    "sign": {
     "pos": [
-     -37.03,
-     367.56,
-     -51.83
+     -38.61,
+     367.65,
+     -52.71
     ],
-    "yaw": 1.879
+    "yaw": 2.666
    }
   },
   {
@@ -675,19 +691,19 @@
    "category": "boucherie",
    "label": "Boucherie",
    "pos": [
-    -57.16,
-    366.99,
-    -113.92
+    -57.62,
+    367.01,
+    -114.34
    ],
    "building": 5332,
    "source": "OSM",
    "sign": {
     "pos": [
-     -58.09,
-     369.8,
-     -113.46
+     -58.34,
+     369.81,
+     -113.59
     ],
-    "yaw": 2.032
+    "yaw": 2.377
    }
   },
   {
@@ -696,19 +712,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    90.35,
-    368.56,
-    -211.35
+    88.41,
+    368.5,
+    -209.94
    ],
    "building": 2569,
    "source": "OSM",
    "sign": {
     "pos": [
-     90.34,
-     371.34,
-     -210.31
+     89.13,
+     371.3,
+     -209.2
     ],
-    "yaw": 3.131
+    "yaw": -2.369
    }
   },
   {
@@ -717,19 +733,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    63.9,
-    368.48,
-    -204.31
+    63.94,
+    368.35,
+    -204.32
    ],
    "building": 5132,
    "source": "OSM",
    "sign": {
     "pos": [
-     63.9,
-     371.36,
-     -205.35
+     63.91,
+     371.22,
+     -205.36
     ],
-    "yaw": 0.001
+    "yaw": 0.026
    }
   },
   {
@@ -738,19 +754,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    -8.92,
-    365.42,
-    -121.71
+    -10.51,
+    365.27,
+    -119.7
    ],
    "building": 3810,
    "source": "OSM",
    "sign": {
     "pos": [
-     -10.03,
-     368.22,
-     -120.15
+     -12.46,
+     368.08,
+     -119.25
     ],
-    "yaw": 1.532
+    "yaw": 0.774
    }
   },
   {
@@ -759,19 +775,19 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    26.13,
-    368.89,
-    -212.49
+    27.55,
+    368.86,
+    -210.86
    ],
    "building": 2833,
    "source": "OSM",
    "sign": {
     "pos": [
-     27.45,
-     371.66,
-     -211.11
+     28.44,
+     371.67,
+     -207.42
     ],
-    "yaw": 2.909
+    "yaw": 2.122
    }
   },
   {
@@ -780,19 +796,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    26.13,
-    368.89,
-    -212.49
+    27.55,
+    368.86,
+    -210.86
    ],
    "building": 2833,
    "source": "OSM",
    "sign": {
     "pos": [
-     24.33,
-     371.66,
-     -211.85
+     26.66,
+     371.67,
+     -210.31
     ],
-    "yaw": 2.909
+    "yaw": 2.122
    }
   },
   {
@@ -801,19 +817,19 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    -37.53,
-    364.79,
-    -52.93
+    -37.9,
+    364.82,
+    -52.65
    ],
    "building": 4343,
    "source": "OSM",
    "sign": {
     "pos": [
-     -37.22,
-     367.56,
-     -51.94
+     -37.34,
+     367.57,
+     -51.77
     ],
-    "yaw": -2.847
+    "yaw": -2.57
    }
   },
   {
@@ -822,46 +838,62 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    -63.88,
-    366.85,
-    -97.47
+    -61.29,
+    366.81,
+    -99.37
    ],
    "building": 2582,
    "source": "OSM",
    "sign": {
     "pos": [
-     -63.57,
-     369.66,
-     -98.46
+     -62.28,
+     369.65,
+     -99.69
     ],
-    "yaw": -0.297
+    "yaw": 1.257
    }
   },
   {
    "id": "les_chaussures_de_caro_4bd7",
    "name": "Les chaussures de Caro",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
-    -0.29,
-    363.84,
-    -54.29
+    -1.54,
+    363.79,
+    -52.4
    ],
    "building": 4357,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     -2.39,
+     366.58,
+     -52.98
+    ],
+    "yaw": 0.968
+   }
   },
   {
    "id": "lulu_librairie_ba2b",
    "name": "LULU Librairie",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
-    26.13,
-    368.89,
-    -212.49
+    27.55,
+    368.86,
+    -210.86
    ],
    "building": 2833,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     24.88,
+     371.67,
+     -213.21
+    ],
+    "yaw": 2.122
+   }
   },
   {
    "id": "lentis_6c78",
@@ -869,38 +901,38 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    501.19,
-    365.2,
-    12.58
+    501.31,
+    365.21,
+    10.33
    ],
    "building": 4500,
    "source": "OSM",
    "sign": {
     "pos": [
-     502.06,
-     367.99,
-     12.01
+     502.32,
+     368.02,
+     10.55
     ],
-    "yaw": -0.995
+    "yaw": -1.783
    }
   },
   {
    "id": "biomonde_672c",
    "name": "Biomonde",
    "category": "supermarche",
-   "label": "Supermarché",
+   "label": "Alimentation",
    "pos": [
-    13.4,
-    366.45,
-    -150.54
+    13.65,
+    366.43,
+    -150.78
    ],
    "building": 6510,
    "source": "OSM",
    "sign": {
     "pos": [
-     12.68,
-     369.29,
-     -151.3
+     12.93,
+     369.26,
+     -151.53
     ],
     "yaw": 0.76
    }
@@ -912,7 +944,7 @@
    "label": "Service",
    "pos": [
     -84.66,
-    366.74,
+    366.68,
     -83.23
    ],
    "building": 4161,
@@ -946,7 +978,7 @@
    "label": "Service",
    "pos": [
     -79.32,
-    372.55,
+    372.59,
     -267.64
    ],
    "building": null,
@@ -955,24 +987,32 @@
   {
    "id": "le_gourmanvin_c6b4",
    "name": "Le gourmanvin",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
-    559.14,
-    367.67,
-    48.39
+    556.89,
+    367.66,
+    48.4
    ],
    "building": 4486,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     557.03,
+     370.35,
+     47.37
+    ],
+    "yaw": -0.139
+   }
   },
   {
    "id": "christophe_poyet_7f58",
    "name": "Christophe Poyet",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
     -53.89,
-    367.03,
+    366.97,
     -127.01
    ],
    "building": 4347,
@@ -985,7 +1025,7 @@
    "label": "Service",
    "pos": [
     19.51,
-    369.14,
+    369.16,
     -216.96
    ],
    "building": 2527,
@@ -994,12 +1034,12 @@
   {
    "id": "dr_jacob_carole_92f6",
    "name": "Dr JACOB Carole",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    9.91,
-    369.41,
-    -224.08
+    10.05,
+    369.46,
+    -223.84
    ],
    "building": 2745,
    "source": "OSM"
@@ -1010,9 +1050,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    31.2,
-    368.57,
-    -204.91
+    31.22,
+    368.64,
+    -204.9
    ],
    "building": 2833,
    "source": "OSM"
@@ -1024,8 +1064,8 @@
    "label": "Santé",
    "pos": [
     29.64,
-    368.67,
-    -207.46
+    368.71,
+    -207.45
    ],
    "building": 2833,
    "source": "OSM"
@@ -1036,9 +1076,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    26.13,
-    368.89,
-    -212.49
+    27.55,
+    368.86,
+    -210.86
    ],
    "building": 2833,
    "source": "OSM"
@@ -1046,8 +1086,8 @@
   {
    "id": "dr_guenoun_leparc_sylvie_040a",
    "name": "Dr GUENOUN-LEPARC Sylvie",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
     42.66,
     369.13,
@@ -1059,8 +1099,8 @@
   {
    "id": "dr_tissot_michel_4499",
    "name": "Dr TISSOT Michel",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
     42.66,
     369.13,
@@ -1075,9 +1115,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -66.73,
-    366.73,
-    -88.29
+    -64.84,
+    366.7,
+    -88.6
    ],
    "building": 4219,
    "source": "OSM"
@@ -1088,9 +1128,9 @@
    "category": "patrimoine",
    "label": "Patrimoine",
    "pos": [
-    -77.2,
-    362.95,
-    13.69
+    -77.28,
+    363.01,
+    13.32
    ],
    "building": 2779,
    "source": "OSM"
@@ -1102,7 +1142,7 @@
    "label": "Service",
    "pos": [
     -53.89,
-    367.03,
+    366.97,
     -127.01
    ],
    "building": 4347,
@@ -1115,7 +1155,7 @@
    "label": "Service",
    "pos": [
     -53.89,
-    367.03,
+    366.97,
     -127.01
    ],
    "building": 4347,
@@ -1127,9 +1167,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -38.65,
-    366.47,
-    -131.09
+    -37.09,
+    366.3,
+    -129.1
    ],
    "building": 4123,
    "source": "OSM"
@@ -1140,33 +1180,41 @@
    "category": "banque",
    "label": "Banque",
    "pos": [
-    -49.01,
-    366.86,
-    -139.47
+    -49.33,
+    366.88,
+    -139.91
    ],
    "building": 3285,
    "source": "OSM",
    "sign": {
     "pos": [
-     -50.0,
-     369.66,
-     -139.17
+     -50.21,
+     369.68,
+     -139.37
     ],
-    "yaw": 1.857
+    "yaw": 2.126
    }
   },
   {
    "id": "mornant_cycles_2ced",
    "name": "Mornant Cycles",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
-    17.18,
+    15.42,
     362.96,
-    -73.49
+    -74.86
    ],
    "building": 3671,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     16.18,
+     365.8,
+     -75.57
+    ],
+    "yaw": -0.821
+   }
   },
   {
    "id": "mornant_pressing_couture_53ee",
@@ -1174,9 +1222,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    17.18,
+    15.42,
     362.96,
-    -73.49
+    -74.86
    ],
    "building": 3671,
    "source": "OSM"
@@ -1187,9 +1235,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1.88,
-    364.9,
-    -103.92
+    2.27,
+    364.88,
+    -104.2
    ],
    "building": 2773,
    "source": "OSM"
@@ -1200,9 +1248,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    49.68,
-    361.3,
-    -7.25
+    47.48,
+    361.29,
+    -7.58
    ],
    "building": 4091,
    "source": "OSM"
@@ -1213,9 +1261,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    63.9,
-    368.48,
-    -204.31
+    63.94,
+    368.35,
+    -204.32
    ],
    "building": 5132,
    "source": "OSM"
@@ -1226,19 +1274,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    79.16,
+    79.3,
     361.77,
-    -11.26
+    -11.66
    ],
    "building": 4375,
    "source": "OSM",
    "sign": {
     "pos": [
      78.36,
-     364.53,
-     -11.93
+     364.52,
+     -12.09
     ],
-    "yaw": 0.874
+    "yaw": 1.145
    }
   },
   {
@@ -1247,8 +1295,8 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -134.55,
-    355.41,
+    -134.59,
+    355.38,
     30.39
    ],
    "building": 2716,
@@ -1260,8 +1308,8 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -134.55,
-    355.41,
+    -134.59,
+    355.38,
     30.39
    ],
    "building": 2716,
@@ -1274,7 +1322,7 @@
    "label": "Boulangerie",
    "pos": [
     -0.1,
-    362.06,
+    362.05,
     -12.82
    ],
    "building": 2590,
@@ -1315,19 +1363,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    311.57,
+    311.5,
     363.71,
-    0.53
+    0.03
    ],
    "building": 2878,
    "source": "OSM",
    "sign": {
     "pos": [
-     312.48,
-     366.5,
-     0.03
+     312.51,
+     366.49,
+     -0.19
     ],
-    "yaw": -1.062
+    "yaw": -1.353
    }
   },
   {
@@ -1336,33 +1384,41 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -8.92,
-    365.42,
-    -121.71
+    -10.51,
+    365.27,
+    -119.7
    ],
    "building": 3810,
    "source": "OSM",
    "sign": {
     "pos": [
-     -9.9,
-     368.22,
-     -123.35
+     -10.03,
+     368.08,
+     -121.63
     ],
-    "yaw": 1.532
+    "yaw": 0.774
    }
   },
   {
    "id": "au_paradis_d_ophelie_9e9c",
    "name": "Au Paradis d'Ophélie",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
-    163.04,
-    365.62,
-    3.2
+    162.89,
+    365.61,
+    3.5
    ],
    "building": 2756,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     161.94,
+     368.41,
+     3.09
+    ],
+    "yaw": 1.168
+   }
   },
   {
    "id": "jautard_jessica_62d5",
@@ -1370,9 +1426,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    90.35,
-    368.56,
-    -211.35
+    88.41,
+    368.5,
+    -209.94
    ],
    "building": 2569,
    "source": "OSM"
@@ -1380,12 +1436,12 @@
   {
    "id": "oltra_olivier_d75b",
    "name": "Oltra Olivier",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    90.35,
-    368.56,
-    -211.35
+    88.41,
+    368.5,
+    -209.94
    ],
    "building": 2569,
    "source": "OSM"
@@ -1393,28 +1449,44 @@
   {
    "id": "esprit_a7ff",
    "name": "Esprit",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
-    1.49,
-    362.48,
-    -27.81
+    0.04,
+    362.52,
+    -29.78
    ],
    "building": 5372,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     0.96,
+     365.38,
+     -30.29
+    ],
+    "yaw": -1.067
+   }
   },
   {
    "id": "histoires_de_fromage_a8ec",
    "name": "Histoires de fromage",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
-    -4.02,
-    362.94,
-    -35.28
+    -4.05,
+    362.93,
+    -35.32
    ],
    "building": 4370,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     -3.25,
+     365.78,
+     -35.99
+    ],
+    "yaw": -0.877
+   }
   },
   {
    "id": "permis_de_coiffer_9528",
@@ -1422,9 +1494,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -104.35,
-    368.25,
-    -120.37
+    -104.25,
+    368.22,
+    -119.37
    ],
    "building": 3330,
    "source": "OSM"
@@ -1461,9 +1533,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    146.99,
-    367.95,
-    -100.0
+    149.19,
+    367.94,
+    -98.83
    ],
    "building": 2791,
    "source": "OSM"
@@ -1474,9 +1546,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    10.16,
-    359.47,
-    24.32
+    10.18,
+    359.46,
+    24.33
    ],
    "building": 4147,
    "source": "OSM"
@@ -1488,7 +1560,7 @@
    "label": "Restaurant",
    "pos": [
     -398.42,
-    341.33,
+    341.31,
     -120.79
    ],
    "building": null,
@@ -1501,7 +1573,7 @@
    "label": "Hébergement",
    "pos": [
     -39.58,
-    328.73,
+    328.7,
     417.86
    ],
    "building": null,
@@ -1513,9 +1585,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -232.03,
+    -232.04,
     335.14,
-    194.53
+    194.48
    ],
    "building": 2468,
    "source": "OSM"
@@ -1526,19 +1598,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -178.48,
-    355.14,
-    -7.24
+    -179.51,
+    355.25,
+    -5.33
    ],
    "building": 2766,
    "source": "OSM",
    "sign": {
     "pos": [
-     -179.51,
-     357.91,
-     -7.1
+     -180.33,
+     358.1,
+     -5.96
     ],
-    "yaw": 1.701
+    "yaw": 0.915
    }
   },
   {
@@ -1547,9 +1619,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    -57.48,
-    364.88,
-    -9.13
+    -57.67,
+    364.84,
+    -8.36
    ],
    "building": 2832,
    "source": "OSM"
@@ -1560,9 +1632,9 @@
    "category": "sante",
    "label": "Santé",
    "pos": [
-    -56.48,
-    332.98,
-    333.84
+    -58.21,
+    332.64,
+    332.06
    ],
    "building": 2859,
    "source": "OSM"
@@ -1570,15 +1642,23 @@
   {
    "id": "emmaus_8b19",
    "name": "Emmaüs",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
-    311.12,
-    361.56,
-    205.48
+    310.88,
+    361.59,
+    205.4
    ],
    "building": 3238,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     311.07,
+     364.43,
+     204.37
+    ],
+    "yaw": -0.179
+   }
   },
   {
    "id": "quincaillerie_mornantaise_a1c8",
@@ -1586,19 +1666,19 @@
    "category": "commerce",
    "label": "Commerce",
    "pos": [
-    -80.63,
-    373.78,
-    -430.35
+    -80.69,
+    373.81,
+    -430.44
    ],
    "building": 3744,
    "source": "OSM",
    "sign": {
     "pos": [
-     -81.63,
-     376.66,
-     -430.04
+     -81.66,
+     376.67,
+     -430.07
     ],
-    "yaw": 1.874
+    "yaw": 1.939
    }
   },
   {
@@ -1607,9 +1687,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -112.26,
+    -112.28,
     364.78,
-    -66.76
+    -66.75
    ],
    "building": 4179,
    "source": "OSM"
@@ -1620,9 +1700,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -97.89,
+    -97.98,
     366.84,
-    -84.0
+    -84.28
    ],
    "building": 4337,
    "source": "OSM"
@@ -1634,7 +1714,7 @@
    "label": "Service",
    "pos": [
     137.11,
-    369.5,
+    369.48,
     -230.89
    ],
    "building": null,
@@ -1646,9 +1726,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    320.67,
-    362.57,
-    70.78
+    320.2,
+    362.59,
+    73.29
    ],
    "building": 3762,
    "source": "OSM"
@@ -1657,21 +1737,21 @@
    "id": "intermarche_super_ced8",
    "name": "Intermarché Super",
    "category": "supermarche",
-   "label": "Supermarché",
+   "label": "Alimentation",
    "pos": [
-    504.33,
-    365.54,
-    19.63
+    504.52,
+    365.56,
+    19.78
    ],
    "building": 4487,
    "source": "OSM",
    "sign": {
     "pos": [
-     505.21,
-     368.36,
-     19.07
+     505.3,
+     368.38,
+     19.1
     ],
-    "yaw": -0.998
+    "yaw": -0.86
    }
   },
   {
@@ -1681,7 +1761,7 @@
    "label": "Service",
    "pos": [
     -172.61,
-    350.88,
+    350.91,
     37.18
    ],
    "building": null,
@@ -1690,12 +1770,12 @@
   {
    "id": "gymnase_de_la_grange_dodieu_605c",
    "name": "Gymnase de la grange Dodieu",
-   "category": "service",
-   "label": "Service",
+   "category": "sport",
+   "label": "Sport",
    "pos": [
-    -73.06,
-    372.71,
-    -467.49
+    -72.27,
+    372.61,
+    -469.74
    ],
    "building": 4508,
    "source": "OSM"
@@ -1719,19 +1799,19 @@
    "category": "gendarmerie",
    "label": "Gendarmerie",
    "pos": [
-    530.26,
-    363.6,
-    -27.67
+    532.62,
+    363.63,
+    -27.53
    ],
    "building": 4481,
    "source": "OSM",
    "sign": {
     "pos": [
-     530.83,
-     366.42,
-     -26.8
+     532.41,
+     366.45,
+     -26.51
     ],
-    "yaw": -2.561
+    "yaw": 2.936
    }
   },
   {
@@ -1740,19 +1820,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -23.06,
-    372.6,
-    -364.61
+    -21.09,
+    372.44,
+    -363.14
    ],
    "building": 2576,
    "source": "OSM",
    "sign": {
     "pos": [
-     -23.06,
-     375.38,
-     -363.57
+     -21.82,
+     375.29,
+     -362.4
     ],
-    "yaw": -3.141
+    "yaw": 2.357
    }
   },
   {
@@ -1761,17 +1841,17 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    51.91,
-    370.92,
-    -316.69
+    51.65,
+    370.9,
+    -316.8
    ],
    "building": 2730,
    "source": "OSM",
    "sign": {
     "pos": [
-     51.5,
-     373.73,
-     -315.73
+     51.24,
+     373.7,
+     -315.85
     ],
     "yaw": 2.735
    }
@@ -1779,11 +1859,11 @@
   {
    "id": "les_bassins_de_l_aqueduc_b68c",
    "name": "Les Bassins de l'Aqueduc",
-   "category": "service",
-   "label": "Service",
+   "category": "sport",
+   "label": "Sport",
    "pos": [
     -29.95,
-    362.63,
+    362.68,
     -683.0
    ],
    "building": 4641,
@@ -1796,7 +1876,7 @@
    "label": "Service",
    "pos": [
     286.9,
-    367.86,
+    367.8,
     -250.16
    ],
    "building": 5102,
@@ -1805,8 +1885,8 @@
   {
    "id": "stade_paul_verguin_d072",
    "name": "Stade Paul Verguin",
-   "category": "service",
-   "label": "Service",
+   "category": "sport",
+   "label": "Sport",
    "pos": [
     156.27,
     352.79,
@@ -1822,7 +1902,7 @@
    "label": "Service",
    "pos": [
     298.25,
-    368.13,
+    368.16,
     -214.26
    ],
    "building": null,
@@ -1860,9 +1940,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    3150.04,
-    313.52,
-    -88.18
+    3152.48,
+    313.49,
+    -89.54
    ],
    "building": 6570,
    "source": "OSM"
@@ -1873,19 +1953,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    2939.77,
-    317.78,
-    -39.88
+    2938.46,
+    317.8,
+    -38.13
    ],
    "building": 6809,
    "source": "OSM",
    "sign": {
     "pos": [
-     2938.73,
-     320.6,
-     -39.91
+     2937.73,
+     320.61,
+     -38.87
     ],
-    "yaw": 1.541
+    "yaw": 0.778
    }
   },
   {
@@ -1907,33 +1987,41 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    1477.1,
-    327.23,
-    661.69
+    1477.14,
+    326.95,
+    661.58
    ],
    "building": 6674,
    "source": "OSM",
    "sign": {
     "pos": [
      1476.27,
-     330.48,
-     661.06
+     330.12,
+     661.01
     ],
-    "yaw": 0.924
+    "yaw": 0.993
    }
   },
   {
    "id": "mousseauto_63e9",
    "name": "Mousseauto",
-   "category": "service",
-   "label": "Service",
+   "category": "garage",
+   "label": "Garage auto",
    "pos": [
-    2580.55,
-    314.37,
-    233.81
+    2581.67,
+    314.3,
+    232.78
    ],
    "building": 7222,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     2580.94,
+     317.51,
+     232.04
+    ],
+    "yaw": 0.778
+   }
   },
   {
    "id": "in_jungle_86a5",
@@ -1941,19 +2029,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    3150.04,
-    313.52,
-    -88.18
+    3152.48,
+    313.49,
+    -89.54
    ],
    "building": 6570,
    "source": "OSM",
    "sign": {
     "pos": [
-     3150.26,
-     316.37,
-     -89.19
+     3151.84,
+     316.35,
+     -90.36
     ],
-    "yaw": -0.215
+    "yaw": 0.663
    }
   },
   {
@@ -1962,26 +2050,26 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    2774.66,
-    317.25,
-    126.66
+    2776.64,
+    317.39,
+    125.15
    ],
    "building": 6662,
    "source": "OSM",
    "sign": {
     "pos": [
-     2774.66,
-     320.1,
-     125.62
+     2775.9,
+     320.18,
+     124.42
     ],
-    "yaw": 0.006
+    "yaw": 0.794
    }
   },
   {
    "id": "clinque_veterinaire_de_mornant_0d47",
    "name": "CLINQUE VETERINAIRE de Mornant",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
     2784.47,
     318.09,
@@ -1997,7 +2085,7 @@
    "label": "Restaurant",
    "pos": [
     2340.93,
-    324.17,
+    324.18,
     -27.33
    ],
    "building": 6897,
@@ -2014,11 +2102,11 @@
   {
    "id": "la_ferme_du_mornantais_f4c1",
    "name": "La Ferme du Mornantais",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
     2113.94,
-    302.31,
+    302.29,
     1152.42
    ],
    "building": null,
@@ -2031,7 +2119,7 @@
    "label": "Service",
    "pos": [
     1489.36,
-    296.18,
+    296.19,
     1611.33
    ],
    "building": null,
@@ -2040,21 +2128,29 @@
   {
    "id": "chipier_sas_5841",
    "name": "Chipier SAS",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
-    2354.07,
-    329.36,
-    -207.4
+    2354.19,
+    329.44,
+    -207.85
    ],
    "building": 7209,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     2355.21,
+     332.15,
+     -207.65
+    ],
+    "yaw": -1.76
+   }
   },
   {
    "id": "panse_betes_a251",
    "name": "Panse Bêtes",
-   "category": "service",
-   "label": "Service",
+   "category": "commerce",
+   "label": "Commerce",
    "pos": [
     2324.0,
     292.78,
@@ -2069,33 +2165,41 @@
    "category": "garage",
    "label": "Garage auto",
    "pos": [
-    2595.54,
+    2595.61,
     314.07,
-    190.41
+    190.67
    ],
    "building": 6827,
    "source": "OSM",
    "sign": {
     "pos": [
-     2596.58,
+     2596.44,
      316.89,
-     190.45
+     188.85
     ],
-    "yaw": -1.606
+    "yaw": -1.449
    }
   },
   {
    "id": "ics_auto_55f2",
    "name": "ICS Auto",
-   "category": "service",
-   "label": "Service",
+   "category": "garage",
+   "label": "Garage auto",
    "pos": [
-    2595.54,
+    2595.61,
     314.07,
-    190.41
+    190.67
    ],
    "building": 6827,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     2596.85,
+     316.89,
+     192.23
+    ],
+    "yaw": -1.449
+   }
   },
   {
    "id": "jpkb_99bd",
@@ -2103,9 +2207,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2667.61,
-    313.01,
-    197.46
+    2667.36,
+    312.97,
+    198.03
    ],
    "building": 7211,
    "source": "OSM"
@@ -2116,9 +2220,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    2558.11,
+    2558.19,
     326.77,
-    -435.61
+    -435.36
    ],
    "building": 6933,
    "source": "OSM"
@@ -2126,28 +2230,44 @@
   {
    "id": "uniferme_f430",
    "name": "Uniferme",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
     1451.4,
-    297.53,
+    297.47,
     1611.24
    ],
    "building": 6873,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     1451.61,
+     300.39,
+     1612.25
+    ],
+    "yaw": -2.939
+   }
   },
   {
    "id": "automobiles_en_pays_mornantais_e42d",
    "name": "Automobiles en Pays Mornantais",
-   "category": "service",
-   "label": "Service",
+   "category": "garage",
+   "label": "Garage auto",
    "pos": [
-    2533.85,
-    314.26,
-    284.25
+    2533.53,
+    314.25,
+    284.59
    ],
    "building": 6875,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     2534.27,
+     317.03,
+     285.31
+    ],
+    "yaw": -2.341
+   }
   },
   {
    "id": "decheterie_mornant_d6e2",
@@ -2156,7 +2276,7 @@
    "label": "Service",
    "pos": [
     2185.17,
-    300.82,
+    301.13,
     413.47
    ],
    "building": null,
@@ -2165,15 +2285,23 @@
   {
    "id": "garage_citroen_f37c",
    "name": "Garage Citroën",
-   "category": "service",
-   "label": "Service",
+   "category": "garage",
+   "label": "Garage auto",
    "pos": [
-    2843.41,
-    319.12,
-    25.72
+    2843.73,
+    319.1,
+    25.44
    ],
    "building": 6952,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     2843.05,
+     321.92,
+     24.65
+    ],
+    "yaw": 0.718
+   }
   },
   {
    "id": "controle_technique_du_pays_mornantais_9a85",
@@ -2182,7 +2310,7 @@
    "label": "Service",
    "pos": [
     1855.57,
-    307.43,
+    307.42,
     1099.93
    ],
    "building": null,
@@ -2194,19 +2322,19 @@
    "category": "hebergement",
    "label": "Hébergement",
    "pos": [
-    -1944.99,
+    -1944.83,
     446.77,
-    -1742.69
+    -1743.73
    ],
    "building": 7546,
    "source": "OSM",
    "sign": {
     "pos": [
-     -1943.95,
-     449.52,
-     -1742.68
+     -1943.93,
+     449.54,
+     -1743.2
     ],
-    "yaw": -1.579
+    "yaw": -2.107
    }
   },
   {
@@ -2215,17 +2343,17 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    -2590.42,
-    472.75,
-    -1544.66
+    -2590.09,
+    472.79,
+    -1544.29
    ],
    "building": 7706,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2591.2,
-     475.53,
-     -1543.97
+     -2590.87,
+     475.59,
+     -1543.6
     ],
     "yaw": 2.293
    }
@@ -2236,9 +2364,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2546.03,
-    473.41,
-    -1606.61
+    -2546.14,
+    473.45,
+    -1606.77
    ],
    "building": 7366,
    "source": "OSM"
@@ -2263,7 +2391,7 @@
    "label": "Service",
    "pos": [
     -2562.18,
-    470.11,
+    470.09,
     -1535.0
    ],
    "building": null,
@@ -2275,9 +2403,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2598.28,
-    473.61,
-    -1562.34
+    -2598.25,
+    473.68,
+    -1562.29
    ],
    "building": 7450,
    "source": "OSM"
@@ -2288,9 +2416,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2600.28,
-    472.99,
-    -1547.97
+    -2600.19,
+    473.14,
+    -1548.03
    ],
    "building": 7706,
    "source": "OSM"
@@ -2301,17 +2429,17 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -2580.06,
-    473.07,
-    -1556.89
+    -2580.05,
+    473.0,
+    -1556.86
    ],
    "building": 7381,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2579.19,
-     475.92,
-     -1557.45
+     -2579.17,
+     475.83,
+     -1557.42
     ],
     "yaw": -1.002
    }
@@ -2322,19 +2450,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    -2593.09,
-    473.25,
-    -1554.26
+    -2592.59,
+    473.29,
+    -1554.35
    ],
    "building": 7724,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2592.89,
-     476.07,
-     -1555.28
+     -2592.71,
+     476.12,
+     -1555.38
     ],
-    "yaw": -0.194
+    "yaw": 0.112
    }
   },
   {
@@ -2343,19 +2471,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2682.81,
-    485.49,
-    -1707.88
+    -2682.32,
+    485.43,
+    -1707.98
    ],
    "building": 7832,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2682.65,
-     488.79,
-     -1708.91
+     -2682.46,
+     488.76,
+     -1709.01
     ],
-    "yaw": -0.155
+    "yaw": 0.136
    }
   },
   {
@@ -2364,17 +2492,17 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2292.54,
-    424.6,
-    -1323.34
+    -2292.66,
+    424.76,
+    -1323.14
    ],
    "building": 7442,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2291.63,
-     427.24,
-     -1322.84
+     -2291.75,
+     427.35,
+     -1322.63
     ],
     "yaw": -2.076
    }
@@ -2385,19 +2513,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2257.76,
-    468.86,
-    -2014.62
+    -2257.8,
+    468.87,
+    -2014.79
    ],
    "building": 7319,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2258.8,
-     471.65,
-     -2014.69
+     -2258.84,
+     471.66,
+     -2014.75
     ],
-    "yaw": 1.506
+    "yaw": 1.616
    }
   },
   {
@@ -2406,19 +2534,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2794.58,
-    511.1,
-    -1750.7
+    -2794.79,
+    510.78,
+    -1748.23
    ],
    "building": 7341,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2793.8,
-     513.58,
-     -1750.01
+     -2793.75,
+     513.35,
+     -1748.29
     ],
-    "yaw": -2.291
+    "yaw": -1.514
    }
   },
   {
@@ -2427,19 +2555,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2360.32,
-    440.18,
-    -1409.61
+    -2357.87,
+    439.59,
+    -1409.0
    ],
    "building": 7665,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2359.5,
-     443.05,
-     -1410.26
+     -2357.76,
+     442.59,
+     -1410.03
     ],
-    "yaw": -0.9
+    "yaw": -0.101
    }
   },
   {
@@ -2448,29 +2576,29 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2433.79,
-    459.28,
-    -1541.0
+    -2435.93,
+    459.42,
+    -1540.44
    ],
    "building": 7783,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2434.47,
-     462.27,
-     -1541.79
+     -2436.12,
+     462.32,
+     -1541.46
     ],
-    "yaw": 0.709
+    "yaw": 0.18
    }
   },
   {
    "id": "veronique_et_nicolas_aynard_9208",
    "name": "Véronique et Nicolas AYNARD",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
     -2104.53,
-    459.36,
+    459.26,
     -2320.89
    ],
    "building": null,
@@ -2482,9 +2610,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2476.08,
-    427.96,
-    -1220.17
+    -2476.04,
+    427.95,
+    -1220.01
    ],
    "building": 7317,
    "source": "OSM"
@@ -2495,19 +2623,19 @@
    "category": "coiffeur",
    "label": "Coiffeur / Beauté",
    "pos": [
-    -2462.34,
-    430.1,
-    -1245.0
+    -2462.65,
+    430.19,
+    -1245.44
    ],
    "building": 7862,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2461.76,
-     433.09,
-     -1245.86
+     -2461.83,
+     433.14,
+     -1246.08
     ],
-    "yaw": -0.597
+    "yaw": -0.904
    }
   },
   {
@@ -2516,9 +2644,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -942.08,
+    -940.53,
     458.38,
-    -2050.61
+    -2048.73
    ],
    "building": 7961,
    "source": "OSM"
@@ -2529,9 +2657,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    -2576.11,
-    472.57,
-    -1551.29
+    -2576.09,
+    472.43,
+    -1551.3
    ],
    "building": 7381,
    "source": "OSM"
@@ -2542,9 +2670,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    -2526.92,
-    465.05,
-    -1503.59
+    -2529.13,
+    465.39,
+    -1504.19
    ],
    "building": 7382,
    "source": "OSM"
@@ -2556,7 +2684,7 @@
    "label": "Service",
    "pos": [
     -2593.62,
-    477.85,
+    477.72,
     -1668.75
    ],
    "building": null,
@@ -2568,19 +2696,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    -2658.64,
-    478.55,
-    -1659.76
+    -2658.72,
+    478.61,
+    -1661.12
    ],
    "building": 7624,
    "source": "OSM",
    "sign": {
     "pos": [
-     -2657.67,
-     481.4,
-     -1660.15
+     -2657.69,
+     481.42,
+     -1660.95
     ],
-    "yaw": -1.192
+    "yaw": -1.737
    }
   },
   {
@@ -2589,19 +2717,19 @@
    "category": "poste",
    "label": "La Poste",
    "pos": [
-    945.69,
-    383.59,
-    -2345.83
+    944.86,
+    383.65,
+    -2347.94
    ],
    "building": 8266,
    "source": "OSM",
    "sign": {
     "pos": [
-     943.51,
-     386.39,
-     -2348.39
+     945.18,
+     386.43,
+     -2351.48
     ],
-    "yaw": -0.552
+    "yaw": -1.365
    }
   },
   {
@@ -2611,7 +2739,7 @@
    "label": "Service",
    "pos": [
     953.47,
-    382.45,
+    382.46,
     -2302.3
    ],
    "building": 8403,
@@ -2624,7 +2752,7 @@
    "label": "Boulangerie",
    "pos": [
     953.47,
-    382.45,
+    382.46,
     -2302.3
    ],
    "building": 8403,
@@ -2632,8 +2760,8 @@
    "sign": {
     "pos": [
      954.41,
-     385.26,
-     -2303.96
+     385.27,
+     -2304.06
     ],
     "yaw": -1.513
    }
@@ -2642,21 +2770,21 @@
    "id": "vival_58f7",
    "name": "Vival",
    "category": "supermarche",
-   "label": "Supermarché",
+   "label": "Alimentation",
    "pos": [
-    983.58,
-    381.59,
-    -2335.34
+    983.74,
+    381.55,
+    -2333.42
    ],
    "building": 8301,
    "source": "OSM",
    "sign": {
     "pos": [
-     983.3,
-     384.45,
-     -2333.46
+     982.77,
+     384.39,
+     -2331.68
     ],
-    "yaw": 1.999
+    "yaw": 1.607
    }
   },
   {
@@ -2665,9 +2793,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    983.8,
-    381.56,
-    -2331.78
+    983.82,
+    381.53,
+    -2331.42
    ],
    "building": 8301,
    "source": "OSM"
@@ -2678,19 +2806,19 @@
    "category": "pompiers",
    "label": "Pompiers",
    "pos": [
-    -53.62,
-    363.19,
-    -854.72
+    -52.86,
+    363.21,
+    -857.17
    ],
    "building": 9199,
    "source": "OSM",
    "sign": {
     "pos": [
-     -52.65,
-     366.0,
-     -855.07
+     -51.92,
+     366.01,
+     -856.73
     ],
-    "yaw": -1.224
+    "yaw": -2.01
    }
   },
   {
@@ -2700,7 +2828,7 @@
    "label": "Service",
    "pos": [
     872.32,
-    389.1,
+    389.11,
     -2475.06
    ],
    "building": 8709,
@@ -2712,19 +2840,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    1005.06,
-    382.29,
-    -2443.34
+    1004.93,
+    382.3,
+    -2443.15
    ],
    "building": 8233,
    "source": "OSM",
    "sign": {
     "pos": [
-     1005.73,
+     1005.7,
      385.09,
-     -2442.54
+     -2442.45
     ],
-    "yaw": -2.441
+    "yaw": -2.304
    }
   },
   {
@@ -2733,33 +2861,41 @@
    "category": "mairie",
    "label": "Mairie",
    "pos": [
-    945.69,
-    383.59,
-    -2345.83
+    944.86,
+    383.65,
+    -2347.94
    ],
    "building": 8266,
    "source": "OSM",
    "sign": {
     "pos": [
-     946.23,
-     386.39,
-     -2346.71
+     945.88,
+     386.43,
+     -2348.16
     ],
-    "yaw": -0.552
+    "yaw": -1.365
    }
   },
   {
    "id": "terres_lyonnaises_d974",
    "name": "Terres Lyonnaises",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
-    947.33,
-    378.05,
-    -1904.6
+    947.05,
+    378.06,
+    -1904.45
    ],
    "building": 8418,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     946.43,
+     380.87,
+     -1905.29
+    ],
+    "yaw": 0.632
+   }
   },
   {
    "id": "architecte_d_p_l_g_11ce",
@@ -2767,9 +2903,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1009.47,
+    1009.58,
     381.41,
-    -2157.94
+    -2157.9
    ],
    "building": 9566,
    "source": "OSM"
@@ -2777,12 +2913,12 @@
   {
    "id": "pechenart_franck_47ff",
    "name": "PECHENART Franck",
-   "category": "service",
-   "label": "Service",
+   "category": "sante",
+   "label": "Santé",
    "pos": [
-    1009.47,
+    1009.58,
     381.41,
-    -2157.94
+    -2157.9
    ],
    "building": 9566,
    "source": "OSM"
@@ -2793,9 +2929,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    45.69,
-    356.87,
-    -867.89
+    47.13,
+    356.81,
+    -869.56
    ],
    "building": 9567,
    "source": "OSM"
@@ -2807,7 +2943,7 @@
    "label": "Commerce",
    "pos": [
     953.47,
-    382.45,
+    382.46,
     -2302.3
    ],
    "building": 8403,
@@ -2815,8 +2951,8 @@
    "sign": {
     "pos": [
      954.6,
-     385.26,
-     -2300.77
+     385.27,
+     -2300.67
     ],
     "yaw": -1.513
    }
@@ -2827,19 +2963,19 @@
    "category": "restaurant",
    "label": "Restaurant",
    "pos": [
-    983.58,
-    381.59,
-    -2335.34
+    983.74,
+    381.55,
+    -2333.42
    ],
    "building": 8301,
    "source": "OSM",
    "sign": {
     "pos": [
-     981.97,
-     384.45,
-     -2336.37
+     982.64,
+     384.39,
+     -2335.08
     ],
-    "yaw": 1.999
+    "yaw": 1.607
    }
   },
   {
@@ -2861,19 +2997,19 @@
    "category": "bibliotheque",
    "label": "Bibliothèque",
    "pos": [
-    945.69,
-    383.59,
-    -2345.83
+    944.86,
+    383.65,
+    -2347.94
    ],
    "building": 8266,
    "source": "OSM",
    "sign": {
     "pos": [
-     948.96,
-     386.39,
-     -2345.03
+     946.57,
+     386.43,
+     -2344.83
     ],
-    "yaw": -0.552
+    "yaw": -1.365
    }
   },
   {
@@ -2882,19 +3018,19 @@
    "category": "boulangerie",
    "label": "Boulangerie",
    "pos": [
-    642.88,
+    642.97,
     349.65,
-    -736.92
+    -736.97
    ],
    "building": 9578,
    "source": "OSM",
    "sign": {
     "pos": [
-     643.55,
+     643.6,
      352.41,
-     -736.13
+     -736.14
     ],
-    "yaw": -2.435
+    "yaw": -2.496
    }
   },
   {
@@ -2903,9 +3039,9 @@
    "category": "eglise",
    "label": "Église",
    "pos": [
-    1100.29,
-    386.06,
-    -2509.23
+    1100.93,
+    386.08,
+    -2509.55
    ],
    "building": 8899,
    "source": "OSM"
@@ -2916,9 +3052,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    969.55,
-    383.99,
-    -2557.53
+    968.95,
+    384.06,
+    -2559.86
    ],
    "building": 8537,
    "source": "OSM"
@@ -2994,19 +3130,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    3437.03,
+    3437.29,
     345.2,
-    -2083.88
+    -2083.78
    ],
    "building": 9861,
    "source": "OSM",
    "sign": {
     "pos": [
-     3435.24,
+     3434.89,
      348.02,
-     -2086.73
+     -2086.4
     ],
-    "yaw": -0.697
+    "yaw": -0.533
    }
   },
   {
@@ -3015,26 +3151,26 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    3437.03,
+    3437.29,
     345.2,
-    -2083.88
+    -2083.78
    ],
    "building": 9861,
    "source": "OSM",
    "sign": {
     "pos": [
-     3437.69,
+     3437.82,
      348.02,
-     -2084.68
+     -2084.67
     ],
-    "yaw": -0.697
+    "yaw": -0.533
    }
   },
   {
    "id": "parking_du_planil_eb05",
    "name": "Parking du Planil",
-   "category": "service",
-   "label": "Service",
+   "category": "garage",
+   "label": "Garage auto",
    "pos": [
     1374.73,
     389.35,
@@ -3046,15 +3182,23 @@
   {
    "id": "domaine_de_prapin_90cf",
    "name": "Domaine de Prapin",
-   "category": "service",
-   "label": "Service",
+   "category": "supermarche",
+   "label": "Alimentation",
    "pos": [
-    2529.14,
-    346.25,
-    -2384.65
+    2529.49,
+    346.39,
+    -2387.03
    ],
    "building": 9720,
-   "source": "OSM"
+   "source": "OSM",
+   "sign": {
+    "pos": [
+     2528.45,
+     349.14,
+     -2387.03
+    ],
+    "yaw": 1.572
+   }
   },
   {
    "id": "livres_libres_488b",
@@ -3063,7 +3207,7 @@
    "label": "Service",
    "pos": [
     3400.02,
-    338.55,
+    338.56,
     -2408.71
    ],
    "building": null,
@@ -3075,9 +3219,9 @@
    "category": "service",
    "label": "Service",
    "pos": [
-    1494.75,
-    391.81,
-    -2545.09
+    1495.25,
+    391.75,
+    -2545.07
    ],
    "building": 9922,
    "source": "OSM"
@@ -3088,19 +3232,19 @@
    "category": "ecole",
    "label": "École",
    "pos": [
-    3437.03,
+    3437.29,
     345.2,
-    -2083.88
+    -2083.78
    ],
    "building": 9861,
    "source": "OSM",
    "sign": {
     "pos": [
-     3440.15,
+     3440.75,
      348.02,
-     -2082.63
+     -2082.95
     ],
-    "yaw": -0.697
+    "yaw": -0.533
    }
   },
   {
@@ -3109,17 +3253,17 @@
    "category": "bibliotheque",
    "label": "Bibliothèque",
    "pos": [
-    3499.19,
+    3499.29,
     345.37,
-    -2131.17
+    -2131.18
    ],
    "building": 10214,
    "source": "OSM",
    "sign": {
     "pos": [
-     3499.28,
-     348.16,
-     -2130.13
+     3499.39,
+     348.17,
+     -2130.14
     ],
     "yaw": -3.054
    }
