@@ -170,7 +170,7 @@ def build_roads(network, roads, terrain, add_to_chunk):
                 for side, hh in ((-1, hl), (1, hr)):
                     E = P + right[a:b + 1] * half * side
                     yy = hh[a:b + 1]
-                    _skirt(add_to_chunk, E, yy - 0.7, yy - 0.005, side, right[a:b + 1], mid)
+                    _skirt(add_to_chunk, E, yy - 1.6, yy - 0.005, side, right[a:b + 1], mid)
             if road["bridge"]:
                 pos2 = pos.copy()
                 pos2[:, 1] -= 0.6

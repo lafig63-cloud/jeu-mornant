@@ -38,6 +38,9 @@ var survival: Survival
 var last_car: Car
 var _parked := {}            # emplacement de stationnement -> Car
 var _parked_t := 0.0
+var _lot_spots: Array = []    # places de parking (pipeline : parkings.json)
+const LOT_FILE := "res://data/world/parkings.json"
+const LOT_MAX := 40
 var _taken_slots := {}       # places dont la voiture a ete prise : elles restent vides
 var _sky_mat: ProceduralSkyMaterial
 var _sun: DirectionalLight3D
@@ -773,7 +776,8 @@ func _update_parked(focus: Vector3) -> void:
 			_parked.erase(key)
 			cars.erase(c)
 			c.queue_free()
-	if _parked.size() >= limit:
+	_update_lots(focus)
+	if _parked.size() >= limit + _lot_count():
 		return
 	var rng := RandomNumberGenerator.new()
 	for ei in graph.car_edges_near(focus, 0.0, 150.0):
@@ -810,8 +814,62 @@ func _update_parked(focus: Vector3) -> void:
 				car.place(Vector3(p.x, gh + car.ride_height() + 0.03, p.z), atan2(-tan.x, -tan.z))
 				cars.append(car)
 				_parked[key] = car
-				if _parked.size() >= limit:
+				if _parked.size() >= limit + _lot_count():
 					return
+
+
+func _lot_count() -> int:
+	var n := 0
+	for key: String in _parked:
+		if key.begins_with("lot:"):
+			n += 1
+	return n
+
+
+## Voitures garees sur les places peintes des parkings (environ 45 % des places occupees)
+func _update_lots(focus: Vector3) -> void:
+	if _lot_spots.is_empty():
+		if not FileAccess.file_exists(LOT_FILE):
+			_lot_spots = [null]
+			return
+		var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(LOT_FILE))
+		_lot_spots = data.get("spots", []) if typeof(data) == TYPE_DICTIONARY else []
+		if _lot_spots.is_empty():
+			_lot_spots = [null]
+	var n := _lot_count()
+	if n >= LOT_MAX:
+		return
+	var rng := RandomNumberGenerator.new()
+	for i in _lot_spots.size():
+		var sp: Variant = _lot_spots[i]
+		if sp == null:
+			continue
+		var a: Array = sp
+		var p := Vector3(float(a[0]), float(a[1]), float(a[2]))
+		if p.distance_to(focus) > 140.0:
+			continue
+		var key := "lot:%d" % i
+		if _parked.has(key) or _taken_slots.has(key):
+			continue
+		rng.seed = hash(key)
+		if rng.randf() > 0.45:
+			continue
+		var gh := world.ground_height(p.x, p.z)
+		if is_nan(gh):
+			continue
+		var d := VehicleCatalog.pick(rng, ["voiture"])
+		var car := Car.new()
+		car.setup(d, VehicleCatalog.pick_color(rng, d))
+		car.process_mode = Node.PROCESS_MODE_PAUSABLE
+		car.set_meta("slot", key)
+		actors.add_child(car)
+		var yaw := float(a[3]) + (PI if rng.randf() < 0.3 else 0.0)
+		car.place(Vector3(p.x, maxf(gh, p.y - 0.07) + car.ride_height() + 0.03, p.z), yaw)
+		cars.append(car)
+		_parked[key] = car
+		n += 1
+		if n >= LOT_MAX:
+			return
 
 
 func _free_parking_slot(c: Car) -> void:

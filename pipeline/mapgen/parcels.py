@@ -166,15 +166,17 @@ class Parcels:
                 s["line"] = parts[0]
                 for extra in parts[1:]:
                     segs.append({"line": extra, "front": s["front"], "indus": s["indus"]})
-            # seulement les limites cote rue (muret ou haie) : les grillages inventes au fond
-            # des jardins et autour des zones industrielles genaient plus qu'autre chose
-            if s["indus"] or not s["front"]:
+            # jardins fermes : muret ou haie cote rue, haie haute ou mur de pierre entre voisins et
+            # au fond (jamais de grillage invente) ; rien autour des zones industrielles
+            if s["indus"]:
                 continue
             m = s["line"].interpolate(0.5, normalized=True)
             r = _h((round(m.x, 0), round(m.y, 0)))
-            style = "wall" if r < 0.4 else ("hedge" if r < 0.8 else "none")
-            if style != "none":
-                self.fences.append({"line": s["line"], "style": style, "front": s["front"]})
+            if s["front"]:
+                style = "wall" if r < 0.45 else "hedge"
+            else:
+                style = "wall_high" if r < 0.35 else "hedge_high"
+            self.fences.append({"line": s["line"], "style": style, "front": s["front"]})
 
     @staticmethod
     def _split(ln, max_len):
@@ -196,6 +198,12 @@ class Parcels:
             if st == "hedge":
                 c = hedge_cols[int(r * 3) % 3]
                 strip(add, pts, terrain, 1.1 + r * 0.4, 0.8, "hedge", "fences", c + (0.0,))
+            elif st == "hedge_high":
+                c = hedge_cols[int(r * 3) % 3]
+                strip(add, pts, terrain, 1.6 + r * 0.4, 0.9, "hedge", "fences", c + (0.0,))
+            elif st == "wall_high":
+                c = wall_cols[int(r * 4) % 4]
+                strip(add, pts, terrain, 1.6 + r * 0.3, 0.3, "wall_low", "fences", c + (0.0,))
             elif st in ("wall", "wall_fence"):
                 c = wall_cols[int(r * 4) % 4]
                 h = 0.8 if st == "wall_fence" else 0.6 + r * 0.35

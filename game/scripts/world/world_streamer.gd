@@ -139,6 +139,15 @@ func _make_materials() -> void:
 	concrete.albedo_color = Color(0.55, 0.55, 0.53)
 	concrete.roughness = 0.9
 	_materials["concrete"] = concrete
+	var stone := StandardMaterial3D.new()
+	stone.vertex_color_use_as_albedo = true
+	stone.albedo_color = Color(1, 1, 1)
+	stone.roughness = 0.92
+	_materials["stone"] = stone
+	var marking := StandardMaterial3D.new()
+	marking.albedo_color = Color(0.92, 0.92, 0.88)
+	marking.roughness = 0.6
+	_materials["marking"] = marking
 	_far_material = _shader("res://shaders/far_terrain.gdshader", {"landcover": _landcover})
 
 

@@ -31,7 +31,7 @@ from mapgen.glb import MeshBuilder, write_glb                  # noqa: E402
 from mapgen.roads import build_roads, build_lines, road_material  # noqa: E402
 from mapgen.buildings import build_buildings                   # noqa: E402
 from mapgen import bdtopo                                       # noqa: E402
-from mapgen import roadgraph, connect                                    # noqa: E402
+from mapgen import roadgraph, connect, amenities                                    # noqa: E402
 from mapgen.meshutil import triangulate                        # noqa: E402
 from mapgen import landcover                                   # noqa: E402
 from mapgen.network import Network, SIDEWALK_W, CURB_H         # noqa: E402
@@ -202,6 +202,8 @@ def main():
     terrain.flatten_roads(flat_roads)
     water = Water(terrain, data, net)
     water.carve()
+    # apres les plans d'eau : on recolle le terrain aux routes (pas de fosse sous un bord de route)
+    terrain._seat_roads([r for r in flat_roads if not (r["bridge"] or r["tunnel"]) and "profile" in r])
 
     # ------------------------------------------------------------ tuiles
     chunks = {}
@@ -250,6 +252,9 @@ def main():
             slab(add_to_chunk, lu["xz"].difference(net.carriage), terrain, 0.07, "parking", "roads", (1, 1, 1, 0), chunk=C, bottom=-0.1)
     water.build(add_to_chunk, C)
     parcels.build(add_to_chunk, terrain)
+    n_graves = amenities.cemeteries(add_to_chunk, data["landuse"], terrain, net.carriage, blds_union)
+    parking_spots = amenities.parkings(add_to_chunk, data["landuse"], terrain, net.carriage, blds_union)
+    log(f"  {n_graves} tombes dans les cimetieres, {len(parking_spots)} places de parking")
 
     log("7/9 Batiments et lieux")
     places = data.get("places", [])
@@ -282,6 +287,9 @@ def main():
     props.gardens(parcels)
     props.vineyards(data["landuse"])
     props.parks(data["landuse"], unary_union([net.carriage, parcels.all_blds.buffer(1.5)]))
+    n_fountains = amenities.plazas(add_to_chunk, props, data["landuse"], terrain,
+                                   unary_union([net.carriage.buffer(1.0), parcels.all_blds.buffer(1.5)]))
+    log(f"  {n_fountains} fontaines sur les places")
     prop_chunks = props.write(chunk_of, add_to_chunk, C)
     log(f"  {len(props.items)} objets (arbres, lampadaires, poteaux, panneaux, bancs, arbustes, vigne)")
 
@@ -315,6 +323,7 @@ def main():
     json.dump({"pois": pois}, open(os.path.join(out, "pois.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     write_map_shapes(os.path.join(out, "map_shapes.json"), data, rect)
+    json.dump({"spots": parking_spots}, open(os.path.join(out, "parkings.json"), "w"), separators=(",", ":"))
 
     spawn, cars = pick_spawns(towns[0], data, terrain, frame)
     streets = street_index(data)

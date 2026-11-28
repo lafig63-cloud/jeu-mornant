@@ -104,14 +104,20 @@ class Terrain:
         self._seat_roads(todo)
 
     def _seat_roads(self, roads):
-        """Aucun point du terrain ne doit depasser de la chaussee (sinon : "trous" d'herbe dans
-        la route et bosses pour les voitures). On abaisse le terrain sous chaque route et une
-        maille autour, juste sous la surface de la chaussee."""
+        """Le terrain colle a la chaussee : jamais au-dessus (sinon de l'herbe traverse la route),
+        jamais nettement en dessous sur les bas-cotes (sinon une "crevasse" ou les roues tombent).
+        Pour chaque maille on prend la PLUS HAUTE des routes qui la recouvrent : une petite route
+        voisine plus basse ne doit pas creuser le terrain sous le bord d'une autre route."""
         g = self.g
+        NEG = -1e9
+        core = np.full(self.H.shape, NEG)   # sous une chaussee
+        near = np.full(self.H.shape, NEG)   # a moins d'une maille d'une chaussee
+        fill = np.full(self.H.shape, NEG)   # bas-cotes a remblayer
         for road in roads:
             pts, hs = road["profile"]
             top = hs + 0.05 + ROAD_STYLE[road["kind"]][1] * 0.01 - 0.04
-            reach = road["w"] / 2 + g.s * 1.05
+            half = road["w"] / 2
+            reach = half + g.s * 1.05
             for k in range(len(pts) - 1):
                 p, q = pts[k], pts[k + 1]
                 d = q - p
@@ -129,7 +135,12 @@ class Terrain:
                 dist = np.hypot(X - (p[0] + t * d[0]), Z - (p[1] + t * d[1]))
                 lim = top[k] + (top[k + 1] - top[k]) * t
                 sl = (slice(j0, j1 + 1), slice(i0, i1 + 1))
-                self.H[sl] = np.where(dist < reach, np.minimum(self.H[sl], lim), self.H[sl])
+                core[sl] = np.where(dist < half + 0.6, np.maximum(core[sl], lim), core[sl])
+                near[sl] = np.where(dist < reach, np.maximum(near[sl], lim), near[sl])
+                fill[sl] = np.where(dist < half + 3.0, np.maximum(fill[sl], lim - 0.3), fill[sl])
+        cap = np.where(core > NEG, core, near)
+        H = np.maximum(self.H, fill)                    # pas de fosse au bord de la route
+        self.H = np.where(cap > NEG, np.minimum(H, cap), H)
 
     def normals(self):
         s = self.g.s
