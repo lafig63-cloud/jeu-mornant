@@ -1,6 +1,6 @@
 {
  "version": 3,
- "generated": "2026-11-28 17:50",
+ "generated": "2026-11-28 18:50",
  "frame": {
   "origin_lonlat": [
    4.672,
@@ -25,6 +25,7 @@
   6500.0,
   7000.0
  ],
+ "ortho": "ortho.jpg",
  "towns": [
   {
    "id": "mornant",
@@ -880,7 +881,7 @@
  "spawn": {
   "pos": [
    -29.45,
-   365.88,
+   365.87,
    -25.91
   ],
   "lonlat": [
@@ -900,7 +901,7 @@
   {
    "pos": [
     23.12,
-    359.65,
+    359.64,
     27.36
    ],
    "yaw": -0.1101
@@ -908,7 +909,7 @@
   {
    "pos": [
     276.96,
-    369.53,
+    369.52,
     -205.22
    ],
    "yaw": -1.7635
@@ -916,7 +917,7 @@
   {
    "pos": [
     127.69,
-    363.6,
+    363.57,
     73.76
    ],
    "yaw": -2.4815
@@ -924,7 +925,7 @@
   {
    "pos": [
     189.21,
-    358.95,
+    358.93,
     139.2
    ],
    "yaw": -2.5727
@@ -948,7 +949,7 @@
   {
    "pos": [
     109.04,
-    369.8,
+    369.76,
     -234.74
    ],
    "yaw": 2.3269
@@ -956,7 +957,7 @@
   {
    "pos": [
     76.3,
-    368.98,
+    368.95,
     -203.87
    ],
    "yaw": 2.3269
@@ -964,7 +965,7 @@
   {
    "pos": [
     101.4,
-    365.86,
+    365.66,
     -530.58
    ],
    "yaw": -0.4173
@@ -996,7 +997,7 @@
   {
    "pos": [
     -56.81,
-    339.81,
+    339.8,
     222.62
    ],
    "yaw": 0.4834
@@ -1004,7 +1005,7 @@
   {
    "pos": [
     9.59,
-    364.21,
+    364.16,
     -77.19
    ],
    "yaw": -2.3368
@@ -1012,7 +1013,7 @@
   {
    "pos": [
     2.15,
-    365.59,
+    365.54,
     -107.42
    ],
    "yaw": -0.854
@@ -1028,7 +1029,7 @@
   {
    "pos": [
     207.39,
-    369.39,
+    369.37,
     -120.37
    ],
    "yaw": 2.5204
@@ -2113,7 +2114,7 @@
     4
    ],
    "glb": "chunks/c_2_4.glb",
-   "props": "chunks/p_2_4.bin"
+   "props": null
   },
   {
    "key": [
@@ -2473,7 +2474,7 @@
     3
    ],
    "glb": "chunks/c_5_3.glb",
-   "props": null
+   "props": "chunks/p_5_3.bin"
   },
   {
    "key": [
@@ -2679,7 +2680,9 @@
  "far_terrain": "chunks/far_terrain.glb",
  "sources": {
   "map": [
+   "IGN BD ORTHO",
    "IGN BD TOPO",
+   "IGN LiDAR HD",
    "OpenStreetMap (Overpass)"
   ],
   "elevation": "IGN RGE ALTI"
@@ -2687,6 +2690,8 @@
  "attribution": [
   "Donnees cartographiques (c) les contributeurs d'OpenStreetMap, licence ODbL - openstreetmap.org/copyright",
   "Batiments : IGN BD TOPO, Licence Ouverte Etalab 2.0",
+  "Arbres : IGN LiDAR HD, Licence Ouverte Etalab 2.0",
+  "Photos aeriennes : IGN BD ORTHO, Licence Ouverte Etalab 2.0",
   "Relief : IGN RGE ALTI, Licence Ouverte Etalab 2.0"
  ]
 }
