@@ -32,9 +32,24 @@ jobs:
           python-version: "3.12"
       - name: Installer les outils Python
         run: pip install -r pipeline/requirements.txt
+      - name: Reprendre les donnees deja telechargees
+        uses: actions/cache/restore@v4
+        with:
+          path: pipeline/cache
+          key: carte-${{ inputs.communes }}-${{ github.run_id }}
+          restore-keys: carte-${{ inputs.communes }}-
       - name: Generer la carte (OSM + IGN)
         working-directory: pipeline
-        run: python build_world.py ${{ inputs.communes }} --source overpass --dem ign 2>&1 | tee ../carte.log
+        shell: bash
+        run: |
+          set -o pipefail
+          python build_world.py ${{ inputs.communes }} --source overpass --dem ign 2>&1 | tee ../carte.log
+      - name: Garder les donnees telechargees (meme en cas d'echec)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: pipeline/cache
+          key: carte-${{ inputs.communes }}-${{ github.run_id }}
       - name: Journal
         if: always()
         uses: actions/upload-artifact@v4

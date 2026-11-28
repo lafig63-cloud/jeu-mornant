@@ -13,6 +13,8 @@ from shapely.ops import polygonize, unary_union
 from .features import normalize_road_kind, normalize_landuse, parse_float
 
 ENDPOINTS = ["https://overpass-api.de/api/interpreter",
+             "https://overpass.private.coffee/api/interpreter",
+             "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
              "https://overpass.kumi.systems/api/interpreter"]
 UA = {"User-Agent": "jeu-monde-ouvert-pipeline/1.0"}
 
@@ -22,11 +24,11 @@ def _run(query, cache_file):
         with open(cache_file, encoding="utf-8") as f:
             return json.load(f)
     last = None
-    for attempt in range(3):
+    for attempt in range(5):
         for url in ENDPOINTS:
             try:
                 print(f"  Overpass : requete vers {url} ...", flush=True)
-                r = requests.post(url, data={"data": query}, headers=UA, timeout=300)
+                r = requests.post(url, data={"data": query}, headers=UA, timeout=200)
                 r.raise_for_status()
                 js = r.json()
                 with open(cache_file, "w", encoding="utf-8") as f:
@@ -37,7 +39,7 @@ def _run(query, cache_file):
             except Exception as e:  # serveur surcharge : on reessaie
                 last = e
                 print(f"    echec ({e}), nouvel essai...")
-                time.sleep(5 * (attempt + 1))
+                time.sleep(10 * (attempt + 1))
     raise RuntimeError(f"Overpass injoignable : {last}")
 
 
@@ -95,10 +97,8 @@ out geom;"""
     return None
 
 
-def fetch(bbox, cache_dir):
-    xmin, ymin, xmax, ymax = bbox
-    b = f"{ymin},{xmin},{ymax},{xmax}"
-    q = f"""[out:json][timeout:300][maxsize:1073741824];
+def _query(b):
+    return f"""[out:json][timeout:240][maxsize:536870912];
 (
   way["highway"]({b});
   way["building"]({b}); relation["building"]({b});
@@ -115,7 +115,29 @@ def fetch(bbox, cache_dir):
   way["name"]["amenity"]({b}); way["name"]["shop"]({b}); way["name"]["tourism"]({b});
 );
 out geom;"""
-    js = _run(q, os.path.join(cache_dir, "overpass_features.json"))
+
+
+def fetch(bbox, cache_dir, tiles=3):
+    """La zone est decoupee en tiles x tiles morceaux : des requetes plus petites passent
+    meme quand les serveurs Overpass sont charges (chaque morceau est mis en cache)."""
+    xmin, ymin, xmax, ymax = bbox
+    seen = set()
+    elements = []
+    for j in range(tiles):
+        for i in range(tiles):
+            x0 = xmin + (xmax - xmin) * i / tiles
+            x1 = xmin + (xmax - xmin) * (i + 1) / tiles
+            y0 = ymin + (ymax - ymin) * j / tiles
+            y1 = ymin + (ymax - ymin) * (j + 1) / tiles
+            b = f"{y0},{x0},{y1},{x1}"
+            part = _run(_query(b), os.path.join(cache_dir, f"overpass_features_{tiles}_{i}_{j}.json"))
+            for el in part.get("elements", []):
+                key = (el["type"], el["id"])
+                if key not in seen:
+                    seen.add(key)
+                    elements.append(el)
+            print(f"  Overpass : morceau {j * tiles + i + 1}/{tiles * tiles} ({len(elements)} objets)", flush=True)
+    js = {"elements": elements}
     data = {k: [] for k in ("roads", "buildings", "landuse", "water", "waterways", "railways", "trees", "places")}
     for el in js.get("elements", []):
         t = el.get("tags", {})
